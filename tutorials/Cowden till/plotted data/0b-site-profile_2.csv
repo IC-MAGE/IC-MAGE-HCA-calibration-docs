@@ -1,0 +1,74 @@
+panel,series,x_label,y_label,x,y
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",13.08,0.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",20.756493333333335,0.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",27.709528000000002,1.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",35.84638666666667,1.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",43.54594666666667,2.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",51.558666666666674,2.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",59.40640000000001,3.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",65.50773333333335,3.4
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",67.06026666666668,3.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",74.9424,4.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",80.24305019066666,4.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",84.789731664,5.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",90.53906837066667,5.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",96.37989010000003,6.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",100.78342965400003,6.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",104.85001313666669,7.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",109.2203568,7.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",112.722709188,8.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",120.98203359733334,8.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",129.70145530600004,9.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",139.6641613888,9.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",150.598022254,10.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",161.7428538492,10.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",173.0838907064667,11.0
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",187.59083773453332,11.5
+panel a,$p'_0$,"Mean effective stress, $p'$: kPa","Depth, $z$: m",205.23277200000004,12.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",213.0833593902016,0.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",492.04096044512255,0.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",793.4797739309862,1.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1078.0190635697272,1.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1371.6529562556323,2.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1659.7607193357967,2.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1519.922110829578,3.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1165.985486235366,3.4
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",1106.9645375585949,3.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",841.8417934579966,4.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",812.2991993810338,4.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",789.2309590441432,5.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",762.6234756331738,5.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",738.1046010598393,6.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",749.1015589621401,6.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",761.5797795229096,7.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",773.0715734061989,7.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",787.8828108566954,8.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",786.0685467312588,8.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",784.1208865385903,9.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",779.800311314368,9.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",774.3931365642309,10.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",770.1119484173715,10.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",766.8087420412876,11.0
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",757.9799450143244,11.5
+panel a,"$p'_{0,MCC}$","Mean effective stress, $p'$: kPa","Depth, $z$: m",745.1436677571511,12.0
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",68.2,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",67.0,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",75.9,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",67.6,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",76.2,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",93.1,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",65.3,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",79.6,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",73.7,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",74.0,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",77.8,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",91.5,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",96.4,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",98.9,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",97.8,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",93.1,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",104.8,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",170.6,3.4
+panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",115.1,3.4
+panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",0.0,3.0
+panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",1.0,3.0

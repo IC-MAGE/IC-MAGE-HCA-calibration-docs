@@ -1,0 +1,319 @@
+{
+  "model": "IC-MAGE-M06-HCA",
+  "manual_version": "2.0",
+  "manual_date": "2026-12-13",
+  "doi": "10.5281/zenodo.24837337",
+  "material": "Cowden till",
+  "set": "example_set",
+  "note": "Blank cells correspond to default values or numerical integration settings.",
+  "parameters": [
+    {
+      "input": "P01",
+      "parameter": "MaterialID",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P02",
+      "parameter": "INI OCR or File",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P03",
+      "parameter": "REF p_ref",
+      "unit": "kPa",
+      "upper_till": 100.0,
+      "lower_till": 100.0
+    },
+    {
+      "input": "P04",
+      "parameter": "VSS G_ref",
+      "unit": "kPa",
+      "upper_till": 113000.0,
+      "lower_till": 113000.0
+    },
+    {
+      "input": "P05",
+      "parameter": "VSS m_G",
+      "unit": "-",
+      "upper_till": 0.4,
+      "lower_till": 0.4
+    },
+    {
+      "input": "P06",
+      "parameter": "NLE a",
+      "unit": "-",
+      "upper_till": 2.67e-05,
+      "lower_till": 2.67e-05
+    },
+    {
+      "input": "P07",
+      "parameter": "NLE b",
+      "unit": "-",
+      "upper_till": 0.84,
+      "lower_till": 0.84
+    },
+    {
+      "input": "P08",
+      "parameter": "NLE R_G,min",
+      "unit": "-",
+      "upper_till": 0.05,
+      "lower_till": 0.05
+    },
+    {
+      "input": "P09",
+      "parameter": "MCC kappa",
+      "unit": "-",
+      "upper_till": 0.041,
+      "lower_till": 0.023
+    },
+    {
+      "input": "P10",
+      "parameter": "MCC lambda",
+      "unit": "-",
+      "upper_till": 0.107,
+      "lower_till": 0.067
+    },
+    {
+      "input": "P11",
+      "parameter": "MCC v_1",
+      "unit": "-",
+      "upper_till": 2.283,
+      "lower_till": 1.808
+    },
+    {
+      "input": "P12",
+      "parameter": "MCC phi'_cs,TXC",
+      "unit": "deg",
+      "upper_till": 26.5,
+      "lower_till": 25.1
+    },
+    {
+      "input": "P13",
+      "parameter": "MCC phi'_cs,TXE",
+      "unit": "deg",
+      "upper_till": 26.8,
+      "lower_till": 25.4
+    },
+    {
+      "input": "P14",
+      "parameter": "MCC n_VE",
+      "unit": "-",
+      "upper_till": -0.5,
+      "lower_till": -0.1
+    },
+    {
+      "input": "P15",
+      "parameter": "HV alpha_HV",
+      "unit": "-",
+      "upper_till": 0.31,
+      "lower_till": 0.0
+    },
+    {
+      "input": "P16",
+      "parameter": "HV n_HV",
+      "unit": "-",
+      "upper_till": 0.26,
+      "lower_till": 0.22
+    },
+    {
+      "input": "P17",
+      "parameter": "PLA beta_HV",
+      "unit": "-",
+      "upper_till": 0.4,
+      "lower_till": 0.1
+    },
+    {
+      "input": "P18",
+      "parameter": "PLA m_HV",
+      "unit": "-",
+      "upper_till": 1.0,
+      "lower_till": 1.0
+    },
+    {
+      "input": "P19",
+      "parameter": "HCA mag C_ampl",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 1.05
+    },
+    {
+      "input": "P20",
+      "parameter": "HCA mag C_p",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.13
+    },
+    {
+      "input": "P21",
+      "parameter": "HCA mag C_Y",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.74
+    },
+    {
+      "input": "P22",
+      "parameter": "HCA mag C_OCR",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.28
+    },
+    {
+      "input": "P23",
+      "parameter": "HCA mag OCR_max",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 17.1
+    },
+    {
+      "input": "P24",
+      "parameter": "HCA mag C_N1",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.0021999999999999997
+    },
+    {
+      "input": "P25",
+      "parameter": "HCA mag C_N2",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.23
+    },
+    {
+      "input": "P26",
+      "parameter": "HCA dir phi^c_cs,dir",
+      "unit": "deg",
+      "upper_till": null,
+      "lower_till": 26.2
+    },
+    {
+      "input": "P27",
+      "parameter": "HCA dir phi^e_cs,dir",
+      "unit": "deg",
+      "upper_till": null,
+      "lower_till": 24.3
+    },
+    {
+      "input": "P28",
+      "parameter": "HCA dir n_VE,dir",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": -0.1
+    },
+    {
+      "input": "P29",
+      "parameter": "HCA dir alpha_HV,dir",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.15
+    },
+    {
+      "input": "P30",
+      "parameter": "HCA dir n_HV,dir",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": 0.92
+    },
+    {
+      "input": "P31",
+      "parameter": "OPT BVP G_min",
+      "unit": "kPa",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P32",
+      "parameter": "OPT BVP K_min",
+      "unit": "kPa",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P33",
+      "parameter": "OPT VSS f_G(e) function",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P34",
+      "parameter": "OPT VSS e_0",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P35",
+      "parameter": "OPT VSS a_Gmax",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P36",
+      "parameter": "OPT ETol",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P37",
+      "parameter": "OPT UTol_M",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P38",
+      "parameter": "HCA OPT eps_ref",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P39",
+      "parameter": "HCA OPT eps_limit",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P40",
+      "parameter": "OPT NLE RevMode",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P41",
+      "parameter": "INI K_0",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P42",
+      "parameter": "OPT SettingsFile",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P43",
+      "parameter": "OPT OutputControl",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    },
+    {
+      "input": "P44",
+      "parameter": "OPT EnergyCalc",
+      "unit": "-",
+      "upper_till": null,
+      "lower_till": null
+    }
+  ]
+}

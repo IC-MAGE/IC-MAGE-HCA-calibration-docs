@@ -1,0 +1,16 @@
+url: "https://ic-mage.github.io"
+baseurl: "/IC-MAGE-HCA-calibration-docs"
+title: IC-MAGE HCA calibration
+# Use only our layout and stylesheet in local and hosted builds.
+theme: null
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - sand/README.md
