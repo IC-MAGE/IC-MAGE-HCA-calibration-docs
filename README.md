@@ -15,13 +15,6 @@ Each figure on the site links to a CSV of the exact data it plots, in `tutorials
 The calibrated parameter sets are in `tutorials/<material>/parameters/`, in the input order of the model
 manual.
 
-The notebooks, the calculation code and the processed test data are kept in the private
-`IC-MAGE-HCA-calibration` repository. The pages are exported from there.
-
 ## Licence
 
 [BSD-3-Clause](LICENSE) covers this repository. See [Licence](docs/licences.md) for the scope.
-
-## Maintaining the site
-
-See the [publishing instructions](PUBLISHING.md).

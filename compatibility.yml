@@ -1,10 +1,8 @@
-# What the published pages were exported with. Update on every export.
+# Versions behind the published pages. Update with every version.
+docs_version: v1.0.0
+calibration_version: v0.2.0   # IC-MAGE-HCA-calibration (private)
 clay:
   model: IC-MAGE-M06-HCA v2.0
-  manual: IC-MAGE-M06-HCA manual v2.0 (2026-12-13), doi:10.5281/zenodo.24837337
-  calibration_code: IC-MAGE-HCA-calibration (private), dev_working area/08_calibration_walkthrough_ui
-  marimo: "0.26.1"
+  manual: v2.0 (2026-12-13), doi:10.5281/zenodo.24837337
 sand:
-  model: IC-MAGE-M02-HCA
-  calibration_code: IC-MAGE-HCA-calibration (private), dev_working area/08_calibration_walkthrough_ui
-  marimo: "0.26.1"
+  model: IC-MAGE-M02-HCA v2.0
