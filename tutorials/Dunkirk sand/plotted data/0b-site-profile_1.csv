@@ -400,12 +400,12 @@ panel,series,x_label,y_label,x,y
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",145.0,19.9
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",145.5,19.95
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",146.0,20.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,0.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,1.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,3.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,3.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,5.4
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,5.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,21.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,-1.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-21.475,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",153.975,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-21.475,5.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",153.975,5.4
 (b),,"Initial void ratio, $e_0$",,0.54,0.0
 (b),,"Initial void ratio, $e_0$",,0.54,0.05
 (b),,"Initial void ratio, $e_0$",,0.54,0.1
@@ -807,10 +807,10 @@ panel,series,x_label,y_label,x,y
 (b),,"Initial void ratio, $e_0$",,0.628,19.9
 (b),,"Initial void ratio, $e_0$",,0.628,19.95
 (b),,"Initial void ratio, $e_0$",,0.628,20.0
-(b),,"Initial void ratio, $e_0$",,0.0,3.0
-(b),,"Initial void ratio, $e_0$",,1.0,3.0
-(b),,"Initial void ratio, $e_0$",,0.0,5.4
-(b),,"Initial void ratio, $e_0$",,1.0,5.4
+(b),,"Initial void ratio, $e_0$",,0.5,3.0
+(b),,"Initial void ratio, $e_0$",,0.7,3.0
+(b),,"Initial void ratio, $e_0$",,0.5,5.4
+(b),,"Initial void ratio, $e_0$",,0.7,5.4
 (c),$\sigma'_{v0}$,Effective stress: kPa,,10.0,0.0
 (c),$\sigma'_{v0}$,Effective stress: kPa,,10.9425,0.05
 (c),$\sigma'_{v0}$,Effective stress: kPa,,11.885000000000002,0.1
@@ -1613,10 +1613,10 @@ panel,series,x_label,y_label,x,y
 (c),$p'_0$,Effective stress: kPa,,141.52979999999434,19.9
 (c),$p'_0$,Effective stress: kPa,,141.8267999999943,19.95
 (c),$p'_0$,Effective stress: kPa,,142.12379999999428,20.0
-(c),,Effective stress: kPa,,0.0,3.0
-(c),,Effective stress: kPa,,1.0,3.0
-(c),,Effective stress: kPa,,0.0,5.4
-(c),,Effective stress: kPa,,1.0,5.4
+(c),,Effective stress: kPa,,-5.54365,3.0
+(c),,Effective stress: kPa,,248.417,3.0
+(c),,Effective stress: kPa,,-5.54365,5.4
+(c),,Effective stress: kPa,,248.417,5.4
 (d),,"State parameter, $\psi_0$",,-0.2884126471692724,0.0
 (d),,"State parameter, $\psi_0$",,-0.28708660358122007,0.05
 (d),,"State parameter, $\psi_0$",,-0.28585124466177503,0.1
@@ -2018,7 +2018,7 @@ panel,series,x_label,y_label,x,y
 (d),,"State parameter, $\psi_0$",,-0.13834010610503833,19.9
 (d),,"State parameter, $\psi_0$",,-0.13828618940196002,19.95
 (d),,"State parameter, $\psi_0$",,-0.13823236531611405,20.0
-(d),,"State parameter, $\psi_0$",,0.0,3.0
-(d),,"State parameter, $\psi_0$",,1.0,3.0
-(d),,"State parameter, $\psi_0$",,0.0,5.4
-(d),,"State parameter, $\psi_0$",,1.0,5.4
+(d),,"State parameter, $\psi_0$",,-0.295922,3.0
+(d),,"State parameter, $\psi_0$",,-0.130723,3.0
+(d),,"State parameter, $\psi_0$",,-0.295922,5.4
+(d),,"State parameter, $\psi_0$",,-0.130723,5.4

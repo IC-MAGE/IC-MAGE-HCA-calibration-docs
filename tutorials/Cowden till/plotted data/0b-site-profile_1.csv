@@ -25,8 +25,8 @@ panel,series,x_label,y_label,x,y
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",55.1089,11.0
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",46.7708,11.5
 (a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",33.5996,12.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,3.0
-(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.3822,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",65.2068,3.0
 (b),,"Coefficient of earth
 pressure at rest, $K_0$",,1.5,0.0
 (b),,"Coefficient of earth
@@ -80,9 +80,9 @@ pressure at rest, $K_0$",,0.928979,11.5
 (b),,"Coefficient of earth
 pressure at rest, $K_0$",,0.895,12.0
 (b),,"Coefficient of earth
-pressure at rest, $K_0$",,0.0,3.0
+pressure at rest, $K_0$",,0.86475,3.0
 (b),,"Coefficient of earth
-pressure at rest, $K_0$",,1.0,3.0
+pressure at rest, $K_0$",,1.53025,3.0
 (c),profile,"Undrained shear strength
 in TXC, $s_{u,TXC}$: kPa",,25.0,0.0
 (c),profile,"Undrained shear strength
@@ -186,9 +186,9 @@ in TXC, $s_{u,TXC}$: kPa",,124.6,7.95
 (c),undrained TXC tests,"Undrained shear strength
 in TXC, $s_{u,TXC}$: kPa",,123.733,7.95
 (c),,"Undrained shear strength
-in TXC, $s_{u,TXC}$: kPa",,0.0,3.0
+in TXC, $s_{u,TXC}$: kPa",,16.073,3.0
 (c),,"Undrained shear strength
-in TXC, $s_{u,TXC}$: kPa",,1.0,3.0
+in TXC, $s_{u,TXC}$: kPa",,212.467,3.0
 (d),$OCR_p$,"Overconsolidation ratio, $OCR$",,16.290776711789114,0.0
 (d),$OCR_p$,"Overconsolidation ratio, $OCR$",,23.705399199340793,0.5
 (d),$OCR_p$,"Overconsolidation ratio, $OCR$",,28.635629373801898,1.0
@@ -241,5 +241,5 @@ in TXC, $s_{u,TXC}$: kPa",,1.0,3.0
 (d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,4.422608549965058,11.0
 (d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,3.9513546576913106,11.5
 (d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,3.466103963937662,12.0
-(d),,"Overconsolidation ratio, $OCR$",,0.0,3.0
-(d),,"Overconsolidation ratio, $OCR$",,1.0,3.0
+(d),,"Overconsolidation ratio, $OCR$",,1.40482,3.0
+(d),,"Overconsolidation ratio, $OCR$",,46.753,3.0

@@ -3815,5 +3815,5 @@ panel,series,x_label,y_label,x,y
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",19.45,0.6138969999999999
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",19.650000000000002,0.6138969999999999
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",19.85,0.6138969999999999
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",0.0,0.0
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",1.0,0.0
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",3.55271e-15,0.0
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Volumetric strain, $\varepsilon_{vol}$: %",20.0,0.0

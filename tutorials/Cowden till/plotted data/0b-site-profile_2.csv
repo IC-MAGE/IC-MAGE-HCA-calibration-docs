@@ -70,5 +70,5 @@ panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m
 panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",104.8,3.4
 panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",170.6,3.4
 panel a,"cyclic tests, $p'_0$","Mean effective stress, $p'$: kPa","Depth, $z$: m",115.1,3.4
-panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",0.0,3.0
-panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",1.0,3.0
+panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",10.2668,3.0
+panel a,,"Mean effective stress, $p'$: kPa","Depth, $z$: m",2114.55,3.0

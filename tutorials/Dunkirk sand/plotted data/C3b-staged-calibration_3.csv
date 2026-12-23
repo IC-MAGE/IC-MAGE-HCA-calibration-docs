@@ -56,7 +56,7 @@ panel,series,x_label,y_label,x,y
 (b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,100.0,1.5300906107569887
 (b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,1000.0,1.6359183115683134
 (b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,5000.0,1.6079094258887026
-(b),mean,"Number of cycles, $N$",$C_Y$,0.0,1.5913061160713349
-(b),mean,"Number of cycles, $N$",$C_Y$,1.0,1.5913061160713349
-(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,0.0,1.49
-(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,1.0,1.49
+(b),mean,"Number of cycles, $N$",$C_Y$,50.0,1.5913061160713349
+(b),mean,"Number of cycles, $N$",$C_Y$,10000.0,1.5913061160713349
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,50.0,1.49
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,10000.0,1.49
