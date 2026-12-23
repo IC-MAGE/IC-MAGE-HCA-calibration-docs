@@ -159,5 +159,5 @@ panel,series,x_label,y_label,x,y
 (b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.29152,-0.150103
 (b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.40395,-0.15353999999999998
 (b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.5280399999999998,-0.146234
-(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0,0.0
-(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0,0.0
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",-0.988014,0.0
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",4.87461,0.0

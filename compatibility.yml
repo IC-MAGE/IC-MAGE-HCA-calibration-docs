@@ -1,6 +1,6 @@
 # Versions behind the published pages. Update with every version.
-docs_version: v1.0.0
-calibration_version: v0.2.0   # IC-MAGE-HCA-calibration (private)
+docs_version: v1.1.0
+calibration_version: v0.3.0   # IC-MAGE-HCA-calibration (private)
 clay:
   model: IC-MAGE-M06-HCA v2.0
   manual: v2.0 (2026-12-13), doi:10.5281/zenodo.24837337

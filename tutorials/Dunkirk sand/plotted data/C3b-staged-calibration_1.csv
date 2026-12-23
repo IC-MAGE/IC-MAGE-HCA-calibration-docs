@@ -174,7 +174,7 @@ panel,series,x_label,y_label,x,y
 (b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,100.0,1.6876173916019517
 (b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,1000.0,1.554543998755068
 (b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,5000.0,1.4715768370605613
-(b),mean,"Number of cycles, $N$",$C_{ampl}$,0.0,1.5712460758058604
-(b),mean,"Number of cycles, $N$",$C_{ampl}$,1.0,1.5712460758058604
-(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,0.0,1.52
-(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,1.0,1.52
+(b),mean,"Number of cycles, $N$",$C_{ampl}$,50.0,1.5712460758058604
+(b),mean,"Number of cycles, $N$",$C_{ampl}$,10000.0,1.5712460758058604
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,50.0,1.52
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,10000.0,1.52

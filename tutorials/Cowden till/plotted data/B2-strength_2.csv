@@ -208,8 +208,8 @@ panel,series,x_label,y_label,x,y
 (a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9901507537688443,1.0012569956456567
 (a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9950753768844222,1.0006265382435922
 (a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",1.0,1.0
-(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.0,1.0
-(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",1.0,1.0
+(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",-2.77556e-17,1.0
+(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",1.05,1.0
 (b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.13497877208033615,1.6506418745012479
 (b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.5764280217372671,1.3233495601072638
 (b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.2622750729739569,1.282553670336006
@@ -427,4 +427,4 @@ panel,series,x_label,y_label,x,y
 (b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9950753768844222,1.0010866835998504
 (b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,1.0,1.0
 (b) lower till,,"Normalised mean effective stress, $p'/p'_{cs}$",,0.0,1.0
-(b) lower till,,"Normalised mean effective stress, $p'/p'_{cs}$",,1.0,1.0
+(b) lower till,,"Normalised mean effective stress, $p'/p'_{cs}$",,1.05,1.0

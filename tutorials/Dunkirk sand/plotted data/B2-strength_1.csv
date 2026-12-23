@@ -1999,8 +1999,8 @@ panel,series,x_label,y_label,x,y
 (a),TXC_5,"Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",24.1865,1.4064961623243832
 (a),TXC_5,"Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",24.239,1.4038085002234661
 (a),TXC_5,"Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",24.2941,1.4045693134861754
-(a),"$M_{cs}$, Tantivangphaisal et al. (2025)","Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",0.0,1.3702380804650873
-(a),"$M_{cs}$, Tantivangphaisal et al. (2025)","Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",1.0,1.3702380804650873
+(a),"$M_{cs}$, Tantivangphaisal et al. (2025)","Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",-1.72704,1.3702380804650873
+(a),"$M_{cs}$, Tantivangphaisal et al. (2025)","Axial strain, $\varepsilon_{axial}$: %","Stress ratio, $\eta = q/p'$",36.2678,1.3702380804650873
 (b),,"State parameter at peak, $-\psi$","Peak stress ratio, $M_{peak} = (q/p')_{max}$",0.11084844596522181,1.5673174272669965
 (b),,"State parameter at peak, $-\psi$","Peak stress ratio, $M_{peak} = (q/p')_{max}$",0.09569164691605181,1.5946982827270257
 (b),,"State parameter at peak, $-\psi$","Peak stress ratio, $M_{peak} = (q/p')_{max}$",0.08422910734087086,1.6097453974746743

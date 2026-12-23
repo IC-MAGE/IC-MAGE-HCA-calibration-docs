@@ -5233,7 +5233,7 @@ panel,series,x_label,y_label,x,y
 (a) upper till,,"Mean effective stress, $p'$: kPa","Deviatoric stress, $q$: kPa",622.2222222222222,-487.78205892838383
 (a) upper till,,"Mean effective stress, $p'$: kPa","Deviatoric stress, $q$: kPa",700.0,-548.7548162944319
 (a) upper till,,"Mean effective stress, $p'$: kPa","Deviatoric stress, $q$: kPa",0.0,0.0
-(a) upper till,,"Mean effective stress, $p'$: kPa","Deviatoric stress, $q$: kPa",1.0,0.0
+(a) upper till,,"Mean effective stress, $p'$: kPa","Deviatoric stress, $q$: kPa",600.0,0.0
 (b) lower till,stress paths,"Mean effective stress, $p'$: kPa",,66.7,-24.5
 (b) lower till,stress paths,"Mean effective stress, $p'$: kPa",,65.4,-16.0
 (b) lower till,stress paths,"Mean effective stress, $p'$: kPa",,64.4,-10.4
@@ -14477,5 +14477,5 @@ panel,series,x_label,y_label,x,y
 (b) lower till,,"Mean effective stress, $p'$: kPa",,544.4444444444443,-408.636514817831
 (b) lower till,,"Mean effective stress, $p'$: kPa",,622.2222222222222,-467.0131597918069
 (b) lower till,,"Mean effective stress, $p'$: kPa",,700.0,-525.3898047657829
-(b) lower till,,"Mean effective stress, $p'$: kPa",,0.0,0.0
-(b) lower till,,"Mean effective stress, $p'$: kPa",,1.0,0.0
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1.13687e-13,0.0
+(b) lower till,,"Mean effective stress, $p'$: kPa",,600.0,0.0
