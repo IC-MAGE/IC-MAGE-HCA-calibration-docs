@@ -1,0 +1,228 @@
+panel,series,x_label,y_label,x,y
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.1,0.004160435665073038
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.017448848726458088
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.5,0.036051436272386675
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.1,0.009595145065172535
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.04481295515586608
+(a),"drained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.5,0.09529103848508834
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.1,0.005192758771564724
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.020867773709520504
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.375,0.02890087737602149
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.5,0.04482675865797278
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.02548047954111853
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.04053847779125121
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.05315660886803589
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.1,0.005875592525542285
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.024606358987017515
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.428,0.03347936639901902
+(a),"drained, $q_{av}$ > 0","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.321,0.026648608793760204
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.1,0.00390669790138594
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.05,0.0018329094746616355
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.3,0.019272981469607056
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.4,0.049642834870236414
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.15,0.006548586528854121
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.2,0.009845099434101029
+(a),"undrained, isotropic","Cyclic stress ratio, CSR = $q_{ampl}/p'_0$","Strain amplitude, $\varepsilon^{ampl}$: %",0.175,0.008268529249108997
+(b),"drained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.03268537192443036,0.017448848726458088
+(b),"drained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.20914470699433443,0.036051436272386675
+(b),"drained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.05346944576281072,0.04481295515586608
+(b),"drained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.3818491465045918,0.09529103848508834
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.005168355294684522,0.005192758771564724
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.0161516632935185,0.020867773709520504
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.029385227999061687,0.02890087737602149
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.04127933674983741,0.04482675865797278
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.03511726925602274,0.04053847779125121
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.06423380749262805,0.05315660886803589
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.003551320177060919,0.005875592525542285
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.01569339590401007,0.024606358987017515
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.02637735155393733,0.03347936639901902
+(b),"drained, $q_{av}$ > 0","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.01700265273420592,0.026648608793760204
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.004113923412593661,0.00390669790138594
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.002443665077523949,0.0018329094746616355
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.0377853624967078,0.019272981469607056
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.39160848401826903,0.049642834870236414
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.0068495437564958595,0.006548586528854121
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.01670822938388149,0.009845099434101029
+(b),"undrained, isotropic","Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.01316309622647636,0.008268529249108997
+(b),,"Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.002,0.002
+(b),,"Measured strain amplitude, cycle 0: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.2,0.2
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0,100.0
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00025463085925549314,100.67796440677967
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0005203385695425734,101.35592881355934
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0007953585285163714,102.03389322033902
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0010789453768892522,102.71185762711869
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0013706411315677648,103.38982203389837
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0016701251459976323,104.06778644067805
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.001977155909253577,104.74575084745771
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0022915425902757633,105.4237152542374
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.002613129128712688,106.10167966101707
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.002941784508775123,106.77964406779675
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0032773964178972135,107.45760847457642
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00361986690572921,108.1355728813561
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0039691092966872244,108.81353728813578
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004325045925371311,109.49150169491544
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004687606432902241,110.16946610169512
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.005056726457819098,110.84743050847479
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.005432346611930345,111.52539491525447
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.005814411666687456,112.20335932203415
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006202869898169103,112.88132372881381
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006597672553621275,113.55928813559348
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006998773412584951,114.23725254237316
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.007406128422611246,114.91521694915284
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.007819695394505662,115.5931813559325
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.008239433745599309,116.27114576271218
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.008665304282141401,116.94911016949185
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.009097269013845716,117.62707457627153
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00953529099507451,118.30503898305119
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.009979334188252257,118.98300338983087
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010429363345957381,119.66096779661055
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010885343908801838,120.33893220339021
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01134724191673327,121.01689661016988
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.011815023931807406,121.69486101694956
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.012288656970808994,122.37282542372924
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.012768108446367402,123.0507898305089
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013253346115427703,123.72875423728858
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013744338034115677,124.40671864406825
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.014241052518179873,125.08468305084793
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.014743458108313392,125.7626474576276
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.015251523539758385,126.44061186440727
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01576521771567881,127.11857627118694
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.016284509683857192,127.79654067796662
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.016809368616330242,128.47450508474628
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01733976379162759,129.15246949152592
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.017875664579320976,129.83043389830553
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.018417040426627163,130.50839830508517
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.018963860846839004,131.18636271186477
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.019516095409386185,131.8643271186444
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02007371373134983,132.54229152542405
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0206366854702757,133.22025593220366
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.021204980318147767,133.89822033898332
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.021778567996399413,134.57618474576293
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.022357418251852737,135.25414915254257
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02294150085348797,135.93211355932223
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02353078558995552,136.61007796610184
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.024125242267752072,137.28804237288148
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02472484070999012,137.96600677966114
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.025329550755697476,138.64397118644075
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.025939342259589722,139.32193559322042
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.026554185092263774,139.99990000000003
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.026554185092263774,139.99990000000003
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02606945971152541,138.64397118644067
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.025563154033789438,137.2880423728813
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.025038392502094158,135.93211355932198
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02449643899821138,134.57618474576262
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.023938034063321796,133.22025593220326
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.023363668373470682,131.8643271186439
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.022773688631609473,130.50839830508457
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02216834926504391,129.1524694915252
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.021547841293424116,127.79654067796588
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.020912309960801585,126.44061186440656
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.020261866224348606,125.08468305084727
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.019596594616443107,123.72875423728796
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01891655883664331,122.37282542372866
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.018221805854965422,121.01689661016937
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.017512369001289517,119.66096779661007
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.016788270342257897,118.30503898305076
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01604952254393159,116.94911016949148
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.015296130354798885,115.59318135593217
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.014528091802898708,114.23725254237287
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013745399173910468,112.88132372881358
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.012948039818861315,111.52539491525428
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.012135996827462428,110.16946610169498
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01130924959418577,108.81353728813568
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010467774297770616,107.45760847457639
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.009611544310152417,106.10167966101709
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00874053054733291,104.74575084745778
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.007854701772081167,103.3898220338985
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006954024856366295,102.0338932203392
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006038465009886284,100.6779644067799
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.005107985979859642,99.3220355932206
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004162550226313536,97.9661067796613
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0032021190763549985,96.61017796610201
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0022266528603200404,95.2542491525427
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.001236111032219091,93.8983203389834
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00023045227650749287,92.54239152542411
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0007903653971028509,91.1864627118648
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0018263845693358225,89.83053389830552
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.002877648336306002,88.47460508474622
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.003944200242671381,87.11867627118691
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.005026084222069168,85.76274745762763
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.006123344544042441,84.40681864406832
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.007236025766771476,83.05088983050902
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.00836417269501185,81.69496101694972
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.009507830342716215,80.33903220339043
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.010667043899882083,78.98310338983114
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.011841858703221813,77.62717457627183
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.013032320210299202,76.27124576271254
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01423847397681769,74.91531694915322
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.015460365636780162,73.5593881355939
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0166980408852718,72.20345932203458
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01795154546364336,70.84753050847526
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0192209251468963,69.49160169491594
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.020506225733091295,68.13567288135661
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02180749303461953,66.7797440677973
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02312477287119276,65.42381525423798
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02445811106442108,64.06788644067865
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.025807553433860545,62.71195762711933
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.027173145794423727,61.35602881356
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.028554933955055425,60.000100000000685
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.028554933955055425,60.000100000000685
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02801662134463456,61.35602881356001
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.027454491434177785,62.71195762711933
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.026872471208626843,64.06788644067866
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.026272240733291444,65.42381525423797
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.025654845940608184,66.77974406779727
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.025021029469921595,68.13567288135657
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.024371359050271376,69.49160169491587
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.023706290287690866,70.84753050847517
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.023026201773843392,72.20345932203448
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.022331416550801536,73.55938813559378
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.021622216104672857,74.91531694915308
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.020898849942760415,76.2712457627124
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02016154240266393,77.62717457627168
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.019410497644004744,78.98310338983099
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01864590340121404,80.33903220339029
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.017867933864847776,81.69496101694958
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01707675193350633,83.05088983050888
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01627251100086123,84.40681864406818
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.015455356392495744,85.76274745762747
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.014625426534455022,87.11867627118677
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.013782853913143519,88.47460508474606
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.012927765870768845,89.83053389830536
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.012060285269640517,91.18646271186466
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.011180531050756544,92.54239152542397
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.01028861870636481,93.89832033898327
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.009384660681915576,95.25424915254256
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.008468766719595176,96.61017796610186
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.007541044153188886,97.96610677966116
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.006601598162125036,99.32203559322045
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.005650531991082952,100.67796440677975
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0046879471403940675,102.03389322033905
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.003713943531544025,103.38982203389835
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.002728619651355048,104.74575084745766
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0017320726778355272,106.10167966101695
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.0007243985902046566,107.45760847457625
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00029430773478899473,108.81353728813555
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.001323952438459788,110.16946610169484
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0023644426061568734,111.52539491525414
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0034156862023053264,112.88132372881343
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0044775920133914154,114.23725254237273
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00555006959792016,115.59318135593203
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006633029242505327,116.94911016949132
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.007726381923361697,118.30503898305064
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.008830039272563553,119.66096779660992
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.009943913548514245,121.01689661016923
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01106791761013967,122.37282542372853
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.012201964894378537,123.72875423728782
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013345969396592973,125.08468305084713
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.014499845653567284,126.44061186440645
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.015663508728801536,127.79654067796578
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01683687419983955,129.15246949152507
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0180198581474008,130.5083983050843
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01921237714611085,131.86432711864362
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.020414348256647626,133.2202559322029
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.021625689019140998,134.57618474576213
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.02284631744767995,135.93211355932144
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.024076152025797642,137.28804237288068
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.025315111702818322,138.64397118643998
+(c),Tantivangphaisal et al. (2025),"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.026563115890961747,139.99989999999926

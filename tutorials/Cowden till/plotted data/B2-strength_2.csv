@@ -1,0 +1,430 @@
+panel,series,x_label,y_label,x,y
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1399539151750745,1.5345143585048173
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.10810201300165709,1.4795594775997158
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.15608455392944898,1.24952608666632
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.18077887736700163,1.3399237854927712
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1411503755608207,1.2707478020831464
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.06625701309110339,1.584725703194584
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.11947720161425184,1.201640272724733
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.12451666182149353,1.345463444387624
+(a) upper till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.16592978577819884,1.293568974020386
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.02,1.8611002009043913
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.02492462311557789,1.7860667088347055
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.029849246231155778,1.7277269171788245
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.03477386934673367,1.6804110863570065
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.03969849246231156,1.640866749125518
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.04462311557788945,1.6070667874213997
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.04954773869346733,1.577668324012057
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.05447236180904523,1.551739086040171
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.059396984924623114,1.5286073460877359
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.06432160804020101,1.5077742503836087
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.0692462311557789,1.488859917449874
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.07417085427135679,1.4715688783473082
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.07909547738693468,1.4556671242256072
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.08402010050251257,1.4409663990886674
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.08894472361809046,1.4273131695313315
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.09386934673366835,1.414580702601344
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.09879396984924624,1.402663262311901
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.10371859296482412,1.3914717830203225
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.10864321608040202,1.3809305929757802
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1135678391959799,1.3709748980227086
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1184924623115578,1.361548824415442
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.12341708542713568,1.3526038788716088
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.12834170854271357,1.3440977241195098
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.13326633165829146,1.3359931958923523
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.13819095477386933,1.328257506750638
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.14311557788944723,1.320861595944531
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.14804020100502513,1.313779594508044
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.152964824120603,1.3069883820690325
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1578894472361809,1.3004672172492784
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1628140703517588,1.2941974275564356
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.1677386934673367,1.288162147709119
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.17266331658291456,1.2823460976518328
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.17758793969849246,1.276735393295719
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.18251256281407036,1.271317384399634
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.18743718592964823,1.2660805150823629
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.19236180904522612,1.2610142033031984
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.19728643216080402,1.2561087363183128
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.20221105527638192,1.2513551796544653
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2071356783919598,1.2467452975698259
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.21206030150753769,1.2422714833170647
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.21698492462311558,1.237926697803899
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.22190954773869345,1.2337044154745629
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.22683417085427135,1.2295985764226582
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.23175879396984925,1.2256035438997461
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.23668341708542714,1.2217140665112796
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.24160804020100501,1.2179252444971236
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2465326633165829,1.2142324995820006
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2514572864321608,1.2106315479549128
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2563819095477387,1.2071183759985464
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2613065326633166,1.2036892184418897
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2662311557788945,1.200340538653486
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2711557788944724,1.1970690108302695
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2760804020100503,1.193871503868869
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.2810050251256282,1.1907450667335804
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.28592964824120604,1.187686915158571
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.29085427135678393,1.1846944195419984
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.29577889447236183,1.181765093907019
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.30070351758793973,1.1788965858196334
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3056281407035176,1.176086667166259
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3105527638190955,1.1733332257051763
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3154773869346734,1.1706342573157744
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.32040201005025126,1.167987858878067
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.32532663316582916,1.1653922217224089
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.33025125628140706,1.1628456255958877
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.33517587939698495,1.1603464330976014
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.34010050251256285,1.15789308454009
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.34502512562814075,1.1554840931986345
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.34994974874371865,1.153118040914077
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3548743718592965,1.1507935740182877
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3597989949748744,1.1485093995544893
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3647236180904523,1.146264281767392
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3696482412060302,1.144057038840523
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3745728643216081,1.1418865398603013
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.379497487437186,1.1397517019883554
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3844221105527639,1.137651487825293
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3893467336683417,1.1355849029507035
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3942713567839196,1.1335509936255352
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.3991959798994975,1.1315488446442643
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4041206030150754,1.1295775773253602
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4090452261306533,1.1276363476295916
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4139698492462312,1.1257243443966003
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4188944723618091,1.1238407876910055
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.42381909547738694,1.1219849272500337
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.42874371859296484,1.1201560410253448
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.43366834170854274,1.118353433812329
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.43859296482412063,1.1165764359606989
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.44351758793969853,1.1148244021607039
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.44844221105527643,1.113096710299746
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4533668341708543,1.1113927603845926
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.45829145728643217,1.10971197352475
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.46321608040201007,1.10805379097292
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.46814070351758796,1.106417673218754
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.47306532663316586,1.1048030991324314
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.47798994974874376,1.1032095651548235
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.48291457286432166,1.1016365845312661
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.48783919597989955,1.1000836865861716
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4927638190954774,1.0985504160359152
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.4976884422110553,1.097036332337618
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5026130653266332,1.0955410090716142
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.507537688442211,1.094064033355552
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.512462311557789,1.0926050052882148
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5173869346733668,1.09116353742129
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5223115577889448,1.089739254257426
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5272361809045226,1.0883317917730357
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5321608040201006,1.0869407969644107
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5370854271356784,1.0855659274158
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5420100502512564,1.0842068508882023
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5469346733668342,1.082863244927698
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.551859296482412,1.0815347964922282
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.55678391959799,1.0802212015957944
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5617085427135678,1.07892216496912
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5666331658291458,1.0776373997358757
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5715577889447236,1.0763666271036247
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5764824120603016,1.0751095760686995
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5814070351758794,1.0738659831342718
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5863316582914573,1.072635592040913
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5912562814070352,1.0714181535089984
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.5961809045226131,1.0702134249923376
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.601105527638191,1.0690211704424546
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6060301507537689,1.0678411600829736
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6109547738693468,1.0666731701935985
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6158793969849247,1.0655169829032083
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6208040201005025,1.0643723859916074
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6257286432160805,1.0632391726995096
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6306532663316583,1.06211714154635
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6355778894472363,1.0610060961555403
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6405025125628141,1.0599058450868166
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.645427135678392,1.0588162016753309
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6503517587939699,1.0577369838771715
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6552763819095477,1.056668014121006
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6602010050251257,1.0556091191655639
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6651256281407035,1.054560129962682
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6700502512562815,1.05352088152566
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6749748743718593,1.0524912128026847
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6798994974874373,1.051470966555084
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6848241206030151,1.050459989240204
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.689748743718593,1.0494581308986919
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6946733668341709,1.0484652450459975
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.6995979899497488,1.0474811885678978
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7045226130653267,1.0465058216198775
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7094472361809046,1.0455390075301891
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7143718592964825,1.04458061270644
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7192964824120603,1.0436305065455498
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7242211055276382,1.042688561346939
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7291457286432161,1.0417546522288066
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.734070351758794,1.0408286570473722
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7389949748743719,1.039910456318954
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7439195979899498,1.0389999331447677
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7488442211055277,1.038096973138333
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7537688442211056,1.03720146435538
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7586934673366834,1.036313297226156
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7636180904522614,1.035432364490033
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7685427135678392,1.0345585611323256
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7734673366834172,1.0336917843232287
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.778391959798995,1.0328319333587923
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.783316582914573,1.0319789096038532
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7882412060301508,1.0311326164368468
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7931658291457286,1.0302929591964245
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.7980904522613066,1.029459845129809
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8030150753768844,1.028633183342817
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8079396984924624,1.0278128847514911
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8128643216080402,1.0269988620352737
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8177889447236182,1.026191029591669
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.822713567839196,1.0253893034923354
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8276381909547739,1.0245936014405557
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8325628140703518,1.0238038427300309
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8374874371859297,1.0230199482049551
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8424120603015076,1.0222418402213185
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8473366834170855,1.021469442609395
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8522613065326634,1.0207026806373758
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8571859296482413,1.019941480976101
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8621105527638191,1.0191857716648536
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.867035175879397,1.018435482078181
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8719597989949749,1.0176905428936984
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8768844221105528,1.0169508860608514
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8818090452261307,1.0162164447705933
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8867336683417086,1.0154871534259526
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8916582914572865,1.0147629476134568
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.8965829145728643,1.0140437640753834
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9015075376884423,1.0133295406828098
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9064321608040201,1.0126202164094344
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9113567839195981,1.0119157313061444
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9162814070351759,1.011216026476303
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9212060301507539,1.0105210440517345
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9261306532663317,1.0098307271693796
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9310552763819095,1.0091450199486038
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9359798994974875,1.008463867469135
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9409045226130653,1.0077872157496082
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9458291457286433,1.0071150117266996
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9507537688442211,1.0064472032348313
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9556783919597991,1.005783738986426
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9606030150753769,1.0051245685526946
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9655276381909548,1.0044696423449428
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9704522613065327,1.0038189115963745
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9753768844221106,1.0031723283443807
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9803015075376885,1.0025298454132987
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9852261306532664,1.0018914163976227
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9901507537688443,1.0012569956456567
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.9950753768844222,1.0006265382435922
+(a) upper till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",1.0,1.0
+(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",0.0,1.0
+(a) upper till,,"Normalised mean effective stress, $p'/p'_{cs}$","Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$",1.0,1.0
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.13497877208033615,1.6506418745012479
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.5764280217372671,1.3233495601072638
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.2622750729739569,1.282553670336006
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.24761281696069604,1.1603869876286983
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.34885044504474844,1.2657010451854904
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.6373999865701786,1.1366820011679768
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.4617708095657182,1.1588669669152443
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.5696697683193424,1.0846799811678387
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.17730428328166617,1.3047057904986712
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.22679298336478462,1.4400168627417491
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.2322136419144953,1.4795618986241557
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.34442738182377614,1.2706526503676852
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.2971684132556318,1.1994033944383458
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.34560021816341546,1.2147362211405788
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.3715670107497566,1.202514764971544
+(b) lower till,"maximum stress ratio, TXC tests","Normalised mean effective stress, $p'/p'_{cs}$",,0.3795222579066714,1.2195180931177518
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.02,2.3646855687309216
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.02492462311557789,2.252898925989487
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.029849246231155778,2.165282963731038
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.03477386934673367,2.093747645641511
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.03969849246231156,2.033619589564431
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.04462311557788945,1.9819688491323568
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.04954773869346733,1.936844503725452
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.05447236180904523,1.8968860152820997
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.059396984924623114,1.8611090971468855
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.06432160804020101,1.8287800840692685
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.0692462311557789,1.7993384022115881
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.07417085427135679,1.7723466885664465
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.07909547738693468,1.747457558731117
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.08402010050251257,1.7243907983918108
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.08894472361809046,1.7029173027122835
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.09386934673366835,1.6828475119860111
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.09879396984924624,1.664022919764685
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.10371859296482412,1.646309727739865
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.10864321608040202,1.6295940304968726
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.1135678391959799,1.6137781099615502
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.1184924623115578,1.5987775476661847
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.12341708542713568,1.5845189484661681
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.12834170854271357,1.5709381274351777
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.13326633165829146,1.5579786518396948
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.13819095477386933,1.5455906583218557
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.14311557788944723,1.533729885547849
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.14804020100502513,1.5223568771266194
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.152964824120603,1.5114363202494756
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.1578894472361809,1.5009364933821001
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.1628140703517588,1.490828802237258
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.1677386934673367,1.4810873877128616
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.17266331658291456,1.4716887928792894
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.17758793969849246,1.4626116787153436
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.18251256281407036,1.4538365803211752
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.18743718592964823,1.4453456969224912
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.19236180904522612,1.437122710229089
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.19728643216080402,1.429152626700639
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.20221105527638192,1.4214216400623618
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2071356783919598,1.413917011047148
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.21206030150753769,1.4066269618523866
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.21698492462311558,1.399540583215171
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.22190954773869345,1.3926477523484533
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.22683417085427135,1.3859390602586321
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.23175879396984925,1.379405747193992
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.23668341708542714,1.3730396451628752
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.24160804020100501,1.3668331266179037
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2465326633165829,1.3607790585339634
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2514572864321608,1.3548707612177266
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2563819095477387,1.3491019712790377
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2613065326633166,1.3434668082725953
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2662311557788945,1.3379597445845066
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2711557788944724,1.3325755781944748
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2760804020100503,1.3273094079922858
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.2810050251256282,1.3221566113681993
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.28592964824120604,1.3171128238319598
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.29085427135678393,1.312173920445337
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.29577889447236183,1.3073359988791258
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.30070351758793973,1.302595363928049
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3056281407035176,1.297948513336501
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3105527638190955,1.293392124805017
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3154773869346734,1.288923044062111
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.32040201005025126,1.2845382738990039
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.32532663316582916,1.2802349640760315
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.33025125628140706,1.2760104020194023
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.33517587939698495,1.271862004235651
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.34010050251256285,1.267787308378775
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.34502512562814075,1.2637839659117789
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.34994974874371865,1.2598497353103078
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3548743718592965,1.2559824757613145
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3597989949748744,1.2521801413143934
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3647236180904523,1.2484407754475533
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3696482412060302,1.2447625060129062
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3745728643216081,1.2411435405310438
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.379497487437186,1.2375821618058056
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3844221105527639,1.2340767238337864
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3893467336683417,1.2306256479852726
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3942713567839196,1.227227419435418
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.3991959798994975,1.223880583826363
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4041206030150754,1.2205837441427065
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4090452261306533,1.217335557784278
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4139698492462312,1.2141347338215422
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4188944723618091,1.2109800304202178
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.42381909547738694,1.2078702524228244
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.42874371859296484,1.2048042490758961
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.43366834170854274,1.2017809118925253
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.43859296482412063,1.1987991726407425
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.44351758793969853,1.195858001449006
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.44844221105527643,1.1929564050207615
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4533668341708543,1.1900934249506794
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.45829145728643217,1.1872681361357362
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.46321608040201007,1.184479645274846
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.46814070351758796,1.181727089451226
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.47306532663316586,1.17900963479211
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.47798994974874376,1.1763264752008413
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.48291457286432166,1.1736768311567292
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.48783919597989955,1.1710599485783997
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4927638190954774,1.1684750977466773
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.4976884422110553,1.1659215722833205
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5026130653266332,1.1633986881821923
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.507537688442211,1.16090578288969
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.512462311557789,1.1584422144314797
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5173869346733668,1.15600736058278
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5223115577889448,1.153600618079637
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5272361809045226,1.1512214018687943
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5321608040201006,1.148869144393934
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5370854271356784,1.1465432949162022
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5420100502512564,1.144243318867078
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5469346733668342,1.1419686972317644
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.551859296482412,1.1397189259614062
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.55678391959799,1.137493515412537
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5617085427135678,1.135291989812272
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5666331658291458,1.1331138867478443
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5715577889447236,1.1309587566791792
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5764824120603016,1.1288261624732767
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5814070351758794,1.1267156789592507
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5863316582914573,1.1246268925029397
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5912562814070352,1.1225594006000748
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.5961809045226131,1.1205128114870466
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.601105527638191,1.1184867437683703
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6060301507537689,1.1164808260600065
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6109547738693468,1.114494696647734
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6158793969849247,1.1125280031598295
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6208040201005025,1.110580402253342
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6257286432160805,1.1086515593132975
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6306532663316583,1.1067411481641998
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6355778894472363,1.1048488507932388
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6405025125628141,1.1029743570846386
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.645427135678392,1.1011173645646206
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6503517587939699,1.0992775781564745
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6552763819095477,1.0974547099452698
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6602010050251257,1.0956484789517527
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6651256281407035,1.09385861091501
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6700502512562815,1.0920848380834922
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6749748743718593,1.0903268990140218
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6798994974874373,1.0885845383784192
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6848241206030151,1.0868575067774107
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.689748743718593,1.0851455605614904
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6946733668341709,1.0834484616584295
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.6995979899497488,1.0817659774071415
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7045226130653267,1.0800978803976264
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7094472361809046,1.0784439483167299
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7143718592964825,1.0768039637994673
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7192964824120603,1.075177714285677
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7242211055276382,1.0735649918817745
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7291457286432161,1.0719655932273924
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.734070351758794,1.0703793193667062
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7389949748743719,1.0688059756242436
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7439195979899498,1.0672453714849996
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7488442211055277,1.0656973204786766
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7537688442211056,1.0641616400678826
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7586934673366834,1.0626381515401269
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7636180904522614,1.0611266799034618
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7685427135678392,1.0596270537856223
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7734673366834172,1.058139105336528
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.778391959798995,1.0566626701340118
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.783316582914573,1.0551975870926504
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7882412060301508,1.0537436983755748
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7931658291457286,1.0523008493091468
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.7980904522613066,1.050868888300391
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8030150753768844,1.0494476667570736
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8079396984924624,1.0480370390103337
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8128643216080402,1.0466368622397657
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8177889447236182,1.0452469964008606
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.822713567839196,1.0438673041547226
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8276381909547739,1.0424976507999726
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8325628140703518,1.0411379042067583
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8374874371859297,1.0397879347527965
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8424120603015076,1.0384476152613695
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8473366834170855,1.0371168209412083
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8522613065326634,1.0357954293281921
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8571859296482413,1.0344833202288024
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8621105527638191,1.0331803756652633
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.867035175879397,1.031886479822315
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8719597989949749,1.03060151899556
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8768844221105528,1.0293253815413232
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8818090452261307,1.0280579578279827
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8867336683417086,1.0267991401887095
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8916582914572865,1.0255488228755754
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.8965829145728643,1.0243069020149784
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9015075376884423,1.0230732755643426
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9064321608040201,1.0218478432700486
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9113567839195981,1.0206305066265529
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9162814070351759,1.0194211688366557
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9212060301507539,1.0182197347728816
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9261306532663317,1.017026110939934
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9310552763819095,1.0158402054381863
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9359798994974875,1.0146619279281814
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9409045226130653,1.0134911895960994
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9458291457286433,1.0123279031201686
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9507537688442211,1.0111719826379855
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9556783919597991,1.0100233437147146
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9606030150753769,1.0088819033121437
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9655276381909548,1.0077475797585604
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9704522613065327,1.0066202927194337
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9753768844221106,1.005499963168864
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9803015075376885,1.0043865133617877
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9852261306532664,1.0032798668069072
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9901507537688443,1.0021799482403226
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,0.9950753768844222,1.0010866835998504
+(b) lower till,Tantivangphaisal et al. (2026),"Normalised mean effective stress, $p'/p'_{cs}$",,1.0,1.0
+(b) lower till,,"Normalised mean effective stress, $p'/p'_{cs}$",,0.0,1.0
+(b) lower till,,"Normalised mean effective stress, $p'/p'_{cs}$",,1.0,1.0

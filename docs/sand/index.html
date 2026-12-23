@@ -1,0 +1,120 @@
+---
+layout: default
+title: "Sand walkthrough"
+math: true
+walkthrough: sand
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="ic-mage-m02-hca-hca-sand-model-calibration-walkthrough-using-dunkirk-sand-in-situ-and-laboratory-test-data">IC-MAGE-M02-HCA (HCA-sand model) calibration walkthrough using Dunkirk sand in-situ and laboratory test data</h1>
+<span class="paragraph">This walkthrough takes you through an example calibration of the IC-MAGE-M02-HCA model using Dunkirk sand
+in-situ and laboratory test data. The constitutive model is an elasto-plastic base model coupled with a
+modified version of the High-Cycle Accumulation (HCA) framework for sands. The in-situ profiles with depth
+are presented first. They are followed by three calibration parts (A, B and C). Each part is accompanied
+by illustrative notebooks. The parameter values shown are those of Tantivangphaisal et al. (2025).</span>
+<span class="paragraph"><a href="A1-very-small-strain-stiffness.html">Part A</a> and <a href="B1-critical-state-line.html">Part B</a> present the low-cycle model calibration (the soil's response to monotonic, stage-wise loading).
+The elasto-plastic base model is state parameter-based, with non-linear elasticity and a Mohr-Coulomb yield surface, which
+hardens and softens with the state parameter of Been and Jefferies (1985). <a href="C1-strain-amplitude.html">Part C</a> fits the high-cycle
+accumulation to drained and undrained cyclic triaxial tests, with the calibrated low-cycle model as an
+input.</span>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Notebook</th>
+<th>What is calibrated</th>
+<th>Data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Site profile</td>
+<td><a href="0b-site-profile.html">sand_0b_site_profile</a></td>
+<td>initial state: \(e_0\), \(p'_0\), \(\psi_0\)</td>
+<td>in-situ \(u_0\), \(e_0\), \(K_0\) and unit weight profiles</td>
+</tr>
+<tr>
+<td>A. Non-linear elastic response</td>
+<td><a href="A1-very-small-strain-stiffness.html">sand_A1_very_small_strain_stiffness</a></td>
+<td>\(G_{ref}\), \(m_G\), \(\nu\)</td>
+<td>in-situ SCPT</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="A2-stiffness-reduction.html">sand_A2_stiffness_reduction</a></td>
+<td>\(a\), \(b\)</td>
+<td>tangent stiffness of the drained TXC tests, local strain instrumentation, up to shear strain \(E_d\) = 1 %</td>
+</tr>
+<tr>
+<td>B. Elasto-plastic response</td>
+<td><a href="B1-critical-state-line.html">sand_B1_critical_state_line</a></td>
+<td>\(e_{cs,ref}\), \(\lambda\), \(\xi\)</td>
+<td>critical state line of Taborda et al. (2020)</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="B2-strength.html">sand_B2_strength</a></td>
+<td>\(\phi'_{cs}\), \(k\)</td>
+<td>drained TXC tests, peak and end of test</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="B3-dilatancy.html">sand_B3_dilatancy</a></td>
+<td>\(l\), \(R_{G,min}\)</td>
+<td>drained TXC tests, after peak</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="B4-single-element.html">sand_B4_single_element</a></td>
+<td><em>check of the full low-cycle model, no additional parameters</em></td>
+<td>drained TXC tests</td>
+</tr>
+<tr>
+<td>C. High-cycle accumulation response</td>
+<td><a href="C1-strain-amplitude.html">sand_C1_strain_amplitude</a></td>
+<td>calculation of \(\varepsilon^{ampl}\) with the model parameters calibrated in <a href="A1-very-small-strain-stiffness.html">Part A</a>. No additional parameters are calibrated here.</td>
+<td>–</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="C2-cyclic-data.html">sand_C2_cyclic_data</a></td>
+<td><em>inspect test data only</em></td>
+<td>drained and undrained cyclic triaxial tests, \(N\) up to 10 000</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="C3-hca-calibration.html">sand_C3_hca_calibration</a></td>
+<td>direction \(\phi'_{dir}\), 6 magnitude parameters, \(K_{ref,HCA}\)</td>
+<td>drained and undrained cyclic triaxial tests</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="C3b-staged-calibration.html">sand_C3b_staged_calibration</a></td>
+<td>the 5 magnitude parameters \(C_{ampl}\), \(C_p\), \(C_Y\), \(C_{N1}\), \(C_{N2}\), one function at a time, with \(C_e\) = 0. Can be used instead of the automatic calibration in <a href="C3-hca-calibration.html">C3</a></td>
+<td>drained cyclic triaxial tests at one density</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="C4-summary.html">sand_C4_summary</a></td>
+<td>export the parameter set</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph"><a href="C1-strain-amplitude.html">Part C</a> uses <a href="A1-very-small-strain-stiffness.html">Part A</a> for the strain amplitude of each cycle, and the critical state friction angle of
+<a href="B1-critical-state-line.html">Part B</a> for the stress ratio function.</span>
+<span class="paragraph">The <a href="../index.html#references">references</a>, the <a href="../index.html#number-of-cycles-and-start-of-accumulation">definition of the number of cycles \(N\)</a> and a short
+description of the <a href="../index.html#high-cycle-accumulation-framework">high-cycle accumulation framework</a> are on the home page.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="conventions">Conventions</h3>
+<ul>
+<li>Strains are fractions (m/m) in all files and code. They are shown in % on illustrative figures.</li>
+<li>Effective stresses are marked with a prime, in units of kPa, and a compression positive sign convention
+  is used.</li>
+<li>In triaxial conditions \(p' = (\sigma'_{axial} + 2\sigma'_{radial})/3\) and
+  \(q = \sigma_{axial} - \sigma_{radial}\). The second invariant is \(J = |q|/\sqrt{3}\).</li>
+<li>The shear strain is \(E_d = \tfrac{2}{\sqrt{3}}(\varepsilon_{axial} - \varepsilon_{radial})\) and the
+  triaxial shear strain is \(\varepsilon_s = \varepsilon_{axial} - \varepsilon_{vol}/3\).</li>
+<li>Red dashed lines use the values from Tantivangphaisal et al. (2025). In B4 each simulation has the colour of
+  its test.</li>
+</ul></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div>Next: <a href="0b-site-profile.html">0b · Site profile</a></div></div></span>
+</div>{% endraw %}

@@ -1,0 +1,283 @@
+panel,series,x_label,y_label,x,y
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0020449196662889555
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.003128927473902519
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.004455021873118058
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.006252574820523569
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.008970121645078176
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.012395941183211275
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.013363630077066447
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.017052890575843735
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.020325230003326738
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.02586182517082144
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.03226550096906963
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.03889657067351439
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.046428714604685464
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.05616949560124547
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.06650713664204266
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.07639527442167283
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.08673574947948222
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.09840393688720808
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.11044043967781064
+(a),CK(133)92-0.1,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.12228355580903603
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.019738417029319586
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.028472555927740898
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.038860981360914364
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.050864899320798816
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.06277879172442181
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.07112863286503075
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.08679757977167336
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.0983984076433828
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.11431438807894365
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.12986431060469744
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.1444674090940006
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.16010551264214273
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.17759848747726803
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.19534387653497953
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.2145164561154536
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.2360741773126263
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.26097669496815223
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.2875686891524064
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.31903074272761445
+(a),CK(133)92-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.3558125027658528
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.08476315335142112
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61067,0.12923991331859727
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.59426,0.18056792489171528
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.17851,0.22920287830252772
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.7302,0.26162745206555316
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.8401,0.28861454975607753
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.4599,0.3177565012680045
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.1222,0.348470559608704
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",45.2956,0.3849128342537827
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",72.9563,0.4205215712663026
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",117.509,0.46067023086641923
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",189.268,0.4957722978525558
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",304.848,0.5320920372563659
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",491.011,0.5688076996616108
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",790.857,0.6078373080788149
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1273.81,0.6496713186860978
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2051.69,0.6921941153472292
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3304.6,0.7357447984568652
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5322.62,0.7839932819918377
+(a),CK(133)92-0.375,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",8573.0,0.8405267580115063
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.10741281171853839
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.1613520942333902
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.2250032162212801
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.2883178436941014
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.3291545283466617
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.3610753925878639
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.39677888004770784
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.43929363746957456
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.4781007276010081
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.5258300835078128
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.575917720484735
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.6224030028272143
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.6699259854217728
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.7241119842064025
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.778275279011439
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.8334609150556092
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.9021567355132919
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.9636528505848636
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,1.0358468421708555
+(a),CK(133)92-0.5,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,1.1310190249860226
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.027318207694942823
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61825,0.04399002263634486
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61874,0.06418994528765805
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.23778,0.0904494884084666
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.8578,0.11937661102158997
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0977,0.15064681689790196
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9588,0.18752765363639037
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0619,0.2314703718853668
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0295,0.2813476205657336
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.1055,0.3307669264145525
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.158,0.37700905890212155
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.301,0.4248789267648294
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.519,0.4765806965960749
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.917,0.528338251203242
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",844.593,0.5815779264671531
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1366.76,0.6387640689345585
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2211.77,0.6975445736713413
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3579.2,0.7603816026452331
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5792.05,0.8316050922645516
+(a),CK(133)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9373.0,0.9089454274357361
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.029542173622439046
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62893,0.04450561159947511
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65343,0.06361948646869132
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32225,0.08877138574706003
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.04067,0.11858441459919315
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4688,0.15434248106241955
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6819,0.19684303606554132
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.4316,0.24305210981563877
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.571,0.29070093468717983
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7479,0.3460653471997738
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.533,0.40485965225104037
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.258,0.46282804276894607
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",349.013,0.5222063153117741
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.519,0.5816030930242146
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",926.079,0.6440910430016863
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1508.52,0.7125632650999021
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2457.28,0.7895720043994298
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4002.75,0.877884658560755
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6520.22,0.9816442587115423
+(a),DK(266)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10621.0,1.1017553101121562
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.031257517616407104
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62885,0.04134495234439144
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65316,0.05382024726692858
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32161,0.06842036032863316
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.03927,0.08518524423516668
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4659,0.10600301355838113
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6763,0.1322843386327346
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.421,0.16178425846117828
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.5513,0.19299489696966945
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7118,0.23332753889293337
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.468,0.27978655653610907
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.142,0.328328898125797
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",348.805,0.3798962355071448
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.152,0.4375630050270856
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",925.437,0.4988943400889945
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1507.4,0.5625656699510734
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2455.33,0.6286121585055446
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3999.38,0.7000820039066853
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6514.4,0.7744985936164336
+(a),EK(400)73-0.3,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10611.0,0.8502250817908945
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.00288889,0.000162976
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.00442011,0.00025397399999999996
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0062929399999999995,0.000374191
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.008828919999999999,0.000599444
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0126258,0.0015076500000000001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0173844,0.00276623
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0188877,0.000801255
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0240797,0.0016295099999999998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.028716400000000003,0.0015483799999999998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.036456999999999996,0.0035822799999999998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0453951,0.00566701
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0547207,0.0068772899999999994
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0648736,0.0124097
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0788263,0.012027399999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0936868,0.0101869
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.107745,0.009758909999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.12248700000000001,0.008041949999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.139146,0.00275507
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.15615099999999998,-0.00407062
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.172876,-0.00553507
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0262258,0.011710100000000001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0381571,0.015751599999999998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.052488,0.019951
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0704873,0.0175791
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0867803,0.022963
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0970637,0.0323389
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.11834700000000001,0.0399054
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.132751,0.0511126
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.15376299999999998,0.0611453
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.173961,0.072115
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.19401,0.07843900000000001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.21595799999999998,0.0833339
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.241166,0.0859192
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.265447,0.0937258
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.291516,0.10285699999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.321815,0.10883799999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.358467,0.10760399999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.396419,0.11119899999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.439888,0.12283999999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.490157,0.13938
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.119861,0.00209464
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.18274400000000002,0.00397634
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.255305,0.00658498
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.32392,0.014684299999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.369615,0.020588799999999997
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.407691,0.0240239
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.448756,0.0288905
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.49153199999999997,0.0434699
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.54266,0.052477199999999995
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.592268,0.0659022
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.648772,0.0727566
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.6978179999999999,0.0833401
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.748318,0.0969333
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.7992859999999999,0.11108299999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.853767,0.12256199999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.912442,0.131882
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.971876,0.14347
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.03226,0.160063
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0985399999999998,0.18371500000000002
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.17664,0.20672
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.15190399999999998,0.000546388
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.228183,0.00150755
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.318192,0.0031809800000000004
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.407713,0.00605817
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.465417,0.010422800000000001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.51022,0.0252912
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.560095,0.0417232
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.619227,0.061429500000000005
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.672786,0.0823372
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.7389910000000001,0.101638
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.808096,0.124559
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.871916,0.147649
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.9362820000000001,0.177388
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0103300000000002,0.204608
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0837599999999998,0.23523099999999997
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.15906,0.262376
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.2509,0.307464
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.3339999999999999,0.341389
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.42985,0.390166
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.5550599999999999,0.458579
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.038489999999999996,0.00407839
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0620544,0.0054077199999999995
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0905896,0.00716476
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.127629,0.010468400000000001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.168188,0.017931
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.211808,0.028097099999999996
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.263629,0.0353481
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.325422,0.0434325
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.395186,0.05667
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.463587,0.0764913
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.528185,0.0890977
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.595255,0.10036699999999998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.66776,0.11194799999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.740313,0.12381
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.8149150000000001,0.136268
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.895109,0.149092
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.976986,0.167191
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.06462,0.185518
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.1645,0.201521
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.2718,0.22876300000000002
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.040129899999999996,0.014234
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0603736,0.0217897
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0863558,0.0309246
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.120306,0.043940599999999996
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.160537,0.059402
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.20888099999999998,0.0775751
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.265963,0.100683
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.328193,0.125128
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.392116,0.15129
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.466647,0.180678
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.545515,0.212965
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.623224,0.244984
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.702763,0.278001
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.7821899999999999,0.31153600000000004
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.8659,0.346245
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.957797,0.383636
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0608899999999999,0.426662
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.17902,0.476353
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.3178,0.534772
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.4774,0.606241
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0128502,0.0518016
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0175756,0.0682998
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0244342,0.0882854
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.035838999999999996,0.110079
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0497559,0.134373
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0726745,0.160585
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.105437,0.189267
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.141051,0.22063400000000002
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.17908,0.252263
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.231219,0.28832599999999997
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.294098,0.324193
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.358765,0.361014
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.429207,0.39577199999999996
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.508996,0.431009
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.592205,0.469709
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.6798529999999999,0.506103
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.770406,0.5432969999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.867538,0.5843039999999999
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.9690310000000001,0.62531
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.07259,0.665563
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",0.0,0.0
+(b),,"Accumulated shear strain, $E_d^{acc}$: %","Accumulated volumetric strain, $\varepsilon_{vol}^{acc}$: %",1.0,0.0

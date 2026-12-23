@@ -1,0 +1,18 @@
+/_site/
+/docs/_site/
+.jekyll-cache/
+.jekyll-metadata
+__pycache__/
+.venv/
+~$*
+.env
+/review/
+
+# Development process and references: kept locally, never published
+/dev/
+NOTES*.md
+*_PLAN*.md
+EDITORIAL_*.md
+REVIEW_*.md
+TUTORIAL_GUIDE.md
+STYLE_PROPOSAL.md

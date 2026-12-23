@@ -1,0 +1,1121 @@
+panel,series,x_label,y_label,x,y
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.000968921
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49238,0.0013197600000000001
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.22721,0.00170174
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.32386,0.00234227
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.96048,0.0032772499999999998
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.40294,0.00403845
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.048,0.0050988200000000004
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",16.4879,0.00708009
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",24.6063,0.009258220000000001
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",36.7221,0.011851200000000001
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",54.8035,0.0145764
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",81.7879,0.0169732
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",122.059,0.018855
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",182.159,0.0175498
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",271.851,0.016994699999999998
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",405.707,0.0236028
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",605.471,0.022979700000000002
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",903.596,0.0211352
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1348.51,0.0215509
+$q_{av}$ = -25 kPa,qm-25qc10,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2012.5,0.0241544
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.00094371432212085
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49238,0.0012760639163565172
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.22721,0.0016881976318995524
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.32386,0.002185164068333667
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.96048,0.002770139133500269
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.40294,0.0034453667097613604
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.048,0.004213094703094768
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",16.4879,0.005076294892986475
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",24.6063,0.00603902353515632
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",36.7221,0.0071066557917676115
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",54.8035,0.008285914566875257
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",81.7879,0.009584882040857053
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",122.059,0.011012972834809414
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",182.159,0.01258092682236248
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",271.851,0.014300809496579166
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",405.707,0.01618607228717329
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",605.471,0.01825153717986432
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",903.596,0.02051353278898988
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1348.51,0.022989921757905395
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2012.5,0.02570028474439717
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0028442700000000003
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.47894,0.00373253
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.18725,0.00486584
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.23481,0.006454239999999999
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.78408,0.00845997
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.07535,0.0106136
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",10.464,0.0136269
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",15.4756,0.0165928
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",22.8874,0.020162700000000002
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",33.849,0.0243474
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",50.0605,0.028345600000000002
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",74.0364,0.0320322
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",109.495,0.0367904
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",161.936,0.0431432
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",239.494,0.052127900000000005
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",354.196,0.0571273
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",523.833,0.0643755
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",774.716,0.0709467
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1145.76,0.0797224
+$q_{av}$ = -25 kPa,qm-25qc25,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1694.5,0.0885253
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0050121412760864865
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.47894,0.006729174486105046
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.18725,0.008846844880333025
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.23481,0.011388886039807773
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.78408,0.01436923151602447
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.07535,0.017796591198381187
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",10.464,0.021678901061163363
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",15.4756,0.026026679801780916
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",22.8874,0.03085502050414714
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",33.849,0.03618454016972094
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",50.0605,0.04204145835143938
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",74.0364,0.048457517762151237
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",109.495,0.05546953770525951
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",161.936,0.06311933070480887
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",239.494,0.07145337579931729
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",354.196,0.08052223568211739
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",523.833,0.09038103818273224
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",774.716,0.10108892923728668
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1145.76,0.11270911878326165
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1694.5,0.12530831174052345
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0066098699999999995
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.46646,0.00978981
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.1505,0.014093699999999999
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.15361,0.0198248
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.62463,0.0276696
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",6.78182,0.0359912
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",9.94525,0.046679399999999996
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",14.5843,0.05876870000000001
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",21.3872,0.0748655
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",31.3634,0.0910188
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",45.9931,0.10915899999999999
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",67.4469,0.129966
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",98.9079,0.153338
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",145.044,0.180393
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",212.701,0.217771
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",311.917,0.25650999999999996
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",457.413,0.289344
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",670.776,0.328437
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.664,0.379099
+$q_{av}$ = -25 kPa,qm-25qc50,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1442.5,0.43745399999999995
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.026501851427000837
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.46646,0.03525671487288455
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.1505,0.04594154837295268
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.15361,0.05862997795789122
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.62463,0.07333905528717037
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",6.78182,0.09005075282433199
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",9.94525,0.10873398708972155
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",14.5843,0.12936093524795858
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",21.3872,0.15191587532296613
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",31.3634,0.17639945819373193
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",45.9931,0.20282743996547065
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",67.4469,0.23122879604498076
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",98.9079,0.2616428769818921
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",145.044,0.29411638510319765
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",212.701,0.3287008284129455
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",311.917,0.3654494307025085
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",457.413,0.40441590480609013
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",670.776,0.4456523992403566
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.664,0.4892085870411362
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1442.5,0.5351300627456991
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0208775
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49981,0.0281985
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.24943,0.0370112
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.37372,0.049014999999999996
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",5.05993,0.0644197
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.58893,0.0825012
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.382,0.11363300000000001
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",17.0708,0.128335
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",25.6029,0.158794
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",38.3995,0.190738
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",57.5919,0.22529
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",86.3769,0.262094
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",129.549,0.300453
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",194.299,0.34153
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",291.411,0.380451
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",437.061,0.42256000000000005
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",655.509,0.463904
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.138,0.5021570000000001
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1474.52,0.5331469999999999
+$q_{av}$ = -25 kPa,qm-25qc75,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2211.5,0.561691
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.034472275859990034
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49981,0.04656444084364786
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.24943,0.06144019689142584
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.37372,0.07918659561673858
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",5.05993,0.09979910316738512
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.58893,0.12322105353148023
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.382,0.14938020055477647
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",17.0708,0.178212783801109
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",25.6029,0.20967796886861606
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",38.3995,0.24375958387205013
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",57.5919,0.2804634242190184
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",86.3769,0.3198137148150583
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",129.549,0.3618473171245025
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",194.299,0.40660921839090586
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",291.411,0.45414830421130414
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",437.061,0.5045152754989843
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",655.509,0.5577588418269489
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.138,0.613924089519734
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1474.52,0.673052301208181
+$q_{av}$ = -25 kPa,,"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2211.5,0.7351789607855554
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,1.0,0.000860913
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,1.51223,0.00113425
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,2.28682,0.00144357
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,3.45819,0.00194304
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,5.22957,0.00257229
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,7.90828,0.00327608
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,11.9591,0.00415946
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,18.0849,0.00530236
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,27.3484,0.0065772700000000005
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,41.3569,0.008239680000000001
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,62.5409,0.010446
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,94.576,0.012558599999999998
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,143.02,0.014670800000000001
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,216.279,0.0167793
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,327.062,0.019352400000000002
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,494.592,0.0222625
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,747.934,0.0247919
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,1131.04,0.026949599999999997
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,1710.39,0.028353200000000002
+$q_{av}$ = 50 kPa,qm50qc10,"Number of cycles, $N$",,2586.5,0.0301796
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.0,0.0009958104495940878
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.51223,0.0013595472857675344
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2.28682,0.0018133856190825572
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,3.45819,0.002363132033453048
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,5.22957,0.0030123988524614126
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,7.90828,0.0037638042539273686
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,11.9591,0.0046201237963956684
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,18.0849,0.005585091427679695
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,27.3484,0.006663832417502258
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,41.3569,0.007863105866028945
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,62.5409,0.009191315751969856
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,94.576,0.010658520395467228
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,143.02,0.012276392873315181
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,216.279,0.014058281686608462
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,327.062,0.016019138516022595
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,494.592,0.01817570579519693
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,747.934,0.020546474555301307
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1131.04,0.023151861030770726
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1710.39,0.026014400797900253
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2586.5,0.02915873573254125
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,1.0,0.00823883
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,1.49235,0.0109809
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,2.2271,0.0144482
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,3.3236,0.0197477
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,4.95996,0.0258397
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,7.40197,0.027972499999999997
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,11.0463,0.0382538
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,16.4849,0.0463061
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,24.6012,0.0544284
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,36.7135,0.0634969
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,54.7892,0.0724458
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,81.7644,0.0824718
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,122.021,0.09308
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,182.097,0.103187
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,271.752,0.113222
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,405.548,0.123399
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,605.218,0.13389299999999998
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,903.194,0.147487
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,1347.88,0.16079
+$q_{av}$ = 50 kPa,qm50qc25,"Number of cycles, $N$",,2011.5,0.177125
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.0,0.010310156239934759
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.49235,0.01392655704285242
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2.2271,0.018400673610036077
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,3.3236,0.02378063437506105
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,4.95996,0.030092410821889477
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,7.40197,0.037350088999296566
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,11.0463,0.045566122878804696
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,16.4849,0.05475859578853667
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,24.6012,0.0649553848382612
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,36.7135,0.07619556514265227
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,54.7892,0.08852957114487427
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,81.7644,0.10201844574385534
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,122.021,0.11673289784341859
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,182.097,0.13275191935594038
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,271.752,0.15016290039928268
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,405.548,0.16905968092940657
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,605.218,0.18954269211875518
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,903.194,0.21171799899652147
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1347.88,0.2356970756266524
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2011.5,0.2615955058648598
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,1.0,0.0406489
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,1.49289,0.051805500000000004
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,2.22872,0.0655274
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,3.32724,0.0835591
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,4.9672,0.09891080000000001
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,7.41549,0.113418
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,11.0705,0.12953599999999998
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,16.5271,0.14489
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,24.6731,0.16097
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,36.8343,0.177222
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,54.9895,0.19574599999999998
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,82.0934,0.21278999999999998
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,122.556,0.23018499999999997
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,182.963,0.24827500000000002
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,273.144,0.269882
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,407.775,0.291342
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,608.763,0.312818
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,908.817,0.338697
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,1356.76,0.36656900000000003
+$q_{av}$ = 50 kPa,qm50qc50,"Number of cycles, $N$",,2025.5,0.398666
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.0,0.029302020175671465
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.49289,0.03951765739436458
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2.22872,0.05210717996439468
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,3.32724,0.06717367648331686
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,4.9672,0.08475017243609867
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,7.41549,0.10483037629124531
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,11.0705,0.12739723347314377
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,16.5271,0.15244447767972266
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,24.6731,0.17998581724697654
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,36.8343,0.21006054809482397
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,54.9895,0.24273006952107934
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,82.0934,0.27807682863137223
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,122.556,0.3161984466364716
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,182.963,0.35720691917387
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,273.144,0.4012221873835443
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,407.775,0.448371832572064
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,608.763,0.49878737865518225
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,908.817,0.5526043244899966
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1356.76,0.6099585943702633
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2025.5,0.6709888896634135
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,1.0,0.0451622
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,1.45178,0.0539283
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,2.10765,0.0675225
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,3.05984,0.0902266
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,4.44221,0.11616199999999999
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,6.44909,0.140928
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,9.36264,0.177025
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,13.5925,0.219558
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,19.7332,0.257579
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,28.6482,0.31783
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,41.5908,0.383623
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,60.3805,0.463408
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,87.6589,0.549746
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,127.261,0.641424
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,184.755,0.746607
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,268.223,0.8595780000000001
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,389.399,0.9983509999999999
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,565.32,1.16255
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,820.719,1.35558
+$q_{av}$ = 50 kPa,qm50qc75,"Number of cycles, $N$",,1191.5,1.5893399999999998
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.0,0.05677492617916988
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1.45178,0.07485144208578257
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,2.10765,0.09672972452489899
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,3.05984,0.1225128992697863
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,4.44221,0.1521861484616914
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,6.44909,0.1856605633520349
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,9.36264,0.22281739756772828
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,13.5925,0.26354066471957655
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,19.7332,0.3077355956902739
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,28.6482,0.3553402667458598
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,41.5908,0.4063224393050015
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,60.3805,0.46067807331382365
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,87.6589,0.5184267060210291
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,127.261,0.5796062281965533
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,184.755,0.6442692901071323
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,268.223,0.7124776118751717
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,389.399,0.7843020426757457
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,565.32,0.8598205659291973
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,820.719,0.9391156382081958
+$q_{av}$ = 50 kPa,,"Number of cycles, $N$",,1191.5,1.0222737626843548
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,1.0,0.000988703
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,1.53648,0.00130941
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,2.36077,0.00194544
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,3.62727,0.0020536
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,5.57322,0.00235842
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,8.56314,0.00352574
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,13.1571,0.00656818
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,20.2156,0.010747999999999999
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,31.0608,0.0153654
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,47.7243,0.0221156
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,73.3274,0.0314064
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,112.666,0.042877399999999996
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,173.109,0.058904200000000004
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,265.978,0.0813788
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,408.67,0.10505300000000001
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,627.913,0.13173200000000002
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,964.775,0.15773
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,1482.36,0.183533
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,2277.61,0.219607
+$q_{av}$ = 125 kPa,qm125qc10,"Number of cycles, $N$",,3499.5,0.26102400000000003
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.0,0.005423852387566774
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.53648,0.007493576005232399
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2.36077,0.010097010267084445
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,3.62727,0.013270232207371311
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,5.57322,0.017036547496126965
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,8.56314,0.021414312542733082
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,13.1571,0.026424230639809677
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,20.2156,0.03209437127148884
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,31.0608,0.03846295142602408
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,47.7243,0.045579543908131404
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,73.3274,0.05350536769692379
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,112.666,0.06231363145438522
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,173.109,0.0720898073604655
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,265.978,0.08293208033112986
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,408.67,0.09495238351828819
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,627.913,0.10827720160756797
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,964.775,0.1230492931515159
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1482.36,0.13942951620041158
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2277.61,0.15759852188052176
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,3499.5,0.17776030443250404
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,1.0,0.0143351
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,1.49203,0.0199071
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,2.22616,0.027290799999999997
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,3.32151,0.0373526
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,4.9558,0.051413999999999994
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,7.39421,0.0690507
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,11.0324,0.09221939999999999
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,16.4607,0.12140000000000001
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,24.5599,0.156332
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,36.6442,0.196656
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,54.6744,0.24220499999999998
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,81.576,0.292061
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,121.714,0.34395200000000004
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,181.601,0.39334900000000006
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,270.955,0.439769
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,404.274,0.48659899999999995
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,603.19,0.533615
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,899.979,0.579021
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,1342.8,0.623023
+$q_{av}$ = 125 kPa,qm125qc25,"Number of cycles, $N$",,2003.5,0.672406
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.0,0.03128669766539737
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.49203,0.04236521535504141
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2.22616,0.056150788141780344
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,3.32151,0.07284539625487467
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,4.9558,0.09259782351792217
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,7.39421,0.1155356645054554
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,11.0324,0.14179746895508966
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,16.4607,0.17155790996190382
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,24.5599,0.20504451493887577
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,36.6442,0.24254805728943235
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,54.6744,0.28442932550659805
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,81.576,0.33112532428848657
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,121.714,0.3831566939483669
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,181.601,0.4411367355386302
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,270.955,0.5057844130832055
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,404.274,0.5779384489432443
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,603.19,0.6585792790770988
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,899.979,0.7488546429931273
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1342.8,0.8501126529161813
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2003.5,0.9639414627870038
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,1.0,0.208157
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,1.49568,0.281381
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,2.23704,0.369689
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,3.34589,0.47307699999999997
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,5.00437,0.594204
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,7.48491,0.736745
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,11.195,0.8971
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,16.7441,1.07361
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,25.0437,1.2724900000000001
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,37.4572,1.47925
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,56.0239,1.70619
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,83.7935,1.92997
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,125.328,2.1356
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,187.45,2.30254
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,280.364,2.4356
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,419.334,2.57557
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,627.187,2.71547
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,938.068,2.84423
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,1403.05,2.9656700000000003
+$q_{av}$ = 125 kPa,qm125qc50,"Number of cycles, $N$",,2098.5,3.0919700000000003
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.0,0.11274249351245175
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.49568,0.15353710712909
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2.23704,0.20480559017675154
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,3.34589,0.2676219936675226
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,5.00437,0.34296306052476777
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,7.48491,0.4318444648979898
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,11.195,0.5354657505916309
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,16.7441,0.6553407510243838
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,25.0437,0.7934135521661765
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,37.4572,0.9521746220272982
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,56.0239,1.1347871463608354
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,83.7935,1.3452427395149245
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,125.328,1.588580126630971
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,187.45,1.8714818884405027
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,280.364,2.191402399129343
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,419.334,2.5427529096450345
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,627.187,2.9284750600463667
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,938.068,3.351829771715294
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1403.05,3.816415454391763
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2098.5,4.326177856513821
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,1.0,0.343622
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,1.49089,0.432381
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,2.22275,0.521124
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,3.31387,0.638151
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,4.94061,0.7999970000000001
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,7.3659,1.00805
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,10.9817,1.24661
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,16.3725,1.55573
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,24.4096,1.88214
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,36.392,2.2356000000000003
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,54.2564,2.60643
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,80.8903,2.99274
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,120.598,3.3941600000000003
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,179.799,3.8031099999999998
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,268.06,4.20358
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,399.647,4.59365
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,595.829,4.97615
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,888.315,5.32457
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,1324.38,5.66864
+$q_{av}$ = 125 kPa,qm125qc75,"Number of cycles, $N$",,1974.5,6.03041
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.0,0.2066563049318351
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1.49089,0.2822195682141961
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,2.22275,0.37814304007272176
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,3.31387,0.49723096414141
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,4.94061,0.6424391482613242
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,7.3659,0.8171955335273712
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,10.9817,1.025788709737667
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,16.3725,1.2738129436232075
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,24.4096,1.5686635450031037
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,36.392,1.9201754851530817
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,54.2564,2.341485097551503
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,80.8903,2.8208387398449823
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,120.598,3.3482997829236893
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,179.799,3.92799640515754
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,268.06,4.564547594698222
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,399.647,5.263144173801925
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,595.829,6.0295465131844725
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,888.315,6.870120520389994
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1324.38,7.7918866891715055
+$q_{av}$ = 125 kPa,,"Number of cycles, $N$",,1974.5,8.80256320818374
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,1.0,0.00478019
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,1.49281,0.006783969999999999
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,2.22849,0.00936578
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,3.32672,0.012851999999999999
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,4.96617,0.0177603
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,7.41357,0.0251889
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,11.0671,0.035972899999999995
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,16.5211,0.0518535
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,24.6629,0.07516969999999999
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,36.817,0.109686
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,54.961,0.160875
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,82.0464,0.23678800000000003
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,122.48,0.343828
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,182.84,0.48837
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,272.946,0.679629
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,407.457,0.917513
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,608.257,1.17557
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,908.014,1.43587
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,1355.49,1.67183
+$q_{av}$ = 200 kPa,qm200qc10,"Number of cycles, $N$",,2023.5,1.8776000000000002
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1.0,0.013326699241576742
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1.49281,0.018030130533176047
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,2.22849,0.02386803892366545
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,3.32672,0.030915073068548776
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,4.96617,0.0392202125090988
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,7.41357,0.048820112182217636
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,11.0671,0.059752469954550774
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,16.5211,0.0720659211091688
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,24.6629,0.08582642458290805
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,36.817,0.10111983269733367
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,54.961,0.1180535876894275
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,82.0464,0.1367561828466556
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,122.48,0.157378548347674
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,182.84,0.18009378921682825
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,272.946,0.20509820447865457
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,407.457,0.23261281093605052
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,608.257,0.2628851528323679
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,908.014,0.2961912927548209
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1355.49,0.3328383351135412
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,2023.5,0.3731694647504106
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,1.0,0.012747
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,1.49195,0.0179187
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,2.22593,0.0244113
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,3.32098,0.0335546
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,4.95476,0.0459547
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,7.39227,0.0622345
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,11.0289,0.0837849
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,16.4547,0.112334
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,24.5496,0.147904
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,36.6269,0.189945
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,54.6456,0.237184
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,81.5288,0.29012
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,121.637,0.345496
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,181.477,0.40266599999999997
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,270.756,0.457235
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,403.955,0.5129090000000001
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,602.683,0.561839
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,899.176,0.605204
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,1341.53,0.643862
+$q_{av}$ = 200 kPa,qm200qc25,"Number of cycles, $N$",,2001.5,0.686877
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1.0,0.06173119438788702
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1.49195,0.08363094919559134
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,2.22593,0.11091345470299827
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,3.32098,0.14399890081815236
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,4.95476,0.1832100534730324
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,7.39227,0.22883208257118096
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,11.0289,0.2811789281474165
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,16.4547,0.34064510823455807
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,24.5496,0.4077351248435743
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,36.6269,0.4830935877877611
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,54.6456,0.5675151289111519
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,81.5288,0.6619636400469275
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,121.637,0.767586264512387
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,181.477,0.8857398556378291
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,270.756,1.0180145726917047
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,403.955,1.1662690904335942
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,602.683,1.3326795558440907
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,899.176,1.5197850925709033
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,1341.53,1.7305553773003055
+$q_{av}$ = 200 kPa,,"Number of cycles, $N$",,2001.5,1.9684634075555774
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.150348
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49238,-0.223348
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.22721,-0.3057
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.32386,-0.312314
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.96048,-0.343095
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.40294,-0.292625
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.048,-0.331974
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",16.4879,-0.404585
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",24.6063,-0.410101
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",36.7221,-0.390881
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",54.8035,-0.368296
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",81.7879,-0.455192
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",122.059,-0.768207
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",182.159,-1.55562
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",271.851,-2.35704
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",405.707,-2.03963
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",605.471,-3.01601
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",903.596,-4.20621
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1348.51,-4.83892
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2012.5,-4.74374
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.012013694943170427
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49238,0.01624322438312866
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.22721,0.021487117956000668
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.32386,0.02780896038735294
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.96048,0.0352483278877268
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.40294,0.0438327578406571
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.048,0.053589647599329285
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",16.4879,0.06455538440511215
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",24.6063,0.07677988805145093
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",36.7221,0.09032953080323256
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",54.8035,0.10528742825498259
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",81.7879,0.12175349424265958
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",122.059,0.13984399176068585
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",182.159,0.15969131419255922
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",271.851,0.1814438403553094
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",405.707,0.20526652173517176
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",605.471,0.2313404816875069
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",903.596,0.25986449187122074
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1348.51,0.29105503149402
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2012.5,0.325148268325012
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.25235
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.47894,-0.30946
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.18725,-0.385049
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.23481,-0.484507
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.78408,-0.59391
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.07535,-0.667686
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10.464,-0.735652
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",15.4756,-0.819693
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",22.8874,-0.935555
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",33.849,-1.04017
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",50.0605,-1.16742
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",74.0364,-1.30911
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",109.495,-1.35929
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",161.936,-1.36579
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",239.494,-1.4056
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",354.196,-1.51914
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",523.833,-1.46411
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",774.716,-1.41023
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1145.76,-1.21065
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1694.5,-0.714484
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.06076913048220955
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.47894,0.08155258005067331
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.18725,0.10716123903846012
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.23481,0.137866477090909
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.78408,0.17381705582927734
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.07535,0.21509461713149805
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10.464,0.261767398710805
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",15.4756,0.3139303742426397
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",22.8874,0.3717285379170806
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",33.849,0.43536728700508703
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",50.0605,0.5051120618483065
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",74.0364,0.5812858470473212
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",109.495,0.664262082528521
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",161.936,0.7544616750543157
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",239.494,0.8523468869570898
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",354.196,0.9584120214480295
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",523.833,1.0731863430246524
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",774.716,1.1972246346322601
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1145.76,1.3311044225411093
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1694.5,1.4754158239616906
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.316456
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.46646,-0.213489
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.1505,-0.0791834
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.15361,0.0904512
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.62463,0.299652
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.78182,0.608166
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",9.94525,0.845295
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",14.5843,1.23932
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",21.3872,1.45324
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",31.3634,2.20263
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",45.9931,2.83349
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",67.4469,3.59667
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",98.9079,4.35137
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",145.044,5.29137
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",212.701,6.372
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",311.917,7.88753
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",457.413,8.97511
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",670.776,10.1723
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.664,11.5874
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1442.5,13.2968
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.4416808797037628
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.46646,0.5861668892531808
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.1505,0.7615579861317301
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.15361,0.9684981436850192
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.62463,1.206590754506903
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.78182,1.4747763367171352
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",9.94525,1.7717122059950552
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",14.5843,2.0960479906027962
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",21.3872,2.446569869479887
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",31.3634,2.8222636537000247
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",45.9931,3.2222867767935157
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",67.4469,3.6459300345744174
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",98.9079,4.092565754927811
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",145.044,4.561595887338724
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",212.701,5.0524103735161745
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",311.917,5.564341574005404
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",457.413,6.096648919495485
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",670.776,6.648495067888986
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.664,7.218940922487434
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1442.5,7.806934173063421
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-2.66648
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49981,-3.38866
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.24943,-4.18915
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.37372,-5.08185
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.05993,-5.57575
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.58893,-5.76252
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.382,-5.37816
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",17.0708,-4.85211
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",25.6029,-4.4312
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",38.3995,-3.90981
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",57.5919,-2.67183
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",86.3769,-1.82307
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",129.549,-0.516708
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",194.299,0.692223
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",291.411,1.9134
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",437.061,3.32029
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",655.509,5.01147
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.138,7.34721
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1474.52,9.38002
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2211.5,12.1295
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.42501334843198924
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49981,0.5723878625849571
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.24943,0.7524851379356955
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.37372,0.965618550709089
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.05993,1.2108551200722473
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.58893,1.4865337437884725
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.382,1.790735876979967
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",17.0708,2.12158926693209
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",25.6029,2.477441086132588
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",38.3995,2.856872792898269
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",57.5919,3.2586607599411503
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",86.3769,3.681727355199765
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",129.549,4.1250699720336375
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",194.299,4.5877086044932565
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",291.411,5.068641163678651
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",437.061,5.5668250798584245
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",655.509,6.0811453653856615
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.138,6.610408516314516
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1474.52,7.153352290150323
+panel e,,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2211.5,7.708640050219856
+panel f,,"Number of cycles, $N$",,1.0,-0.138079
+panel f,,"Number of cycles, $N$",,1.51223,-0.125189
+panel f,,"Number of cycles, $N$",,2.28682,-0.106946
+panel f,,"Number of cycles, $N$",,3.45819,-0.0754093
+panel f,,"Number of cycles, $N$",,5.22957,-0.137729
+panel f,,"Number of cycles, $N$",,7.90828,-0.134027
+panel f,,"Number of cycles, $N$",,11.9591,-0.0662316
+panel f,,"Number of cycles, $N$",,18.0849,-0.1281
+panel f,,"Number of cycles, $N$",,27.3484,-0.0728241
+panel f,,"Number of cycles, $N$",,41.3569,-0.100266
+panel f,,"Number of cycles, $N$",,62.5409,-0.224766
+panel f,,"Number of cycles, $N$",,94.576,-0.356437
+panel f,,"Number of cycles, $N$",,143.02,-0.430432
+panel f,,"Number of cycles, $N$",,216.279,-0.407619
+panel f,,"Number of cycles, $N$",,327.062,-0.437914
+panel f,,"Number of cycles, $N$",,494.592,-0.589859
+panel f,,"Number of cycles, $N$",,747.934,-0.652309
+panel f,,"Number of cycles, $N$",,1131.04,-0.671616
+panel f,,"Number of cycles, $N$",,1710.39,-0.545004
+panel f,,"Number of cycles, $N$",,2586.5,-0.470254
+panel f,,"Number of cycles, $N$",,1.0,0.007252789691458888
+panel f,,"Number of cycles, $N$",,1.51223,0.009901108828741125
+panel f,,"Number of cycles, $N$",,2.28682,0.013204779880646238
+panel f,,"Number of cycles, $N$",,3.45819,0.01720561573923011
+panel f,,"Number of cycles, $N$",,5.22957,0.021929327162544372
+panel f,,"Number of cycles, $N$",,7.90828,0.027394258829085354
+panel f,,"Number of cycles, $N$",,11.9591,0.033619761640928766
+panel f,,"Number of cycles, $N$",,18.0849,0.040632000006348534
+panel f,,"Number of cycles, $N$",,27.3484,0.04846706682575252
+panel f,,"Number of cycles, $N$",,41.3569,0.057172699340340395
+panel f,,"Number of cycles, $N$",,62.5409,0.06680829991442581
+panel f,,"Number of cycles, $N$",,94.576,0.0774449325698023
+panel f,,"Number of cycles, $N$",,143.02,0.08916494991316319
+panel f,,"Number of cycles, $N$",,216.279,0.10206233073961557
+panel f,,"Number of cycles, $N$",,327.062,0.11624203640993869
+panel f,,"Number of cycles, $N$",,494.592,0.13182122538853738
+panel f,,"Number of cycles, $N$",,747.934,0.14892877839905042
+panel f,,"Number of cycles, $N$",,1131.04,0.167706373147164
+panel f,,"Number of cycles, $N$",,1710.39,0.18830964291435678
+panel f,,"Number of cycles, $N$",,2586.5,0.21090779647991797
+panel f,,"Number of cycles, $N$",,1.0,-0.503066
+panel f,,"Number of cycles, $N$",,1.49235,-0.608332
+panel f,,"Number of cycles, $N$",,2.2271,-0.733385
+panel f,,"Number of cycles, $N$",,3.3236,-0.828518
+panel f,,"Number of cycles, $N$",,4.95996,-0.918708
+panel f,,"Number of cycles, $N$",,7.40197,-1.04563
+panel f,,"Number of cycles, $N$",,11.0463,-0.882343
+panel f,,"Number of cycles, $N$",,16.4849,-1.3568
+panel f,,"Number of cycles, $N$",,24.6012,-1.41252
+panel f,,"Number of cycles, $N$",,36.7135,-1.48352
+panel f,,"Number of cycles, $N$",,54.7892,-1.52598
+panel f,,"Number of cycles, $N$",,81.7644,-1.62773
+panel f,,"Number of cycles, $N$",,122.021,-1.63437
+panel f,,"Number of cycles, $N$",,182.097,-1.55004
+panel f,,"Number of cycles, $N$",,271.752,-1.37182
+panel f,,"Number of cycles, $N$",,405.548,-1.142
+panel f,,"Number of cycles, $N$",,605.218,-0.507528
+panel f,,"Number of cycles, $N$",,903.194,0.0106073
+panel f,,"Number of cycles, $N$",,1347.88,0.970195
+panel f,,"Number of cycles, $N$",,2011.5,2.13494
+panel f,,"Number of cycles, $N$",,1.0,0.15468040028074917
+panel f,,"Number of cycles, $N$",,1.49235,0.2087109424807625
+panel f,,"Number of cycles, $N$",,2.2271,0.27539495894813787
+panel f,,"Number of cycles, $N$",,3.3236,0.35534483948868834
+panel f,,"Number of cycles, $N$",,4.95996,0.4488161203546537
+panel f,,"Number of cycles, $N$",,7.40197,0.5558623532972444
+panel f,,"Number of cycles, $N$",,11.0463,0.6764880161697374
+panel f,,"Number of cycles, $N$",,16.4849,0.8107544615295845
+panel f,,"Number of cycles, $N$",,24.6012,0.9588375030590568
+panel f,,"Number of cycles, $N$",,36.7135,1.1210423420560378
+panel f,,"Number of cycles, $N$",,54.7892,1.2977987924275167
+panel f,,"Number of cycles, $N$",,81.7644,1.489642197172393
+panel f,,"Number of cycles, $N$",,122.021,1.6971908621328078
+panel f,,"Number of cycles, $N$",,182.097,1.921116812537931
+panel f,,"Number of cycles, $N$",,271.752,2.1621371530905003
+panel f,,"Number of cycles, $N$",,405.548,2.4209761958263853
+panel f,,"Number of cycles, $N$",,605.218,2.698356566537785
+panel f,,"Number of cycles, $N$",,903.194,2.9949748605904913
+panel f,,"Number of cycles, $N$",,1347.88,3.3114872840183813
+panel f,,"Number of cycles, $N$",,2011.5,3.6484812572305354
+panel f,,"Number of cycles, $N$",,1.0,-2.23114
+panel f,,"Number of cycles, $N$",,1.49289,-2.78072
+panel f,,"Number of cycles, $N$",,2.22872,-3.36255
+panel f,,"Number of cycles, $N$",,3.32724,-3.87864
+panel f,,"Number of cycles, $N$",,4.9672,-4.03226
+panel f,,"Number of cycles, $N$",,7.41549,-4.2126
+panel f,,"Number of cycles, $N$",,11.0705,-4.44372
+panel f,,"Number of cycles, $N$",,16.5271,-4.68635
+panel f,,"Number of cycles, $N$",,24.6731,-4.8187
+panel f,,"Number of cycles, $N$",,36.8343,-4.90919
+panel f,,"Number of cycles, $N$",,54.9895,-4.87137
+panel f,,"Number of cycles, $N$",,82.0934,-4.94321
+panel f,,"Number of cycles, $N$",,122.556,-4.9158
+panel f,,"Number of cycles, $N$",,182.963,-4.75507
+panel f,,"Number of cycles, $N$",,273.144,-4.60936
+panel f,,"Number of cycles, $N$",,407.775,-4.59401
+panel f,,"Number of cycles, $N$",,608.763,-4.44083
+panel f,,"Number of cycles, $N$",,908.817,-4.29854
+panel f,,"Number of cycles, $N$",,1356.76,-4.00189
+panel f,,"Number of cycles, $N$",,2025.5,-3.77687
+panel f,,"Number of cycles, $N$",,1.0,0.3390336937696966
+panel f,,"Number of cycles, $N$",,1.49289,0.45594698544758794
+panel f,,"Number of cycles, $N$",,2.22872,0.5991257004793312
+panel f,,"Number of cycles, $N$",,3.32724,0.7691763188307181
+panel f,,"Number of cycles, $N$",,4.9672,0.965787586917956
+panel f,,"Number of cycles, $N$",,7.41549,1.188102719239102
+panel f,,"Number of cycles, $N$",,11.0705,1.4350584985974844
+panel f,,"Number of cycles, $N$",,16.5271,1.705632442248611
+panel f,,"Number of cycles, $N$",,24.6731,1.9989410839402189
+panel f,,"Number of cycles, $N$",,36.8343,2.314290139240903
+panel f,,"Number of cycles, $N$",,54.9895,2.6511227217848146
+panel f,,"Number of cycles, $N$",,82.0934,3.008992475362858
+panel f,,"Number of cycles, $N$",,122.556,3.3874880975258654
+panel f,,"Number of cycles, $N$",,182.963,3.7862120320020924
+panel f,,"Number of cycles, $N$",,273.144,4.2047063805989
+panel f,,"Number of cycles, $N$",,407.775,4.642443200622352
+panel f,,"Number of cycles, $N$",,608.763,5.098785397444812
+panel f,,"Number of cycles, $N$",,908.817,5.572986099078462
+panel f,,"Number of cycles, $N$",,1356.76,6.064158940146481
+panel f,,"Number of cycles, $N$",,2025.5,6.571303343854243
+panel f,,"Number of cycles, $N$",,1.0,-1.28005
+panel f,,"Number of cycles, $N$",,1.45178,-1.80964
+panel f,,"Number of cycles, $N$",,2.10765,-1.86865
+panel f,,"Number of cycles, $N$",,3.05984,-1.80951
+panel f,,"Number of cycles, $N$",,4.44221,-1.58017
+panel f,,"Number of cycles, $N$",,6.44909,-2.37475
+panel f,,"Number of cycles, $N$",,9.36264,-3.23008
+panel f,,"Number of cycles, $N$",,13.5925,-2.18771
+panel f,,"Number of cycles, $N$",,19.7332,-1.45415
+panel f,,"Number of cycles, $N$",,28.6482,-1.24728
+panel f,,"Number of cycles, $N$",,41.5908,-0.61577
+panel f,,"Number of cycles, $N$",,60.3805,-0.0683192
+panel f,,"Number of cycles, $N$",,87.6589,0.406279
+panel f,,"Number of cycles, $N$",,127.261,1.37578
+panel f,,"Number of cycles, $N$",,184.755,2.40274
+panel f,,"Number of cycles, $N$",,268.223,3.59441
+panel f,,"Number of cycles, $N$",,389.399,4.67369
+panel f,,"Number of cycles, $N$",,565.32,5.5202
+panel f,,"Number of cycles, $N$",,820.719,6.40325
+panel f,,"Number of cycles, $N$",,1191.5,7.63523
+panel f,,"Number of cycles, $N$",,1.0,0.6611942701351884
+panel f,,"Number of cycles, $N$",,1.45178,0.8673910506833304
+panel f,,"Number of cycles, $N$",,2.10765,1.1142261929852
+panel f,,"Number of cycles, $N$",,3.05984,1.4013408143991655
+panel f,,"Number of cycles, $N$",,4.44221,1.72680786216455
+panel f,,"Number of cycles, $N$",,6.44909,2.087718117431107
+panel f,,"Number of cycles, $N$",,9.36264,2.4807494449752374
+panel f,,"Number of cycles, $N$",,13.5925,2.9025737129239215
+panel f,,"Number of cycles, $N$",,19.7332,3.350078747429934
+panel f,,"Number of cycles, $N$",,28.6482,3.8204916625333105
+panel f,,"Number of cycles, $N$",,41.5908,4.311336758697741
+panel f,,"Number of cycles, $N$",,60.3805,4.82040672491922
+panel f,,"Number of cycles, $N$",,87.6589,5.345702825136808
+panel f,,"Number of cycles, $N$",,127.261,5.885373545891083
+panel f,,"Number of cycles, $N$",,184.755,6.437673095265298
+panel f,,"Number of cycles, $N$",,268.223,7.000907386234597
+panel f,,"Number of cycles, $N$",,389.399,7.573433822403026
+panel f,,"Number of cycles, $N$",,565.32,8.15364495865686
+panel f,,"Number of cycles, $N$",,820.719,8.73995041544141
+panel f,,"Number of cycles, $N$",,1191.5,9.330778725047473
+panel g,,"Number of cycles, $N$",,1.0,-0.153386
+panel g,,"Number of cycles, $N$",,1.53648,-0.181671
+panel g,,"Number of cycles, $N$",,2.36077,-0.211051
+panel g,,"Number of cycles, $N$",,3.62727,-0.266965
+panel g,,"Number of cycles, $N$",,5.57322,-0.344926
+panel g,,"Number of cycles, $N$",,8.56314,-0.551536
+panel g,,"Number of cycles, $N$",,13.1571,-0.482897
+panel g,,"Number of cycles, $N$",,20.2156,-0.707452
+panel g,,"Number of cycles, $N$",,31.0608,-0.825803
+panel g,,"Number of cycles, $N$",,47.7243,-0.961191
+panel g,,"Number of cycles, $N$",,73.3274,-1.05339
+panel g,,"Number of cycles, $N$",,112.666,-1.07722
+panel g,,"Number of cycles, $N$",,173.109,-0.953033
+panel g,,"Number of cycles, $N$",,265.978,-1.13082
+panel g,,"Number of cycles, $N$",,408.67,-1.31121
+panel g,,"Number of cycles, $N$",,627.913,-1.47855
+panel g,,"Number of cycles, $N$",,964.775,-1.37009
+panel g,,"Number of cycles, $N$",,1482.36,-1.07183
+panel g,,"Number of cycles, $N$",,2277.61,-0.755488
+panel g,,"Number of cycles, $N$",,3499.5,-0.447888
+panel g,,"Number of cycles, $N$",,1.0,-0.0626457125697007
+panel g,,"Number of cycles, $N$",,1.53648,-0.0865585863125944
+panel g,,"Number of cycles, $N$",,2.36077,-0.11664364052804835
+panel g,,"Number of cycles, $N$",,3.62727,-0.1533219587832626
+panel g,,"Number of cycles, $N$",,5.57322,-0.1968682844963174
+panel g,,"Number of cycles, $N$",,8.56314,-0.2475014429974002
+panel g,,"Number of cycles, $N$",,13.1571,-0.30546879752935135
+panel g,,"Number of cycles, $N$",,20.2156,-0.3711045415489111
+panel g,,"Number of cycles, $N$",,31.0608,-0.4448622768886121
+panel g,,"Number of cycles, $N$",,47.7243,-0.5273295552332746
+panel g,,"Number of cycles, $N$",,73.3274,-0.6192319512287277
+panel g,,"Number of cycles, $N$",,112.666,-0.7214379237456607
+panel g,,"Number of cycles, $N$",,173.109,-0.8349630721851881
+panel g,,"Number of cycles, $N$",,265.978,-0.9609766697938081
+panel g,,"Number of cycles, $N$",,408.67,-1.1008153140788965
+panel g,,"Number of cycles, $N$",,627.913,-1.255994265508034
+panel g,,"Number of cycles, $N$",,964.775,-1.4282299644182488
+panel g,,"Number of cycles, $N$",,1482.36,-1.6194643888909979
+panel g,,"Number of cycles, $N$",,2277.61,-1.8318886525695315
+panel g,,"Number of cycles, $N$",,3499.5,-2.0679893022484848
+panel g,,"Number of cycles, $N$",,1.0,-0.453012
+panel g,,"Number of cycles, $N$",,1.49203,-0.538075
+panel g,,"Number of cycles, $N$",,2.22616,-0.708548
+panel g,,"Number of cycles, $N$",,3.32151,-0.880539
+panel g,,"Number of cycles, $N$",,4.9558,-1.11431
+panel g,,"Number of cycles, $N$",,7.39421,-1.34349
+panel g,,"Number of cycles, $N$",,11.0324,-1.69735
+panel g,,"Number of cycles, $N$",,16.4607,-2.03069
+panel g,,"Number of cycles, $N$",,24.5599,-2.34111
+panel g,,"Number of cycles, $N$",,36.6442,-2.68084
+panel g,,"Number of cycles, $N$",,54.6744,-3.01645
+panel g,,"Number of cycles, $N$",,81.576,-3.36824
+panel g,,"Number of cycles, $N$",,121.714,-3.87111
+panel g,,"Number of cycles, $N$",,181.601,-4.13636
+panel g,,"Number of cycles, $N$",,270.955,-4.25179
+panel g,,"Number of cycles, $N$",,404.274,-4.3633
+panel g,,"Number of cycles, $N$",,603.19,-4.59375
+panel g,,"Number of cycles, $N$",,899.979,-4.71761
+panel g,,"Number of cycles, $N$",,1342.8,-4.36938
+panel g,,"Number of cycles, $N$",,2003.5,-4.1269
+panel g,,"Number of cycles, $N$",,1.0,-0.36813955517541935
+panel g,,"Number of cycles, $N$",,1.49203,-0.49872730727848374
+panel g,,"Number of cycles, $N$",,2.22616,-0.6613931755380759
+panel g,,"Number of cycles, $N$",,3.32151,-0.8586356801640623
+panel g,,"Number of cycles, $N$",,4.9558,-1.0923609129209804
+panel g,,"Number of cycles, $N$",,7.39421,-1.364262485365835
+panel g,,"Number of cycles, $N$",,11.0324,-1.6762059015566846
+panel g,,"Number of cycles, $N$",,16.4607,-2.0305346661844874
+panel g,,"Number of cycles, $N$",,24.5599,-2.4302814277326026
+panel g,,"Number of cycles, $N$",,36.6442,-2.879309313431394
+panel g,,"Number of cycles, $N$",,54.6744,-3.3824161841427443
+panel g,,"Number of cycles, $N$",,81.576,-3.945439236905789
+panel g,,"Number of cycles, $N$",,121.714,-4.575383171824366
+panel g,,"Number of cycles, $N$",,181.601,-5.280579280549101
+panel g,,"Number of cycles, $N$",,270.955,-6.070908117013232
+panel g,,"Number of cycles, $N$",,404.274,-6.958056091651346
+panel g,,"Number of cycles, $N$",,603.19,-7.955896246025866
+panel g,,"Number of cycles, $N$",,899.979,-9.08095290108432
+panel g,,"Number of cycles, $N$",,1342.8,-10.353012816249615
+panel g,,"Number of cycles, $N$",,2003.5,-11.795893908073369
+panel g,,"Number of cycles, $N$",,1.0,-4.57683
+panel g,,"Number of cycles, $N$",,1.49568,-5.93763
+panel g,,"Number of cycles, $N$",,2.23704,-7.62403
+panel g,,"Number of cycles, $N$",,3.34589,-9.72203
+panel g,,"Number of cycles, $N$",,5.00437,-11.9154
+panel g,,"Number of cycles, $N$",,7.48491,-13.9756
+panel g,,"Number of cycles, $N$",,11.195,-15.8441
+panel g,,"Number of cycles, $N$",,16.7441,-17.5468
+panel g,,"Number of cycles, $N$",,25.0437,-18.961
+panel g,,"Number of cycles, $N$",,37.4572,-19.9437
+panel g,,"Number of cycles, $N$",,56.0239,-20.9669
+panel g,,"Number of cycles, $N$",,83.7935,-21.6347
+panel g,,"Number of cycles, $N$",,125.328,-22.2342
+panel g,,"Number of cycles, $N$",,187.45,-22.0562
+panel g,,"Number of cycles, $N$",,280.364,-22.1766
+panel g,,"Number of cycles, $N$",,419.334,-22.4578
+panel g,,"Number of cycles, $N$",,627.187,-22.6071
+panel g,,"Number of cycles, $N$",,938.068,-22.7048
+panel g,,"Number of cycles, $N$",,1403.05,-22.7989
+panel g,,"Number of cycles, $N$",,2098.5,-22.8921
+panel g,,"Number of cycles, $N$",,1.0,-1.3209660410537505
+panel g,,"Number of cycles, $N$",,1.49568,-1.8020155827491426
+panel g,,"Number of cycles, $N$",,2.23704,-2.408901573235728
+panel g,,"Number of cycles, $N$",,3.34589,-3.156036054525863
+panel g,,"Number of cycles, $N$",,5.00437,-4.0573231414060285
+panel g,,"Number of cycles, $N$",,7.48491,-5.127907037529094
+panel g,,"Number of cycles, $N$",,11.195,-6.38610831679129
+panel g,,"Number of cycles, $N$",,16.7441,-7.855316291061041
+panel g,,"Number of cycles, $N$",,25.0437,-9.56588768029892
+panel g,,"Number of cycles, $N$",,37.4572,-11.55729853533712
+panel g,,"Number of cycles, $N$",,56.0239,-13.880779762387283
+panel g,,"Number of cycles, $N$",,83.7935,-16.602845794051053
+panel g,,"Number of cycles, $N$",,125.328,-19.81043196766044
+panel g,,"Number of cycles, $N$",,187.45,-22.927647158995946
+panel g,,"Number of cycles, $N$",,280.364,-22.92764680890594
+panel g,,"Number of cycles, $N$",,419.334,-22.927646468343852
+panel g,,"Number of cycles, $N$",,627.187,-22.9276461410866
+panel g,,"Number of cycles, $N$",,938.068,-22.92764583074933
+panel g,,"Number of cycles, $N$",,1403.05,-22.92764554066144
+panel g,,"Number of cycles, $N$",,2098.5,-22.927645273732576
+panel g,,"Number of cycles, $N$",,1.0,-4.17834
+panel g,,"Number of cycles, $N$",,1.49089,-5.36473
+panel g,,"Number of cycles, $N$",,2.22275,-6.39111
+panel g,,"Number of cycles, $N$",,3.31387,-7.53943
+panel g,,"Number of cycles, $N$",,4.94061,-8.68446
+panel g,,"Number of cycles, $N$",,7.3659,-9.87029
+panel g,,"Number of cycles, $N$",,10.9817,-11.9014
+panel g,,"Number of cycles, $N$",,16.3725,-13.0249
+panel g,,"Number of cycles, $N$",,24.4096,-14.8053
+panel g,,"Number of cycles, $N$",,36.392,-15.8249
+panel g,,"Number of cycles, $N$",,54.2564,-16.1362
+panel g,,"Number of cycles, $N$",,80.8903,-16.6697
+panel g,,"Number of cycles, $N$",,120.598,-16.6898
+panel g,,"Number of cycles, $N$",,179.799,-16.8729
+panel g,,"Number of cycles, $N$",,268.06,-16.8029
+panel g,,"Number of cycles, $N$",,399.647,-16.632
+panel g,,"Number of cycles, $N$",,595.829,-17.1173
+panel g,,"Number of cycles, $N$",,888.315,-16.9552
+panel g,,"Number of cycles, $N$",,1324.38,-16.7418
+panel g,,"Number of cycles, $N$",,1974.5,-16.8698
+panel g,,"Number of cycles, $N$",,1.0,-2.3509666042233732
+panel g,,"Number of cycles, $N$",,1.49089,-3.2207797693993654
+panel g,,"Number of cycles, $N$",,2.22275,-4.332903232229581
+panel g,,"Number of cycles, $N$",,3.31387,-5.726056253153413
+panel g,,"Number of cycles, $N$",,4.94061,-7.443647861704124
+panel g,,"Number of cycles, $N$",,7.3659,-9.538581475540191
+panel g,,"Number of cycles, $N$",,10.9817,-12.079534041124559
+panel g,,"Number of cycles, $N$",,16.3725,-15.15903425212333
+panel g,,"Number of cycles, $N$",,24.4096,-18.903969111962912
+panel g,,"Number of cycles, $N$",,36.392,-23.490857030463218
+panel g,,"Number of cycles, $N$",,54.2564,-27.627647123843005
+panel g,,"Number of cycles, $N$",,80.8903,-27.62764661906265
+panel g,,"Number of cycles, $N$",,120.598,-27.62764615604598
+panel g,,"Number of cycles, $N$",,179.799,-27.627645739464246
+panel g,,"Number of cycles, $N$",,268.06,-27.627645372286608
+panel g,,"Number of cycles, $N$",,399.647,-27.627645055696508
+panel g,,"Number of cycles, $N$",,595.829,-27.627644789142057
+panel g,,"Number of cycles, $N$",,888.315,-27.627644570442396
+panel g,,"Number of cycles, $N$",,1324.38,-27.627644395989623
+panel g,,"Number of cycles, $N$",,1974.5,-27.627644261047124
+panel h,,"Number of cycles, $N$",,1.0,-0.277478
+panel h,,"Number of cycles, $N$",,1.49281,-0.338015
+panel h,,"Number of cycles, $N$",,2.22849,-0.441844
+panel h,,"Number of cycles, $N$",,3.32672,-0.510236
+panel h,,"Number of cycles, $N$",,4.96617,-0.654414
+panel h,,"Number of cycles, $N$",,7.41357,-0.819326
+panel h,,"Number of cycles, $N$",,11.0671,-1.01804
+panel h,,"Number of cycles, $N$",,16.5211,-1.20277
+panel h,,"Number of cycles, $N$",,24.6629,-1.52238
+panel h,,"Number of cycles, $N$",,36.817,-1.90168
+panel h,,"Number of cycles, $N$",,54.961,-2.35734
+panel h,,"Number of cycles, $N$",,82.0464,-2.89364
+panel h,,"Number of cycles, $N$",,122.48,-3.48097
+panel h,,"Number of cycles, $N$",,182.84,-4.12186
+panel h,,"Number of cycles, $N$",,272.946,-4.82333
+panel h,,"Number of cycles, $N$",,407.457,-5.51062
+panel h,,"Number of cycles, $N$",,608.257,-5.93932
+panel h,,"Number of cycles, $N$",,908.014,-6.24442
+panel h,,"Number of cycles, $N$",,1355.49,-6.25925
+panel h,,"Number of cycles, $N$",,2023.5,-6.08656
+panel h,,"Number of cycles, $N$",,1.0,-0.2620856978994487
+panel h,,"Number of cycles, $N$",,1.49281,-0.35465339854611777
+panel h,,"Number of cycles, $N$",,2.22849,-0.469598735089142
+panel h,,"Number of cycles, $N$",,3.32672,-0.6084251073883965
+panel h,,"Number of cycles, $N$",,4.96617,-0.7721400719860503
+panel h,,"Number of cycles, $N$",,7.41357,-0.9615182201156627
+panel h,,"Number of cycles, $N$",,11.0671,-1.1773651791948505
+panel h,,"Number of cycles, $N$",,16.5211,-1.4207141847202798
+panel h,,"Number of cycles, $N$",,24.6629,-1.6929546073371606
+panel h,,"Number of cycles, $N$",,36.817,-1.9958862298909867
+panel h,,"Number of cycles, $N$",,54.961,-2.3317573555268822
+panel h,,"Number of cycles, $N$",,82.0464,-2.7032597297586505
+panel h,,"Number of cycles, $N$",,122.48,-3.1135628329358003
+panel h,,"Number of cycles, $N$",,182.84,-3.5663169107833492
+panel h,,"Number of cycles, $N$",,272.946,-4.065683139688393
+panel h,,"Number of cycles, $N$",,407.457,-4.616376005942884
+panel h,,"Number of cycles, $N$",,608.257,-5.223714071581873
+panel h,,"Number of cycles, $N$",,908.014,-5.89367764157701
+panel h,,"Number of cycles, $N$",,1355.49,-6.632981147164851
+panel h,,"Number of cycles, $N$",,2023.5,-7.449201467398438
+panel h,,"Number of cycles, $N$",,1.0,-0.4893
+panel h,,"Number of cycles, $N$",,1.49195,-0.65226
+panel h,,"Number of cycles, $N$",,2.22593,-0.827509
+panel h,,"Number of cycles, $N$",,3.32098,-1.01643
+panel h,,"Number of cycles, $N$",,4.95476,-1.25832
+panel h,,"Number of cycles, $N$",,7.39227,-1.53271
+panel h,,"Number of cycles, $N$",,11.0289,-1.83433
+panel h,,"Number of cycles, $N$",,16.4547,-2.27959
+panel h,,"Number of cycles, $N$",,24.5496,-2.69191
+panel h,,"Number of cycles, $N$",,36.6269,-3.0243
+panel h,,"Number of cycles, $N$",,54.6456,-3.31535
+panel h,,"Number of cycles, $N$",,81.5288,-3.67986
+panel h,,"Number of cycles, $N$",,121.637,-3.90309
+panel h,,"Number of cycles, $N$",,181.477,-4.08602
+panel h,,"Number of cycles, $N$",,270.756,-4.23869
+panel h,,"Number of cycles, $N$",,403.955,-4.48781
+panel h,,"Number of cycles, $N$",,602.683,-4.39384
+panel h,,"Number of cycles, $N$",,899.176,-4.24278
+panel h,,"Number of cycles, $N$",,1341.53,-3.98139
+panel h,,"Number of cycles, $N$",,2001.5,-3.42302
+panel h,,"Number of cycles, $N$",,1.0,-0.9383685197634165
+panel h,,"Number of cycles, $N$",,1.49195,-1.272425175599441
+panel h,,"Number of cycles, $N$",,2.22593,-1.6894430490778227
+panel h,,"Number of cycles, $N$",,3.32098,-2.196432903232447
+panel h,,"Number of cycles, $N$",,4.95476,-2.7991027882555897
+panel h,,"Number of cycles, $N$",,7.39227,-3.5027886665069006
+panel h,,"Number of cycles, $N$",,11.0289,-4.3135008455603385
+panel h,,"Number of cycles, $N$",,16.4547,-5.238771029073681
+panel h,,"Number of cycles, $N$",,24.5496,-6.288181601037361
+panel h,,"Number of cycles, $N$",,36.6269,-7.473939512875619
+panel h,,"Number of cycles, $N$",,54.6456,-8.811172958004024
+panel h,,"Number of cycles, $N$",,81.5288,-10.318419617360892
+panel h,,"Number of cycles, $N$",,121.637,-12.01809085463253
+panel h,,"Number of cycles, $N$",,181.477,-13.93721227901712
+panel h,,"Number of cycles, $N$",,270.756,-16.10822339140252
+panel h,,"Number of cycles, $N$",,403.955,-18.570106007335536
+panel h,,"Number of cycles, $N$",,602.683,-21.36993671400662
+panel h,,"Number of cycles, $N$",,899.176,-24.564653522692584
+panel h,,"Number of cycles, $N$",,1341.53,-28.2235679572904
+panel h,,"Number of cycles, $N$",,2001.5,-32.431495702622236

@@ -1,0 +1,79 @@
+---
+layout: default
+title: "B1 · Critical state line"
+math: true
+walkthrough: sand
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="b1-critical-state-line-and-state-parameter">B1 · Critical state line and state parameter</h1>
+<span class="paragraph">Part B: elasto-plastic response. Use this notebook to set \(e_{cs,ref}\), \(\lambda\) and \(\xi\) of the
+critical state line, which the state parameter is measured from.</span>
+<span class="paragraph">The elasto-plastic component of IC-MAGE-M02-HCA has a Mohr-Coulomb yield surface whose size depends on
+the state parameter (<a href="B2-strength.html">B2</a>), with a non-associated plastic potential
+(<a href="B3-dilatancy.html">B3</a>). The state parameter measures the distance of the current void ratio
+from the critical state line (CSL):</span>
+\[ e_{cs} = e_{cs,ref} - \lambda\left(\frac{p'}{p_{ref}}\right)^{\xi}, \qquad \psi = e - e_{cs}(p'),
+\qquad p_{ref} = 100 \text{ kPa} \]<span class="paragraph">The power law keeps the CSL curved over the full range of \(p'\). \(e_{cs,ref}\) is the critical state void
+ratio at zero \(p'\).</span>
+<h3 id="setting-e_csref-lambda-and-xi">Setting \(e_{cs,ref}\), \(\lambda\) and \(\xi\)</h3>
+<span class="paragraph">The CSL is taken from Taborda et al. (2020). The isotropically consolidated drained TXC tests of Liu (2018),
+on dense and loose sand, are shown for comparison. Their void ratio follows from the volumetric strain,
+\(e = e_0 - (1 + e_0)\,\varepsilon_{vol}\).</span></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/B1-critical-state-line_1.png" width="768" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Dunkirk%20sand/plotted%20data/B1-critical-state-line_1.csv">Plotted data (CSV)</a></figcaption></figure><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">critical_state_line</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="n">ends</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Void ratio against p' of the drained TXC tests, their end states and the critical state line."""</span>
+    <span class="n">ex</span> <span class="o">=</span> <span class="n">ws</span><span class="o">.</span><span class="n">EXAMPLE</span>
+    <span class="n">info</span> <span class="o">=</span> <span class="n">ws</span><span class="o">.</span><span class="n">liu_info</span><span class="p">()</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"TestID"</span><span class="p">)</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mf">5.5</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">tid</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">paths</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"TestID"</span><span class="p">)):</span>
+        <span class="k">if</span> <span class="n">info</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">tid</span><span class="p">,</span> <span class="s2">"shear_mode"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"compression"</span><span class="p">:</span>
+            <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"grey"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"drained TXC paths (Liu, 2018)"</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ends</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">ends</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">7</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">mew</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"end of test (Liu, 2018)"</span><span class="p">)</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">geomspace</span><span class="p">(</span><span class="mi">20</span><span class="p">,</span> <span class="mi">1500</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">ws</span><span class="o">.</span><span class="n">e_cs</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"e_cs_ref"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"xi"</span><span class="p">]),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"CSL, Taborda et al. (2020)"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Mean effective stress, $p'$: kPa"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Void ratio, $e$"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><h3 id="summary-of-model-parameters-for-dunkirk-sand">Summary of model parameters for Dunkirk sand</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Tantivangphaisal et al. (2025)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(e_{cs,ref}\)</td>
+<td>0.91</td>
+</tr>
+<tr>
+<td>\(\lambda\)</td>
+<td>0.135</td>
+</tr>
+<tr>
+<td>\(\xi\)</td>
+<td>0.179</td>
+</tr>
+</tbody>
+</table></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="A2-stiffness-reduction.html">A2 · Stiffness reduction</a> · Next: <a href="B2-strength.html">B2 · Strength</a></div></div></span>
+</div>{% endraw %}

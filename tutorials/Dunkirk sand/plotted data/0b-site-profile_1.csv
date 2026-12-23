@@ -1,0 +1,2024 @@
+panel,series,x_label,y_label,x,y
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.0,0.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.0875,0.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.175,0.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.2625,0.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.35,0.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.4375,0.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.525,0.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.6125,0.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.7,0.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.7875,0.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.875,0.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.9625,0.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.05,0.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.1375,0.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.225,0.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.3125,0.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.4,0.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.4875,0.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.575,0.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.6625,0.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.75,1.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.8375,1.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.925,1.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.0125,1.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.1,1.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.1875,1.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.275,1.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.3625,1.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.45,1.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.5375,1.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.625,1.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.7125,1.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.8,1.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.8875,1.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.975,1.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.0625,1.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.15,1.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.2375,1.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.325,1.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.4125,1.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,2.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,3.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.5,4.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-13.017857142857144,4.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.53571428571429,4.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-12.053571428571425,4.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.57142857142857,4.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-11.089285714285715,4.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.60714285714286,4.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-10.125000000000004,4.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-9.64285714285714,4.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-9.160714285714285,4.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-8.67857142857143,4.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-8.196428571428575,4.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-7.714285714285719,4.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-7.232142857142855,4.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-6.75,4.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-6.267857142857144,4.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-5.785714285714289,4.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-5.303571428571434,4.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-4.821428571428569,4.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-4.339285714285715,4.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-3.8571428571428594,5.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-3.3750000000000036,5.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-2.8928571428571495,5.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-2.4107142857142847,5.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-1.9285714285714288,5.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-1.4464285714285747,5.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-0.9642857142857189,5.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-0.482142857142863,5.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,5.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.49999999999999833,5.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.9999999999999967,5.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.499999999999995,5.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.9999999999999933,5.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",2.5000000000000004,5.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",2.9999999999999987,5.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",3.499999999999997,5.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",3.9999999999999956,5.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",4.499999999999994,5.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",5.000000000000001,5.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",5.499999999999999,5.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",5.999999999999997,6.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",6.499999999999996,6.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",6.999999999999994,6.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",7.500000000000001,6.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",8.0,6.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",8.499999999999998,6.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",8.999999999999996,6.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",9.499999999999995,6.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",10.000000000000002,6.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",10.5,6.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",10.999999999999998,6.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",11.499999999999996,6.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",11.999999999999995,6.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",12.500000000000002,6.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",13.0,6.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",13.499999999999998,6.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",13.999999999999996,6.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",14.499999999999995,6.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",15.000000000000002,6.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",15.500000000000002,6.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",16.0,7.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",16.499999999999996,7.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",16.999999999999996,7.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",17.500000000000004,7.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",18.0,7.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",18.5,7.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",18.999999999999996,7.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",19.499999999999996,7.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",20.000000000000004,7.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",20.500000000000004,7.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",21.0,7.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",21.5,7.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",21.999999999999996,7.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",22.500000000000004,7.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",23.000000000000004,7.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",23.5,7.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",24.0,7.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",24.499999999999996,7.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",25.000000000000004,7.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",25.500000000000004,7.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",26.0,8.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",26.500000000000007,8.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",26.999999999999996,8.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",27.500000000000004,8.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",27.999999999999993,8.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",28.5,8.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",29.000000000000007,8.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",29.499999999999996,8.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",30.000000000000004,8.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",30.499999999999996,8.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",31.000000000000004,8.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",31.50000000000001,8.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",32.0,8.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",32.5,8.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",33.0,8.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",33.5,8.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",34.000000000000014,8.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",34.5,8.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",35.0,8.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",35.5,8.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",36.0,9.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",36.500000000000014,9.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",37.0,9.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",37.5,9.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",38.0,9.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",38.5,9.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",39.000000000000014,9.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",39.5,9.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",40.0,9.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",40.5,9.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",41.0,9.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",41.500000000000014,9.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",42.0,9.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",42.500000000000014,9.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",43.0,9.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",43.5,9.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",44.000000000000014,9.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",44.5,9.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",45.000000000000014,9.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",45.5,9.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",46.0,10.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",46.50000000000001,10.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",47.0,10.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",47.5,10.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",47.99999999999999,10.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",48.5,10.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",49.00000000000001,10.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",49.5,10.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",50.0,10.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",50.49999999999999,10.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",51.0,10.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",51.50000000000001,10.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",52.0,10.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",52.5,10.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",52.99999999999999,10.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",53.5,10.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",54.00000000000001,10.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",54.5,10.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",55.0,10.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",55.49999999999999,10.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",56.0,11.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",56.50000000000001,11.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",57.0,11.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",57.5,11.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",57.99999999999999,11.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",58.5,11.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",59.00000000000001,11.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",59.5,11.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",60.0,11.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",60.49999999999999,11.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",61.0,11.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",61.50000000000001,11.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",62.0,11.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",62.5,11.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",62.99999999999999,11.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",63.5,11.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",64.0,11.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",64.5,11.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",65.0,11.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",65.5,11.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",66.0,12.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",66.5,12.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",67.0,12.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",67.5,12.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",68.0,12.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",68.5,12.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",69.0,12.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",69.5,12.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",70.0,12.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",70.5,12.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",71.0,12.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",71.5,12.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",72.0,12.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",72.5,12.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",73.0,12.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",73.5,12.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",74.0,12.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",74.5,12.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",75.0,12.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",75.5,12.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",76.0,13.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",76.5,13.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",77.0,13.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",77.5,13.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",78.0,13.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",78.5,13.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",79.0,13.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",79.5,13.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",80.0,13.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",80.5,13.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",81.0,13.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",81.5,13.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",82.0,13.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",82.5,13.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",83.0,13.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",83.5,13.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",84.0,13.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",84.5,13.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",85.0,13.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",85.5,13.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",86.0,14.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",86.5,14.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",87.0,14.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",87.5,14.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",88.0,14.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",88.5,14.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",89.0,14.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",89.5,14.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",90.0,14.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",90.5,14.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",91.0,14.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",91.5,14.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",92.0,14.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",92.5,14.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",93.0,14.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",93.5,14.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",94.0,14.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",94.5,14.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",95.0,14.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",95.5,14.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",96.0,15.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",96.5,15.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",97.0,15.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",97.5,15.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",98.0,15.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",98.5,15.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",99.0,15.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",99.5,15.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",100.0,15.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",100.5,15.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",101.0,15.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",101.5,15.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",102.0,15.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",102.5,15.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",103.0,15.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",103.5,15.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",104.0,15.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",104.5,15.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",105.0,15.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",105.5,15.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",106.0,16.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",106.5,16.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",107.00000000000001,16.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",107.49999999999999,16.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",108.0,16.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",108.5,16.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",109.0,16.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",109.50000000000001,16.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",109.99999999999999,16.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",110.5,16.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",111.0,16.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",111.5,16.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",112.00000000000001,16.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",112.49999999999999,16.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",113.0,16.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",113.5,16.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",114.0,16.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",114.50000000000001,16.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",114.99999999999999,16.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",115.5,16.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",116.0,17.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",116.5,17.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",117.00000000000001,17.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",117.49999999999999,17.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",118.0,17.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",118.5,17.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",119.0,17.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",119.50000000000001,17.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",119.99999999999999,17.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",120.5,17.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",121.0,17.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",121.5,17.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",122.00000000000001,17.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",122.49999999999999,17.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",123.0,17.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",123.5,17.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",124.0,17.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",124.50000000000001,17.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",124.99999999999999,17.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",125.5,17.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",126.0,18.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",126.5,18.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",127.00000000000001,18.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",127.49999999999999,18.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",128.0,18.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",128.5,18.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",129.0,18.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",129.5,18.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",130.0,18.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",130.5,18.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",131.0,18.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",131.5,18.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",132.0,18.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",132.5,18.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",133.0,18.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",133.5,18.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",134.0,18.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",134.5,18.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",135.0,18.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",135.5,18.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",136.0,19.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",136.5,19.05
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",137.0,19.1
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",137.5,19.15
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",138.0,19.2
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",138.5,19.25
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",139.0,19.3
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",139.5,19.35
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",140.0,19.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",140.5,19.45
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",141.0,19.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",141.5,19.55
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",142.0,19.6
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",142.5,19.65
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",143.0,19.7
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",143.5,19.75
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",144.0,19.8
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",144.5,19.85
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",145.0,19.9
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",145.5,19.95
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",146.0,20.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,0.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,1.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,5.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,5.4
+(b),,"Initial void ratio, $e_0$",,0.54,0.0
+(b),,"Initial void ratio, $e_0$",,0.54,0.05
+(b),,"Initial void ratio, $e_0$",,0.54,0.1
+(b),,"Initial void ratio, $e_0$",,0.54,0.15
+(b),,"Initial void ratio, $e_0$",,0.54,0.2
+(b),,"Initial void ratio, $e_0$",,0.54,0.25
+(b),,"Initial void ratio, $e_0$",,0.54,0.3
+(b),,"Initial void ratio, $e_0$",,0.54,0.35
+(b),,"Initial void ratio, $e_0$",,0.54,0.4
+(b),,"Initial void ratio, $e_0$",,0.54,0.45
+(b),,"Initial void ratio, $e_0$",,0.54,0.5
+(b),,"Initial void ratio, $e_0$",,0.54,0.55
+(b),,"Initial void ratio, $e_0$",,0.54,0.6
+(b),,"Initial void ratio, $e_0$",,0.54,0.65
+(b),,"Initial void ratio, $e_0$",,0.54,0.7
+(b),,"Initial void ratio, $e_0$",,0.54,0.75
+(b),,"Initial void ratio, $e_0$",,0.54,0.8
+(b),,"Initial void ratio, $e_0$",,0.54,0.85
+(b),,"Initial void ratio, $e_0$",,0.54,0.9
+(b),,"Initial void ratio, $e_0$",,0.54,0.95
+(b),,"Initial void ratio, $e_0$",,0.54,1.0
+(b),,"Initial void ratio, $e_0$",,0.54,1.05
+(b),,"Initial void ratio, $e_0$",,0.54,1.1
+(b),,"Initial void ratio, $e_0$",,0.54,1.15
+(b),,"Initial void ratio, $e_0$",,0.54,1.2
+(b),,"Initial void ratio, $e_0$",,0.54,1.25
+(b),,"Initial void ratio, $e_0$",,0.54,1.3
+(b),,"Initial void ratio, $e_0$",,0.54,1.35
+(b),,"Initial void ratio, $e_0$",,0.54,1.4
+(b),,"Initial void ratio, $e_0$",,0.54,1.45
+(b),,"Initial void ratio, $e_0$",,0.54,1.5
+(b),,"Initial void ratio, $e_0$",,0.54,1.55
+(b),,"Initial void ratio, $e_0$",,0.54,1.6
+(b),,"Initial void ratio, $e_0$",,0.54,1.65
+(b),,"Initial void ratio, $e_0$",,0.54,1.7
+(b),,"Initial void ratio, $e_0$",,0.54,1.75
+(b),,"Initial void ratio, $e_0$",,0.54,1.8
+(b),,"Initial void ratio, $e_0$",,0.54,1.85
+(b),,"Initial void ratio, $e_0$",,0.54,1.9
+(b),,"Initial void ratio, $e_0$",,0.54,1.95
+(b),,"Initial void ratio, $e_0$",,0.54,2.0
+(b),,"Initial void ratio, $e_0$",,0.54,2.05
+(b),,"Initial void ratio, $e_0$",,0.54,2.1
+(b),,"Initial void ratio, $e_0$",,0.54,2.15
+(b),,"Initial void ratio, $e_0$",,0.54,2.2
+(b),,"Initial void ratio, $e_0$",,0.54,2.25
+(b),,"Initial void ratio, $e_0$",,0.54,2.3
+(b),,"Initial void ratio, $e_0$",,0.54,2.35
+(b),,"Initial void ratio, $e_0$",,0.54,2.4
+(b),,"Initial void ratio, $e_0$",,0.54,2.45
+(b),,"Initial void ratio, $e_0$",,0.54,2.5
+(b),,"Initial void ratio, $e_0$",,0.54,2.55
+(b),,"Initial void ratio, $e_0$",,0.54,2.6
+(b),,"Initial void ratio, $e_0$",,0.54,2.65
+(b),,"Initial void ratio, $e_0$",,0.54,2.7
+(b),,"Initial void ratio, $e_0$",,0.54,2.75
+(b),,"Initial void ratio, $e_0$",,0.54,2.8
+(b),,"Initial void ratio, $e_0$",,0.54,2.85
+(b),,"Initial void ratio, $e_0$",,0.54,2.9
+(b),,"Initial void ratio, $e_0$",,0.54,2.95
+(b),,"Initial void ratio, $e_0$",,0.54,3.0
+(b),,"Initial void ratio, $e_0$",,0.628,3.05
+(b),,"Initial void ratio, $e_0$",,0.628,3.1
+(b),,"Initial void ratio, $e_0$",,0.628,3.15
+(b),,"Initial void ratio, $e_0$",,0.628,3.2
+(b),,"Initial void ratio, $e_0$",,0.628,3.25
+(b),,"Initial void ratio, $e_0$",,0.628,3.3
+(b),,"Initial void ratio, $e_0$",,0.628,3.35
+(b),,"Initial void ratio, $e_0$",,0.628,3.4
+(b),,"Initial void ratio, $e_0$",,0.628,3.45
+(b),,"Initial void ratio, $e_0$",,0.628,3.5
+(b),,"Initial void ratio, $e_0$",,0.628,3.55
+(b),,"Initial void ratio, $e_0$",,0.628,3.6
+(b),,"Initial void ratio, $e_0$",,0.628,3.65
+(b),,"Initial void ratio, $e_0$",,0.628,3.7
+(b),,"Initial void ratio, $e_0$",,0.628,3.75
+(b),,"Initial void ratio, $e_0$",,0.628,3.8
+(b),,"Initial void ratio, $e_0$",,0.628,3.85
+(b),,"Initial void ratio, $e_0$",,0.628,3.9
+(b),,"Initial void ratio, $e_0$",,0.628,3.95
+(b),,"Initial void ratio, $e_0$",,0.628,4.0
+(b),,"Initial void ratio, $e_0$",,0.628,4.05
+(b),,"Initial void ratio, $e_0$",,0.628,4.1
+(b),,"Initial void ratio, $e_0$",,0.628,4.15
+(b),,"Initial void ratio, $e_0$",,0.628,4.2
+(b),,"Initial void ratio, $e_0$",,0.628,4.25
+(b),,"Initial void ratio, $e_0$",,0.628,4.3
+(b),,"Initial void ratio, $e_0$",,0.628,4.35
+(b),,"Initial void ratio, $e_0$",,0.628,4.4
+(b),,"Initial void ratio, $e_0$",,0.628,4.45
+(b),,"Initial void ratio, $e_0$",,0.628,4.5
+(b),,"Initial void ratio, $e_0$",,0.628,4.55
+(b),,"Initial void ratio, $e_0$",,0.628,4.6
+(b),,"Initial void ratio, $e_0$",,0.628,4.65
+(b),,"Initial void ratio, $e_0$",,0.628,4.7
+(b),,"Initial void ratio, $e_0$",,0.628,4.75
+(b),,"Initial void ratio, $e_0$",,0.628,4.8
+(b),,"Initial void ratio, $e_0$",,0.628,4.85
+(b),,"Initial void ratio, $e_0$",,0.628,4.9
+(b),,"Initial void ratio, $e_0$",,0.628,4.95
+(b),,"Initial void ratio, $e_0$",,0.628,5.0
+(b),,"Initial void ratio, $e_0$",,0.628,5.05
+(b),,"Initial void ratio, $e_0$",,0.628,5.1
+(b),,"Initial void ratio, $e_0$",,0.628,5.15
+(b),,"Initial void ratio, $e_0$",,0.628,5.2
+(b),,"Initial void ratio, $e_0$",,0.628,5.25
+(b),,"Initial void ratio, $e_0$",,0.628,5.3
+(b),,"Initial void ratio, $e_0$",,0.628,5.35
+(b),,"Initial void ratio, $e_0$",,0.628,5.4
+(b),,"Initial void ratio, $e_0$",,0.628,5.45
+(b),,"Initial void ratio, $e_0$",,0.628,5.5
+(b),,"Initial void ratio, $e_0$",,0.628,5.55
+(b),,"Initial void ratio, $e_0$",,0.628,5.6
+(b),,"Initial void ratio, $e_0$",,0.628,5.65
+(b),,"Initial void ratio, $e_0$",,0.628,5.7
+(b),,"Initial void ratio, $e_0$",,0.628,5.75
+(b),,"Initial void ratio, $e_0$",,0.628,5.8
+(b),,"Initial void ratio, $e_0$",,0.628,5.85
+(b),,"Initial void ratio, $e_0$",,0.628,5.9
+(b),,"Initial void ratio, $e_0$",,0.628,5.95
+(b),,"Initial void ratio, $e_0$",,0.628,6.0
+(b),,"Initial void ratio, $e_0$",,0.628,6.05
+(b),,"Initial void ratio, $e_0$",,0.628,6.1
+(b),,"Initial void ratio, $e_0$",,0.628,6.15
+(b),,"Initial void ratio, $e_0$",,0.628,6.2
+(b),,"Initial void ratio, $e_0$",,0.628,6.25
+(b),,"Initial void ratio, $e_0$",,0.628,6.3
+(b),,"Initial void ratio, $e_0$",,0.628,6.35
+(b),,"Initial void ratio, $e_0$",,0.628,6.4
+(b),,"Initial void ratio, $e_0$",,0.628,6.45
+(b),,"Initial void ratio, $e_0$",,0.628,6.5
+(b),,"Initial void ratio, $e_0$",,0.628,6.55
+(b),,"Initial void ratio, $e_0$",,0.628,6.6
+(b),,"Initial void ratio, $e_0$",,0.628,6.65
+(b),,"Initial void ratio, $e_0$",,0.628,6.7
+(b),,"Initial void ratio, $e_0$",,0.628,6.75
+(b),,"Initial void ratio, $e_0$",,0.628,6.8
+(b),,"Initial void ratio, $e_0$",,0.628,6.85
+(b),,"Initial void ratio, $e_0$",,0.628,6.9
+(b),,"Initial void ratio, $e_0$",,0.628,6.95
+(b),,"Initial void ratio, $e_0$",,0.628,7.0
+(b),,"Initial void ratio, $e_0$",,0.628,7.05
+(b),,"Initial void ratio, $e_0$",,0.628,7.1
+(b),,"Initial void ratio, $e_0$",,0.628,7.15
+(b),,"Initial void ratio, $e_0$",,0.628,7.2
+(b),,"Initial void ratio, $e_0$",,0.628,7.25
+(b),,"Initial void ratio, $e_0$",,0.628,7.3
+(b),,"Initial void ratio, $e_0$",,0.628,7.35
+(b),,"Initial void ratio, $e_0$",,0.628,7.4
+(b),,"Initial void ratio, $e_0$",,0.628,7.45
+(b),,"Initial void ratio, $e_0$",,0.628,7.5
+(b),,"Initial void ratio, $e_0$",,0.628,7.55
+(b),,"Initial void ratio, $e_0$",,0.628,7.6
+(b),,"Initial void ratio, $e_0$",,0.628,7.65
+(b),,"Initial void ratio, $e_0$",,0.628,7.7
+(b),,"Initial void ratio, $e_0$",,0.628,7.75
+(b),,"Initial void ratio, $e_0$",,0.628,7.8
+(b),,"Initial void ratio, $e_0$",,0.628,7.85
+(b),,"Initial void ratio, $e_0$",,0.628,7.9
+(b),,"Initial void ratio, $e_0$",,0.628,7.95
+(b),,"Initial void ratio, $e_0$",,0.628,8.0
+(b),,"Initial void ratio, $e_0$",,0.628,8.05
+(b),,"Initial void ratio, $e_0$",,0.628,8.1
+(b),,"Initial void ratio, $e_0$",,0.628,8.15
+(b),,"Initial void ratio, $e_0$",,0.628,8.2
+(b),,"Initial void ratio, $e_0$",,0.628,8.25
+(b),,"Initial void ratio, $e_0$",,0.628,8.3
+(b),,"Initial void ratio, $e_0$",,0.628,8.35
+(b),,"Initial void ratio, $e_0$",,0.628,8.4
+(b),,"Initial void ratio, $e_0$",,0.628,8.45
+(b),,"Initial void ratio, $e_0$",,0.628,8.5
+(b),,"Initial void ratio, $e_0$",,0.628,8.55
+(b),,"Initial void ratio, $e_0$",,0.628,8.6
+(b),,"Initial void ratio, $e_0$",,0.628,8.65
+(b),,"Initial void ratio, $e_0$",,0.628,8.7
+(b),,"Initial void ratio, $e_0$",,0.628,8.75
+(b),,"Initial void ratio, $e_0$",,0.628,8.8
+(b),,"Initial void ratio, $e_0$",,0.628,8.85
+(b),,"Initial void ratio, $e_0$",,0.628,8.9
+(b),,"Initial void ratio, $e_0$",,0.628,8.95
+(b),,"Initial void ratio, $e_0$",,0.628,9.0
+(b),,"Initial void ratio, $e_0$",,0.628,9.05
+(b),,"Initial void ratio, $e_0$",,0.628,9.1
+(b),,"Initial void ratio, $e_0$",,0.628,9.15
+(b),,"Initial void ratio, $e_0$",,0.628,9.2
+(b),,"Initial void ratio, $e_0$",,0.628,9.25
+(b),,"Initial void ratio, $e_0$",,0.628,9.3
+(b),,"Initial void ratio, $e_0$",,0.628,9.35
+(b),,"Initial void ratio, $e_0$",,0.628,9.4
+(b),,"Initial void ratio, $e_0$",,0.628,9.45
+(b),,"Initial void ratio, $e_0$",,0.628,9.5
+(b),,"Initial void ratio, $e_0$",,0.628,9.55
+(b),,"Initial void ratio, $e_0$",,0.628,9.6
+(b),,"Initial void ratio, $e_0$",,0.628,9.65
+(b),,"Initial void ratio, $e_0$",,0.628,9.7
+(b),,"Initial void ratio, $e_0$",,0.628,9.75
+(b),,"Initial void ratio, $e_0$",,0.628,9.8
+(b),,"Initial void ratio, $e_0$",,0.628,9.85
+(b),,"Initial void ratio, $e_0$",,0.628,9.9
+(b),,"Initial void ratio, $e_0$",,0.628,9.95
+(b),,"Initial void ratio, $e_0$",,0.628,10.0
+(b),,"Initial void ratio, $e_0$",,0.628,10.05
+(b),,"Initial void ratio, $e_0$",,0.628,10.1
+(b),,"Initial void ratio, $e_0$",,0.628,10.15
+(b),,"Initial void ratio, $e_0$",,0.628,10.2
+(b),,"Initial void ratio, $e_0$",,0.628,10.25
+(b),,"Initial void ratio, $e_0$",,0.628,10.3
+(b),,"Initial void ratio, $e_0$",,0.628,10.35
+(b),,"Initial void ratio, $e_0$",,0.628,10.4
+(b),,"Initial void ratio, $e_0$",,0.628,10.45
+(b),,"Initial void ratio, $e_0$",,0.628,10.5
+(b),,"Initial void ratio, $e_0$",,0.628,10.55
+(b),,"Initial void ratio, $e_0$",,0.628,10.6
+(b),,"Initial void ratio, $e_0$",,0.628,10.65
+(b),,"Initial void ratio, $e_0$",,0.628,10.7
+(b),,"Initial void ratio, $e_0$",,0.628,10.75
+(b),,"Initial void ratio, $e_0$",,0.628,10.8
+(b),,"Initial void ratio, $e_0$",,0.628,10.85
+(b),,"Initial void ratio, $e_0$",,0.628,10.9
+(b),,"Initial void ratio, $e_0$",,0.628,10.95
+(b),,"Initial void ratio, $e_0$",,0.628,11.0
+(b),,"Initial void ratio, $e_0$",,0.628,11.05
+(b),,"Initial void ratio, $e_0$",,0.628,11.1
+(b),,"Initial void ratio, $e_0$",,0.628,11.15
+(b),,"Initial void ratio, $e_0$",,0.628,11.2
+(b),,"Initial void ratio, $e_0$",,0.628,11.25
+(b),,"Initial void ratio, $e_0$",,0.628,11.3
+(b),,"Initial void ratio, $e_0$",,0.628,11.35
+(b),,"Initial void ratio, $e_0$",,0.628,11.4
+(b),,"Initial void ratio, $e_0$",,0.628,11.45
+(b),,"Initial void ratio, $e_0$",,0.628,11.5
+(b),,"Initial void ratio, $e_0$",,0.628,11.55
+(b),,"Initial void ratio, $e_0$",,0.628,11.6
+(b),,"Initial void ratio, $e_0$",,0.628,11.65
+(b),,"Initial void ratio, $e_0$",,0.628,11.7
+(b),,"Initial void ratio, $e_0$",,0.628,11.75
+(b),,"Initial void ratio, $e_0$",,0.628,11.8
+(b),,"Initial void ratio, $e_0$",,0.628,11.85
+(b),,"Initial void ratio, $e_0$",,0.628,11.9
+(b),,"Initial void ratio, $e_0$",,0.628,11.95
+(b),,"Initial void ratio, $e_0$",,0.628,12.0
+(b),,"Initial void ratio, $e_0$",,0.628,12.05
+(b),,"Initial void ratio, $e_0$",,0.628,12.1
+(b),,"Initial void ratio, $e_0$",,0.628,12.15
+(b),,"Initial void ratio, $e_0$",,0.628,12.2
+(b),,"Initial void ratio, $e_0$",,0.628,12.25
+(b),,"Initial void ratio, $e_0$",,0.628,12.3
+(b),,"Initial void ratio, $e_0$",,0.628,12.35
+(b),,"Initial void ratio, $e_0$",,0.628,12.4
+(b),,"Initial void ratio, $e_0$",,0.628,12.45
+(b),,"Initial void ratio, $e_0$",,0.628,12.5
+(b),,"Initial void ratio, $e_0$",,0.628,12.55
+(b),,"Initial void ratio, $e_0$",,0.628,12.6
+(b),,"Initial void ratio, $e_0$",,0.628,12.65
+(b),,"Initial void ratio, $e_0$",,0.628,12.7
+(b),,"Initial void ratio, $e_0$",,0.628,12.75
+(b),,"Initial void ratio, $e_0$",,0.628,12.8
+(b),,"Initial void ratio, $e_0$",,0.628,12.85
+(b),,"Initial void ratio, $e_0$",,0.628,12.9
+(b),,"Initial void ratio, $e_0$",,0.628,12.95
+(b),,"Initial void ratio, $e_0$",,0.628,13.0
+(b),,"Initial void ratio, $e_0$",,0.628,13.05
+(b),,"Initial void ratio, $e_0$",,0.628,13.1
+(b),,"Initial void ratio, $e_0$",,0.628,13.15
+(b),,"Initial void ratio, $e_0$",,0.628,13.2
+(b),,"Initial void ratio, $e_0$",,0.628,13.25
+(b),,"Initial void ratio, $e_0$",,0.628,13.3
+(b),,"Initial void ratio, $e_0$",,0.628,13.35
+(b),,"Initial void ratio, $e_0$",,0.628,13.4
+(b),,"Initial void ratio, $e_0$",,0.628,13.45
+(b),,"Initial void ratio, $e_0$",,0.628,13.5
+(b),,"Initial void ratio, $e_0$",,0.628,13.55
+(b),,"Initial void ratio, $e_0$",,0.628,13.6
+(b),,"Initial void ratio, $e_0$",,0.628,13.65
+(b),,"Initial void ratio, $e_0$",,0.628,13.7
+(b),,"Initial void ratio, $e_0$",,0.628,13.75
+(b),,"Initial void ratio, $e_0$",,0.628,13.8
+(b),,"Initial void ratio, $e_0$",,0.628,13.85
+(b),,"Initial void ratio, $e_0$",,0.628,13.9
+(b),,"Initial void ratio, $e_0$",,0.628,13.95
+(b),,"Initial void ratio, $e_0$",,0.628,14.0
+(b),,"Initial void ratio, $e_0$",,0.628,14.05
+(b),,"Initial void ratio, $e_0$",,0.628,14.1
+(b),,"Initial void ratio, $e_0$",,0.628,14.15
+(b),,"Initial void ratio, $e_0$",,0.628,14.2
+(b),,"Initial void ratio, $e_0$",,0.628,14.25
+(b),,"Initial void ratio, $e_0$",,0.628,14.3
+(b),,"Initial void ratio, $e_0$",,0.628,14.35
+(b),,"Initial void ratio, $e_0$",,0.628,14.4
+(b),,"Initial void ratio, $e_0$",,0.628,14.45
+(b),,"Initial void ratio, $e_0$",,0.628,14.5
+(b),,"Initial void ratio, $e_0$",,0.628,14.55
+(b),,"Initial void ratio, $e_0$",,0.628,14.6
+(b),,"Initial void ratio, $e_0$",,0.628,14.65
+(b),,"Initial void ratio, $e_0$",,0.628,14.7
+(b),,"Initial void ratio, $e_0$",,0.628,14.75
+(b),,"Initial void ratio, $e_0$",,0.628,14.8
+(b),,"Initial void ratio, $e_0$",,0.628,14.85
+(b),,"Initial void ratio, $e_0$",,0.628,14.9
+(b),,"Initial void ratio, $e_0$",,0.628,14.95
+(b),,"Initial void ratio, $e_0$",,0.628,15.0
+(b),,"Initial void ratio, $e_0$",,0.628,15.05
+(b),,"Initial void ratio, $e_0$",,0.628,15.1
+(b),,"Initial void ratio, $e_0$",,0.628,15.15
+(b),,"Initial void ratio, $e_0$",,0.628,15.2
+(b),,"Initial void ratio, $e_0$",,0.628,15.25
+(b),,"Initial void ratio, $e_0$",,0.628,15.3
+(b),,"Initial void ratio, $e_0$",,0.628,15.35
+(b),,"Initial void ratio, $e_0$",,0.628,15.4
+(b),,"Initial void ratio, $e_0$",,0.628,15.45
+(b),,"Initial void ratio, $e_0$",,0.628,15.5
+(b),,"Initial void ratio, $e_0$",,0.628,15.55
+(b),,"Initial void ratio, $e_0$",,0.628,15.6
+(b),,"Initial void ratio, $e_0$",,0.628,15.65
+(b),,"Initial void ratio, $e_0$",,0.628,15.7
+(b),,"Initial void ratio, $e_0$",,0.628,15.75
+(b),,"Initial void ratio, $e_0$",,0.628,15.8
+(b),,"Initial void ratio, $e_0$",,0.628,15.85
+(b),,"Initial void ratio, $e_0$",,0.628,15.9
+(b),,"Initial void ratio, $e_0$",,0.628,15.95
+(b),,"Initial void ratio, $e_0$",,0.628,16.0
+(b),,"Initial void ratio, $e_0$",,0.628,16.05
+(b),,"Initial void ratio, $e_0$",,0.628,16.1
+(b),,"Initial void ratio, $e_0$",,0.628,16.15
+(b),,"Initial void ratio, $e_0$",,0.628,16.2
+(b),,"Initial void ratio, $e_0$",,0.628,16.25
+(b),,"Initial void ratio, $e_0$",,0.628,16.3
+(b),,"Initial void ratio, $e_0$",,0.628,16.35
+(b),,"Initial void ratio, $e_0$",,0.628,16.4
+(b),,"Initial void ratio, $e_0$",,0.628,16.45
+(b),,"Initial void ratio, $e_0$",,0.628,16.5
+(b),,"Initial void ratio, $e_0$",,0.628,16.55
+(b),,"Initial void ratio, $e_0$",,0.628,16.6
+(b),,"Initial void ratio, $e_0$",,0.628,16.65
+(b),,"Initial void ratio, $e_0$",,0.628,16.7
+(b),,"Initial void ratio, $e_0$",,0.628,16.75
+(b),,"Initial void ratio, $e_0$",,0.628,16.8
+(b),,"Initial void ratio, $e_0$",,0.628,16.85
+(b),,"Initial void ratio, $e_0$",,0.628,16.9
+(b),,"Initial void ratio, $e_0$",,0.628,16.95
+(b),,"Initial void ratio, $e_0$",,0.628,17.0
+(b),,"Initial void ratio, $e_0$",,0.628,17.05
+(b),,"Initial void ratio, $e_0$",,0.628,17.1
+(b),,"Initial void ratio, $e_0$",,0.628,17.15
+(b),,"Initial void ratio, $e_0$",,0.628,17.2
+(b),,"Initial void ratio, $e_0$",,0.628,17.25
+(b),,"Initial void ratio, $e_0$",,0.628,17.3
+(b),,"Initial void ratio, $e_0$",,0.628,17.35
+(b),,"Initial void ratio, $e_0$",,0.628,17.4
+(b),,"Initial void ratio, $e_0$",,0.628,17.45
+(b),,"Initial void ratio, $e_0$",,0.628,17.5
+(b),,"Initial void ratio, $e_0$",,0.628,17.55
+(b),,"Initial void ratio, $e_0$",,0.628,17.6
+(b),,"Initial void ratio, $e_0$",,0.628,17.65
+(b),,"Initial void ratio, $e_0$",,0.628,17.7
+(b),,"Initial void ratio, $e_0$",,0.628,17.75
+(b),,"Initial void ratio, $e_0$",,0.628,17.8
+(b),,"Initial void ratio, $e_0$",,0.628,17.85
+(b),,"Initial void ratio, $e_0$",,0.628,17.9
+(b),,"Initial void ratio, $e_0$",,0.628,17.95
+(b),,"Initial void ratio, $e_0$",,0.628,18.0
+(b),,"Initial void ratio, $e_0$",,0.628,18.05
+(b),,"Initial void ratio, $e_0$",,0.628,18.1
+(b),,"Initial void ratio, $e_0$",,0.628,18.15
+(b),,"Initial void ratio, $e_0$",,0.628,18.2
+(b),,"Initial void ratio, $e_0$",,0.628,18.25
+(b),,"Initial void ratio, $e_0$",,0.628,18.3
+(b),,"Initial void ratio, $e_0$",,0.628,18.35
+(b),,"Initial void ratio, $e_0$",,0.628,18.4
+(b),,"Initial void ratio, $e_0$",,0.628,18.45
+(b),,"Initial void ratio, $e_0$",,0.628,18.5
+(b),,"Initial void ratio, $e_0$",,0.628,18.55
+(b),,"Initial void ratio, $e_0$",,0.628,18.6
+(b),,"Initial void ratio, $e_0$",,0.628,18.65
+(b),,"Initial void ratio, $e_0$",,0.628,18.7
+(b),,"Initial void ratio, $e_0$",,0.628,18.75
+(b),,"Initial void ratio, $e_0$",,0.628,18.8
+(b),,"Initial void ratio, $e_0$",,0.628,18.85
+(b),,"Initial void ratio, $e_0$",,0.628,18.9
+(b),,"Initial void ratio, $e_0$",,0.628,18.95
+(b),,"Initial void ratio, $e_0$",,0.628,19.0
+(b),,"Initial void ratio, $e_0$",,0.628,19.05
+(b),,"Initial void ratio, $e_0$",,0.628,19.1
+(b),,"Initial void ratio, $e_0$",,0.628,19.15
+(b),,"Initial void ratio, $e_0$",,0.628,19.2
+(b),,"Initial void ratio, $e_0$",,0.628,19.25
+(b),,"Initial void ratio, $e_0$",,0.628,19.3
+(b),,"Initial void ratio, $e_0$",,0.628,19.35
+(b),,"Initial void ratio, $e_0$",,0.628,19.4
+(b),,"Initial void ratio, $e_0$",,0.628,19.45
+(b),,"Initial void ratio, $e_0$",,0.628,19.5
+(b),,"Initial void ratio, $e_0$",,0.628,19.55
+(b),,"Initial void ratio, $e_0$",,0.628,19.6
+(b),,"Initial void ratio, $e_0$",,0.628,19.65
+(b),,"Initial void ratio, $e_0$",,0.628,19.7
+(b),,"Initial void ratio, $e_0$",,0.628,19.75
+(b),,"Initial void ratio, $e_0$",,0.628,19.8
+(b),,"Initial void ratio, $e_0$",,0.628,19.85
+(b),,"Initial void ratio, $e_0$",,0.628,19.9
+(b),,"Initial void ratio, $e_0$",,0.628,19.95
+(b),,"Initial void ratio, $e_0$",,0.628,20.0
+(b),,"Initial void ratio, $e_0$",,0.0,3.0
+(b),,"Initial void ratio, $e_0$",,1.0,3.0
+(b),,"Initial void ratio, $e_0$",,0.0,5.4
+(b),,"Initial void ratio, $e_0$",,1.0,5.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,10.0,0.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,10.9425,0.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,11.885000000000002,0.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,12.8275,0.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,13.770000000000001,0.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,14.712500000000002,0.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,15.654999999999998,0.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,16.597499999999993,0.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,17.53999999999999,0.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,18.482499999999987,0.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,19.424999999999983,0.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,20.36749999999998,0.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,21.309999999999974,0.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,22.25249999999997,0.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,23.194999999999965,0.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,24.137499999999964,0.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,25.079999999999963,0.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,26.022499999999958,0.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,26.964999999999954,0.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,27.90749999999995,0.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,28.849999999999948,1.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,29.79249999999996,1.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,30.734999999999978,1.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,31.677499999999988,1.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,32.620000000000005,1.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,33.562500000000014,1.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,34.50500000000003,1.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,35.44750000000005,1.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,36.39000000000006,1.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,37.332500000000074,1.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,38.27500000000009,1.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,39.2175000000001,1.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,40.16000000000012,1.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,41.10250000000013,1.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,42.045000000000144,1.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,42.98750000000015,1.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,43.93000000000017,1.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,44.87250000000019,1.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,45.81500000000018,1.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,46.757500000000185,1.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,47.70000000000018,2.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,48.555000000000156,2.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,49.41000000000014,2.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,50.265000000000114,2.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,51.1200000000001,2.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,51.97500000000007,2.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,52.83000000000005,2.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,53.68500000000003,2.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,54.540000000000006,2.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,55.39499999999999,2.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,56.249999999999964,2.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,57.10499999999994,2.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,57.95999999999992,2.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,58.8149999999999,2.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,59.66999999999988,2.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,60.52499999999986,2.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,61.37999999999983,2.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,62.234999999999815,2.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,63.08999999999979,2.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,63.94499999999977,2.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,64.79999999999976,3.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,65.65499999999972,3.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,66.5099999999997,3.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,67.36499999999968,3.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,68.21999999999966,3.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,69.07499999999965,3.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,69.92999999999961,3.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,70.7849999999996,3.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,71.63999999999957,3.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,72.49499999999955,3.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,73.34999999999954,3.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,74.2049999999995,3.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,75.05999999999949,3.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,75.91499999999947,3.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,76.76999999999944,3.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,77.62499999999943,3.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,78.47999999999942,3.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,79.33499999999943,3.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,80.18999999999942,3.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,81.04499999999942,3.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,81.89999999999941,4.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,82.27285714285652,4.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,82.64571428571365,4.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,83.01857142857078,4.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,83.3914285714279,4.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,83.76428571428502,4.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,84.13714285714214,4.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,84.50999999999925,4.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,84.88285714285638,4.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,85.25571428571351,4.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,85.62857142857062,4.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,86.00142857142774,4.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,86.37428571428487,4.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,86.747142857142,4.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,87.11999999999911,4.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,87.49285714285622,4.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,87.86571428571335,4.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,88.23857142857047,4.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,88.6114285714276,4.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,88.98428571428471,4.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,89.35714285714184,5.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,89.72999999999895,5.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,90.10285714285608,5.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,90.4757142857132,5.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,90.84857142857032,5.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,91.22142857142744,5.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,91.59428571428457,5.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,91.96714285714168,5.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,92.33999999999881,5.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,92.82799999999877,5.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,93.32299999999871,5.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,93.81799999999866,5.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,94.31299999999862,5.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,94.80799999999859,5.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,95.30299999999853,5.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,95.79799999999848,5.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,96.29299999999843,5.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,96.78799999999839,5.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,97.28299999999835,5.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,97.7779999999983,5.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,98.27299999999825,6.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,98.7679999999982,6.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,99.26299999999816,6.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,99.75799999999812,6.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,100.25299999999807,6.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,100.74799999999802,6.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,101.24299999999796,6.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,101.73799999999792,6.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,102.23299999999789,6.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,102.72799999999783,6.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,103.22299999999778,6.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,103.71799999999773,6.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,104.21299999999769,6.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,104.70799999999765,6.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,105.2029999999976,6.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,105.69799999999755,6.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,106.1929999999975,6.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,106.68799999999746,6.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,107.18299999999742,6.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,107.67799999999737,6.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,108.17299999999732,7.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,108.66799999999726,7.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,109.16299999999723,7.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,109.65799999999719,7.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,110.15299999999715,7.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,110.64799999999721,7.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,111.14299999999727,7.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,111.6379999999973,7.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,112.1329999999974,7.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,112.62799999999746,7.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,113.12299999999752,7.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,113.61799999999758,7.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,114.11299999999761,7.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,114.6079999999977,7.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,115.10299999999776,7.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,115.59799999999782,7.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,116.09299999999789,7.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,116.58799999999792,7.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,117.08299999999801,7.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,117.57799999999807,7.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,118.07299999999813,8.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,118.56799999999808,8.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,119.062999999998,8.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,119.55799999999795,8.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,120.05299999999787,8.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,120.54799999999781,8.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,121.04299999999776,8.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,121.53799999999768,8.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,122.03299999999763,8.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,122.52799999999755,8.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,123.0229999999975,8.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,123.51799999999743,8.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,124.01299999999736,8.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,124.50799999999731,8.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,125.00299999999723,8.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,125.49799999999718,8.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,125.99299999999711,8.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,126.48799999999704,8.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,126.98299999999699,8.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,127.47799999999691,8.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,127.97299999999686,9.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,128.46799999999678,9.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,128.96299999999673,9.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,129.45799999999667,9.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,129.9529999999966,9.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,130.44799999999654,9.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,130.94299999999646,9.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,131.4379999999964,9.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,131.93299999999635,9.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,132.42799999999627,9.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,132.92299999999622,9.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,133.41799999999614,9.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,133.9129999999961,9.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,134.40799999999604,9.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,134.90299999999596,9.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,135.3979999999959,9.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,135.89299999999582,9.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,136.38799999999577,9.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,136.88299999999572,9.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,137.37799999999564,9.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,137.87299999999559,10.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,138.36799999999553,10.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,138.86299999999545,10.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,139.3579999999954,10.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,139.85299999999532,10.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,140.34799999999527,10.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,140.84299999999521,10.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,141.33799999999513,10.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,141.83299999999508,10.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,142.327999999995,10.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,142.82299999999495,10.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,143.3179999999949,10.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,143.81299999999482,10.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,144.30799999999476,10.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,144.80299999999468,10.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,145.29799999999463,10.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,145.79299999999458,10.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,146.2879999999945,10.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,146.78299999999444,10.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,147.27799999999436,10.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,147.7729999999943,11.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,148.26799999999426,11.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,148.76299999999418,11.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,149.25799999999413,11.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,149.75299999999405,11.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,150.247999999994,11.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,150.74299999999394,11.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,151.23799999999386,11.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,151.7329999999938,11.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,152.22799999999373,11.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,152.72299999999368,11.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,153.21799999999362,11.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,153.71299999999354,11.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,154.2079999999935,11.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,154.7029999999934,11.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,155.19799999999336,11.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,155.6929999999933,11.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,156.18799999999322,11.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,156.68299999999317,11.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,157.1779999999931,11.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,157.67299999999304,12.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,158.167999999993,12.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,158.6629999999929,12.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,159.15799999999285,12.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,159.65299999999277,12.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,160.14799999999272,12.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,160.64299999999267,12.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,161.1379999999926,12.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,161.63299999999253,12.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,162.12799999999245,12.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,162.6229999999924,12.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,163.11799999999235,12.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,163.61299999999227,12.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,164.10799999999222,12.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,164.60299999999214,12.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,165.09799999999208,12.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,165.59299999999203,12.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,166.08799999999195,12.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,166.5829999999919,12.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,167.07799999999182,12.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,167.57299999999177,13.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,168.0679999999917,13.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,168.56299999999163,13.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,169.05799999999158,13.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,169.5529999999915,13.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,170.04799999999145,13.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,170.5429999999914,13.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,171.0379999999913,13.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,171.53299999999126,13.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,172.02799999999118,13.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,172.52299999999113,13.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,173.01799999999108,13.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,173.512999999991,13.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,174.00799999999106,13.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,174.50299999999112,13.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,174.99799999999124,13.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,175.49299999999135,13.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,175.98799999999142,13.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,176.48299999999153,13.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,176.9779999999916,13.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,177.4729999999917,14.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,177.96799999999183,14.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,178.4629999999919,14.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,178.957999999992,14.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,179.45299999999207,14.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,179.9479999999922,14.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,180.4429999999923,14.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,180.93799999999237,14.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,181.4329999999925,14.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,181.92799999999255,14.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,182.42299999999267,14.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,182.9179999999928,14.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,183.41299999999285,14.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,183.90799999999297,14.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,184.40299999999303,14.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,184.89799999999315,14.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,185.39299999999326,14.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,185.88799999999333,14.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,186.38299999999344,14.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,186.8779999999935,14.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,187.37299999999362,15.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,187.86799999999374,15.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,188.3629999999938,15.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,188.85799999999392,15.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,189.35299999999398,15.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,189.8479999999941,15.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,190.34299999999422,15.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,190.83799999999428,15.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,191.3329999999944,15.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,191.82799999999446,15.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,192.32299999999458,15.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,192.8179999999947,15.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,193.31299999999476,15.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,193.80799999999488,15.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,194.30299999999494,15.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,194.79799999999506,15.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,195.29299999999517,15.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,195.78799999999524,15.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,196.28299999999535,15.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,196.77799999999542,15.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,197.27299999999553,16.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,197.76799999999548,16.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,198.26299999999543,16.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,198.75799999999532,16.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,199.25299999999527,16.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,199.74799999999522,16.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,200.24299999999516,16.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,200.7379999999951,16.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,201.232999999995,16.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,201.72799999999495,16.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,202.2229999999949,16.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,202.71799999999484,16.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,203.2129999999948,16.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,203.70799999999468,16.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,204.20299999999463,16.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,204.69799999999458,16.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,205.19299999999453,16.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,205.68799999999447,16.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,206.18299999999437,16.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,206.6779999999943,16.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,207.17299999999426,17.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,207.6679999999942,17.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,208.16299999999416,17.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,208.65799999999405,17.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,209.152999999994,17.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,209.64799999999394,17.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,210.1429999999939,17.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,210.63799999999384,17.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,211.13299999999373,17.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,211.62799999999368,17.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,212.12299999999362,17.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,212.61799999999357,17.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,213.11299999999352,17.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,213.6079999999934,17.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,214.10299999999336,17.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,214.5979999999933,17.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,215.09299999999325,17.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,215.5879999999932,17.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,216.0829999999931,17.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,216.57799999999304,17.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,217.072999999993,18.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,217.56799999999294,18.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,218.06299999999288,18.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,218.55799999999277,18.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,219.05299999999272,18.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,219.54799999999267,18.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,220.04299999999262,18.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,220.53799999999256,18.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,221.03299999999246,18.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,221.5279999999924,18.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,222.02299999999235,18.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,222.5179999999923,18.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,223.01299999999225,18.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,223.50799999999214,18.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,224.00299999999208,18.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,224.49799999999203,18.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,224.99299999999198,18.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,225.48799999999193,18.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,225.98299999999182,18.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,226.47799999999177,18.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,226.9729999999917,19.0
+(c),$\sigma'_{v0}$,Effective stress: kPa,,227.46799999999166,19.05
+(c),$\sigma'_{v0}$,Effective stress: kPa,,227.9629999999916,19.1
+(c),$\sigma'_{v0}$,Effective stress: kPa,,228.4579999999915,19.15
+(c),$\sigma'_{v0}$,Effective stress: kPa,,228.95299999999145,19.2
+(c),$\sigma'_{v0}$,Effective stress: kPa,,229.4479999999914,19.25
+(c),$\sigma'_{v0}$,Effective stress: kPa,,229.94299999999134,19.3
+(c),$\sigma'_{v0}$,Effective stress: kPa,,230.4379999999913,19.35
+(c),$\sigma'_{v0}$,Effective stress: kPa,,230.93299999999118,19.4
+(c),$\sigma'_{v0}$,Effective stress: kPa,,231.42799999999113,19.45
+(c),$\sigma'_{v0}$,Effective stress: kPa,,231.92299999999108,19.5
+(c),$\sigma'_{v0}$,Effective stress: kPa,,232.41799999999103,19.55
+(c),$\sigma'_{v0}$,Effective stress: kPa,,232.91299999999097,19.6
+(c),$\sigma'_{v0}$,Effective stress: kPa,,233.40799999999086,19.65
+(c),$\sigma'_{v0}$,Effective stress: kPa,,233.9029999999908,19.7
+(c),$\sigma'_{v0}$,Effective stress: kPa,,234.39799999999076,19.75
+(c),$\sigma'_{v0}$,Effective stress: kPa,,234.8929999999907,19.8
+(c),$\sigma'_{v0}$,Effective stress: kPa,,235.38799999999065,19.85
+(c),$\sigma'_{v0}$,Effective stress: kPa,,235.88299999999055,19.9
+(c),$\sigma'_{v0}$,Effective stress: kPa,,236.3779999999905,19.95
+(c),$\sigma'_{v0}$,Effective stress: kPa,,236.87299999999044,20.0
+(c),$p'_0$,Effective stress: kPa,,6.0,0.0
+(c),$p'_0$,Effective stress: kPa,,6.5655,0.05
+(c),$p'_0$,Effective stress: kPa,,7.131000000000001,0.1
+(c),$p'_0$,Effective stress: kPa,,7.6965,0.15
+(c),$p'_0$,Effective stress: kPa,,8.262,0.2
+(c),$p'_0$,Effective stress: kPa,,8.827500000000002,0.25
+(c),$p'_0$,Effective stress: kPa,,9.392999999999999,0.3
+(c),$p'_0$,Effective stress: kPa,,9.958499999999995,0.35
+(c),$p'_0$,Effective stress: kPa,,10.523999999999994,0.4
+(c),$p'_0$,Effective stress: kPa,,11.089499999999994,0.45
+(c),$p'_0$,Effective stress: kPa,,11.654999999999989,0.5
+(c),$p'_0$,Effective stress: kPa,,12.220499999999987,0.55
+(c),$p'_0$,Effective stress: kPa,,12.785999999999985,0.6
+(c),$p'_0$,Effective stress: kPa,,13.351499999999982,0.65
+(c),$p'_0$,Effective stress: kPa,,13.91699999999998,0.7
+(c),$p'_0$,Effective stress: kPa,,14.482499999999979,0.75
+(c),$p'_0$,Effective stress: kPa,,15.047999999999979,0.8
+(c),$p'_0$,Effective stress: kPa,,15.613499999999975,0.85
+(c),$p'_0$,Effective stress: kPa,,16.178999999999974,0.9
+(c),$p'_0$,Effective stress: kPa,,16.74449999999997,0.95
+(c),$p'_0$,Effective stress: kPa,,17.30999999999997,1.0
+(c),$p'_0$,Effective stress: kPa,,17.875499999999978,1.05
+(c),$p'_0$,Effective stress: kPa,,18.44099999999999,1.1
+(c),$p'_0$,Effective stress: kPa,,19.006499999999992,1.15
+(c),$p'_0$,Effective stress: kPa,,19.572000000000003,1.2
+(c),$p'_0$,Effective stress: kPa,,20.13750000000001,1.25
+(c),$p'_0$,Effective stress: kPa,,20.70300000000002,1.3
+(c),$p'_0$,Effective stress: kPa,,21.268500000000028,1.35
+(c),$p'_0$,Effective stress: kPa,,21.834000000000035,1.4
+(c),$p'_0$,Effective stress: kPa,,22.399500000000046,1.45
+(c),$p'_0$,Effective stress: kPa,,22.965000000000057,1.5
+(c),$p'_0$,Effective stress: kPa,,23.53050000000006,1.55
+(c),$p'_0$,Effective stress: kPa,,24.09600000000007,1.6
+(c),$p'_0$,Effective stress: kPa,,24.661500000000075,1.65
+(c),$p'_0$,Effective stress: kPa,,25.22700000000009,1.7
+(c),$p'_0$,Effective stress: kPa,,25.792500000000093,1.75
+(c),$p'_0$,Effective stress: kPa,,26.358000000000104,1.8
+(c),$p'_0$,Effective stress: kPa,,26.923500000000114,1.85
+(c),$p'_0$,Effective stress: kPa,,27.489000000000107,1.9
+(c),$p'_0$,Effective stress: kPa,,28.054500000000115,1.95
+(c),$p'_0$,Effective stress: kPa,,28.620000000000108,2.0
+(c),$p'_0$,Effective stress: kPa,,29.133000000000095,2.05
+(c),$p'_0$,Effective stress: kPa,,29.646000000000086,2.1
+(c),$p'_0$,Effective stress: kPa,,30.159000000000066,2.15
+(c),$p'_0$,Effective stress: kPa,,30.672000000000057,2.2
+(c),$p'_0$,Effective stress: kPa,,31.185000000000045,2.25
+(c),$p'_0$,Effective stress: kPa,,31.698000000000032,2.3
+(c),$p'_0$,Effective stress: kPa,,32.21100000000002,2.35
+(c),$p'_0$,Effective stress: kPa,,32.724000000000004,2.4
+(c),$p'_0$,Effective stress: kPa,,33.236999999999995,2.45
+(c),$p'_0$,Effective stress: kPa,,33.74999999999998,2.5
+(c),$p'_0$,Effective stress: kPa,,34.26299999999996,2.55
+(c),$p'_0$,Effective stress: kPa,,34.775999999999954,2.6
+(c),$p'_0$,Effective stress: kPa,,35.28899999999994,2.65
+(c),$p'_0$,Effective stress: kPa,,35.80199999999993,2.7
+(c),$p'_0$,Effective stress: kPa,,36.31499999999991,2.75
+(c),$p'_0$,Effective stress: kPa,,36.827999999999896,2.8
+(c),$p'_0$,Effective stress: kPa,,37.34099999999989,2.85
+(c),$p'_0$,Effective stress: kPa,,37.85399999999988,2.9
+(c),$p'_0$,Effective stress: kPa,,38.36699999999986,2.95
+(c),$p'_0$,Effective stress: kPa,,38.87999999999985,3.0
+(c),$p'_0$,Effective stress: kPa,,39.39299999999983,3.05
+(c),$p'_0$,Effective stress: kPa,,39.90599999999983,3.1
+(c),$p'_0$,Effective stress: kPa,,40.41899999999981,3.15
+(c),$p'_0$,Effective stress: kPa,,40.931999999999796,3.2
+(c),$p'_0$,Effective stress: kPa,,41.44499999999979,3.25
+(c),$p'_0$,Effective stress: kPa,,41.957999999999764,3.3
+(c),$p'_0$,Effective stress: kPa,,42.47099999999976,3.35
+(c),$p'_0$,Effective stress: kPa,,42.983999999999746,3.4
+(c),$p'_0$,Effective stress: kPa,,43.49699999999973,3.45
+(c),$p'_0$,Effective stress: kPa,,44.00999999999973,3.5
+(c),$p'_0$,Effective stress: kPa,,44.522999999999705,3.55
+(c),$p'_0$,Effective stress: kPa,,45.035999999999696,3.6
+(c),$p'_0$,Effective stress: kPa,,45.54899999999969,3.65
+(c),$p'_0$,Effective stress: kPa,,46.06199999999967,3.7
+(c),$p'_0$,Effective stress: kPa,,46.574999999999655,3.75
+(c),$p'_0$,Effective stress: kPa,,47.08799999999965,3.8
+(c),$p'_0$,Effective stress: kPa,,47.60099999999966,3.85
+(c),$p'_0$,Effective stress: kPa,,48.113999999999656,3.9
+(c),$p'_0$,Effective stress: kPa,,48.62699999999965,3.95
+(c),$p'_0$,Effective stress: kPa,,49.139999999999645,4.0
+(c),$p'_0$,Effective stress: kPa,,49.36371428571391,4.05
+(c),$p'_0$,Effective stress: kPa,,49.5874285714282,4.1
+(c),$p'_0$,Effective stress: kPa,,49.81114285714247,4.15
+(c),$p'_0$,Effective stress: kPa,,50.03485714285674,4.2
+(c),$p'_0$,Effective stress: kPa,,50.25857142857101,4.25
+(c),$p'_0$,Effective stress: kPa,,50.48228571428529,4.3
+(c),$p'_0$,Effective stress: kPa,,50.705999999999555,4.35
+(c),$p'_0$,Effective stress: kPa,,50.92971428571383,4.4
+(c),$p'_0$,Effective stress: kPa,,51.1534285714281,4.45
+(c),$p'_0$,Effective stress: kPa,,51.37714285714238,4.5
+(c),$p'_0$,Effective stress: kPa,,51.60085714285665,4.55
+(c),$p'_0$,Effective stress: kPa,,51.82457142857092,4.6
+(c),$p'_0$,Effective stress: kPa,,52.04828571428519,4.65
+(c),$p'_0$,Effective stress: kPa,,52.27199999999947,4.7
+(c),$p'_0$,Effective stress: kPa,,52.49571428571374,4.75
+(c),$p'_0$,Effective stress: kPa,,52.71942857142801,4.8
+(c),$p'_0$,Effective stress: kPa,,52.94314285714228,4.85
+(c),$p'_0$,Effective stress: kPa,,53.166857142856564,4.9
+(c),$p'_0$,Effective stress: kPa,,53.39057142857083,4.95
+(c),$p'_0$,Effective stress: kPa,,53.6142857142851,5.0
+(c),$p'_0$,Effective stress: kPa,,53.83799999999937,5.05
+(c),$p'_0$,Effective stress: kPa,,54.061714285713656,5.1
+(c),$p'_0$,Effective stress: kPa,,54.28542857142792,5.15
+(c),$p'_0$,Effective stress: kPa,,54.509142857142194,5.2
+(c),$p'_0$,Effective stress: kPa,,54.73285714285646,5.25
+(c),$p'_0$,Effective stress: kPa,,54.95657142857075,5.3
+(c),$p'_0$,Effective stress: kPa,,55.18028571428501,5.35
+(c),$p'_0$,Effective stress: kPa,,55.403999999999286,5.4
+(c),$p'_0$,Effective stress: kPa,,55.69679999999926,5.45
+(c),$p'_0$,Effective stress: kPa,,55.993799999999226,5.5
+(c),$p'_0$,Effective stress: kPa,,56.290799999999194,5.55
+(c),$p'_0$,Effective stress: kPa,,56.58779999999917,5.6
+(c),$p'_0$,Effective stress: kPa,,56.88479999999915,5.65
+(c),$p'_0$,Effective stress: kPa,,57.18179999999912,5.7
+(c),$p'_0$,Effective stress: kPa,,57.47879999999909,5.75
+(c),$p'_0$,Effective stress: kPa,,57.77579999999906,5.8
+(c),$p'_0$,Effective stress: kPa,,58.072799999999035,5.85
+(c),$p'_0$,Effective stress: kPa,,58.36979999999901,5.9
+(c),$p'_0$,Effective stress: kPa,,58.66679999999898,5.95
+(c),$p'_0$,Effective stress: kPa,,58.96379999999895,6.0
+(c),$p'_0$,Effective stress: kPa,,59.260799999998916,6.05
+(c),$p'_0$,Effective stress: kPa,,59.5577999999989,6.1
+(c),$p'_0$,Effective stress: kPa,,59.854799999998875,6.15
+(c),$p'_0$,Effective stress: kPa,,60.15179999999884,6.2
+(c),$p'_0$,Effective stress: kPa,,60.44879999999881,6.25
+(c),$p'_0$,Effective stress: kPa,,60.74579999999878,6.3
+(c),$p'_0$,Effective stress: kPa,,61.042799999998756,6.35
+(c),$p'_0$,Effective stress: kPa,,61.33979999999874,6.4
+(c),$p'_0$,Effective stress: kPa,,61.63679999999871,6.45
+(c),$p'_0$,Effective stress: kPa,,61.933799999998676,6.5
+(c),$p'_0$,Effective stress: kPa,,62.230799999998645,6.55
+(c),$p'_0$,Effective stress: kPa,,62.52779999999862,6.6
+(c),$p'_0$,Effective stress: kPa,,62.82479999999859,6.65
+(c),$p'_0$,Effective stress: kPa,,63.12179999999856,6.7
+(c),$p'_0$,Effective stress: kPa,,63.41879999999853,6.75
+(c),$p'_0$,Effective stress: kPa,,63.715799999998495,6.8
+(c),$p'_0$,Effective stress: kPa,,64.01279999999848,6.85
+(c),$p'_0$,Effective stress: kPa,,64.30979999999845,6.9
+(c),$p'_0$,Effective stress: kPa,,64.60679999999842,6.95
+(c),$p'_0$,Effective stress: kPa,,64.90379999999838,7.0
+(c),$p'_0$,Effective stress: kPa,,65.20079999999835,7.05
+(c),$p'_0$,Effective stress: kPa,,65.49779999999834,7.1
+(c),$p'_0$,Effective stress: kPa,,65.79479999999832,7.15
+(c),$p'_0$,Effective stress: kPa,,66.09179999999829,7.2
+(c),$p'_0$,Effective stress: kPa,,66.38879999999833,7.25
+(c),$p'_0$,Effective stress: kPa,,66.68579999999837,7.3
+(c),$p'_0$,Effective stress: kPa,,66.98279999999839,7.35
+(c),$p'_0$,Effective stress: kPa,,67.27979999999845,7.4
+(c),$p'_0$,Effective stress: kPa,,67.57679999999847,7.45
+(c),$p'_0$,Effective stress: kPa,,67.87379999999851,7.5
+(c),$p'_0$,Effective stress: kPa,,68.17079999999855,7.55
+(c),$p'_0$,Effective stress: kPa,,68.46779999999858,7.6
+(c),$p'_0$,Effective stress: kPa,,68.76479999999863,7.65
+(c),$p'_0$,Effective stress: kPa,,69.06179999999866,7.7
+(c),$p'_0$,Effective stress: kPa,,69.3587999999987,7.75
+(c),$p'_0$,Effective stress: kPa,,69.65579999999873,7.8
+(c),$p'_0$,Effective stress: kPa,,69.95279999999876,7.85
+(c),$p'_0$,Effective stress: kPa,,70.24979999999881,7.9
+(c),$p'_0$,Effective stress: kPa,,70.54679999999884,7.95
+(c),$p'_0$,Effective stress: kPa,,70.84379999999888,8.0
+(c),$p'_0$,Effective stress: kPa,,71.14079999999885,8.05
+(c),$p'_0$,Effective stress: kPa,,71.4377999999988,8.1
+(c),$p'_0$,Effective stress: kPa,,71.73479999999877,8.15
+(c),$p'_0$,Effective stress: kPa,,72.03179999999873,8.2
+(c),$p'_0$,Effective stress: kPa,,72.3287999999987,8.25
+(c),$p'_0$,Effective stress: kPa,,72.62579999999866,8.3
+(c),$p'_0$,Effective stress: kPa,,72.92279999999862,8.35
+(c),$p'_0$,Effective stress: kPa,,73.21979999999859,8.4
+(c),$p'_0$,Effective stress: kPa,,73.51679999999853,8.45
+(c),$p'_0$,Effective stress: kPa,,73.8137999999985,8.5
+(c),$p'_0$,Effective stress: kPa,,74.11079999999846,8.55
+(c),$p'_0$,Effective stress: kPa,,74.40779999999842,8.6
+(c),$p'_0$,Effective stress: kPa,,74.70479999999839,8.65
+(c),$p'_0$,Effective stress: kPa,,75.00179999999834,8.7
+(c),$p'_0$,Effective stress: kPa,,75.29879999999831,8.75
+(c),$p'_0$,Effective stress: kPa,,75.59579999999826,8.8
+(c),$p'_0$,Effective stress: kPa,,75.89279999999823,8.85
+(c),$p'_0$,Effective stress: kPa,,76.1897999999982,8.9
+(c),$p'_0$,Effective stress: kPa,,76.48679999999815,8.95
+(c),$p'_0$,Effective stress: kPa,,76.78379999999812,9.0
+(c),$p'_0$,Effective stress: kPa,,77.08079999999806,9.05
+(c),$p'_0$,Effective stress: kPa,,77.37779999999803,9.1
+(c),$p'_0$,Effective stress: kPa,,77.674799999998,9.15
+(c),$p'_0$,Effective stress: kPa,,77.97179999999796,9.2
+(c),$p'_0$,Effective stress: kPa,,78.26879999999792,9.25
+(c),$p'_0$,Effective stress: kPa,,78.56579999999788,9.3
+(c),$p'_0$,Effective stress: kPa,,78.86279999999785,9.35
+(c),$p'_0$,Effective stress: kPa,,79.15979999999782,9.4
+(c),$p'_0$,Effective stress: kPa,,79.45679999999777,9.45
+(c),$p'_0$,Effective stress: kPa,,79.75379999999774,9.5
+(c),$p'_0$,Effective stress: kPa,,80.0507999999977,9.55
+(c),$p'_0$,Effective stress: kPa,,80.34779999999766,9.6
+(c),$p'_0$,Effective stress: kPa,,80.64479999999763,9.65
+(c),$p'_0$,Effective stress: kPa,,80.94179999999757,9.7
+(c),$p'_0$,Effective stress: kPa,,81.23879999999754,9.75
+(c),$p'_0$,Effective stress: kPa,,81.5357999999975,9.8
+(c),$p'_0$,Effective stress: kPa,,81.83279999999746,9.85
+(c),$p'_0$,Effective stress: kPa,,82.12979999999743,9.9
+(c),$p'_0$,Effective stress: kPa,,82.42679999999739,9.95
+(c),$p'_0$,Effective stress: kPa,,82.72379999999735,10.0
+(c),$p'_0$,Effective stress: kPa,,83.02079999999732,10.05
+(c),$p'_0$,Effective stress: kPa,,83.31779999999728,10.1
+(c),$p'_0$,Effective stress: kPa,,83.61479999999725,10.15
+(c),$p'_0$,Effective stress: kPa,,83.9117999999972,10.2
+(c),$p'_0$,Effective stress: kPa,,84.20879999999717,10.25
+(c),$p'_0$,Effective stress: kPa,,84.50579999999714,10.3
+(c),$p'_0$,Effective stress: kPa,,84.80279999999708,10.35
+(c),$p'_0$,Effective stress: kPa,,85.09979999999705,10.4
+(c),$p'_0$,Effective stress: kPa,,85.39679999999701,10.45
+(c),$p'_0$,Effective stress: kPa,,85.69379999999698,10.5
+(c),$p'_0$,Effective stress: kPa,,85.99079999999695,10.55
+(c),$p'_0$,Effective stress: kPa,,86.28779999999689,10.6
+(c),$p'_0$,Effective stress: kPa,,86.58479999999686,10.65
+(c),$p'_0$,Effective stress: kPa,,86.88179999999682,10.7
+(c),$p'_0$,Effective stress: kPa,,87.17879999999678,10.75
+(c),$p'_0$,Effective stress: kPa,,87.47579999999675,10.8
+(c),$p'_0$,Effective stress: kPa,,87.7727999999967,10.85
+(c),$p'_0$,Effective stress: kPa,,88.06979999999668,10.9
+(c),$p'_0$,Effective stress: kPa,,88.36679999999662,10.95
+(c),$p'_0$,Effective stress: kPa,,88.66379999999658,11.0
+(c),$p'_0$,Effective stress: kPa,,88.96079999999655,11.05
+(c),$p'_0$,Effective stress: kPa,,89.25779999999651,11.1
+(c),$p'_0$,Effective stress: kPa,,89.55479999999648,11.15
+(c),$p'_0$,Effective stress: kPa,,89.85179999999643,11.2
+(c),$p'_0$,Effective stress: kPa,,90.1487999999964,11.25
+(c),$p'_0$,Effective stress: kPa,,90.44579999999637,11.3
+(c),$p'_0$,Effective stress: kPa,,90.74279999999631,11.35
+(c),$p'_0$,Effective stress: kPa,,91.03979999999628,11.4
+(c),$p'_0$,Effective stress: kPa,,91.33679999999623,11.45
+(c),$p'_0$,Effective stress: kPa,,91.6337999999962,11.5
+(c),$p'_0$,Effective stress: kPa,,91.93079999999617,11.55
+(c),$p'_0$,Effective stress: kPa,,92.22779999999614,11.6
+(c),$p'_0$,Effective stress: kPa,,92.5247999999961,11.65
+(c),$p'_0$,Effective stress: kPa,,92.82179999999606,11.7
+(c),$p'_0$,Effective stress: kPa,,93.11879999999603,11.75
+(c),$p'_0$,Effective stress: kPa,,93.415799999996,11.8
+(c),$p'_0$,Effective stress: kPa,,93.71279999999594,11.85
+(c),$p'_0$,Effective stress: kPa,,94.0097999999959,11.9
+(c),$p'_0$,Effective stress: kPa,,94.30679999999586,11.95
+(c),$p'_0$,Effective stress: kPa,,94.60379999999583,12.0
+(c),$p'_0$,Effective stress: kPa,,94.9007999999958,12.05
+(c),$p'_0$,Effective stress: kPa,,95.19779999999575,12.1
+(c),$p'_0$,Effective stress: kPa,,95.49479999999572,12.15
+(c),$p'_0$,Effective stress: kPa,,95.79179999999566,12.2
+(c),$p'_0$,Effective stress: kPa,,96.08879999999563,12.25
+(c),$p'_0$,Effective stress: kPa,,96.3857999999956,12.3
+(c),$p'_0$,Effective stress: kPa,,96.68279999999555,12.35
+(c),$p'_0$,Effective stress: kPa,,96.97979999999552,12.4
+(c),$p'_0$,Effective stress: kPa,,97.27679999999548,12.45
+(c),$p'_0$,Effective stress: kPa,,97.57379999999544,12.5
+(c),$p'_0$,Effective stress: kPa,,97.87079999999541,12.55
+(c),$p'_0$,Effective stress: kPa,,98.16779999999535,12.6
+(c),$p'_0$,Effective stress: kPa,,98.46479999999532,12.65
+(c),$p'_0$,Effective stress: kPa,,98.76179999999528,12.7
+(c),$p'_0$,Effective stress: kPa,,99.05879999999524,12.75
+(c),$p'_0$,Effective stress: kPa,,99.35579999999521,12.8
+(c),$p'_0$,Effective stress: kPa,,99.65279999999518,12.85
+(c),$p'_0$,Effective stress: kPa,,99.94979999999515,12.9
+(c),$p'_0$,Effective stress: kPa,,100.2467999999951,12.95
+(c),$p'_0$,Effective stress: kPa,,100.54379999999507,13.0
+(c),$p'_0$,Effective stress: kPa,,100.84079999999504,13.05
+(c),$p'_0$,Effective stress: kPa,,101.13779999999498,13.1
+(c),$p'_0$,Effective stress: kPa,,101.43479999999495,13.15
+(c),$p'_0$,Effective stress: kPa,,101.7317999999949,13.2
+(c),$p'_0$,Effective stress: kPa,,102.02879999999487,13.25
+(c),$p'_0$,Effective stress: kPa,,102.32579999999484,13.3
+(c),$p'_0$,Effective stress: kPa,,102.6227999999948,13.35
+(c),$p'_0$,Effective stress: kPa,,102.91979999999477,13.4
+(c),$p'_0$,Effective stress: kPa,,103.2167999999947,13.45
+(c),$p'_0$,Effective stress: kPa,,103.51379999999467,13.5
+(c),$p'_0$,Effective stress: kPa,,103.81079999999464,13.55
+(c),$p'_0$,Effective stress: kPa,,104.1077999999946,13.6
+(c),$p'_0$,Effective stress: kPa,,104.40479999999464,13.65
+(c),$p'_0$,Effective stress: kPa,,104.70179999999466,13.7
+(c),$p'_0$,Effective stress: kPa,,104.99879999999474,13.75
+(c),$p'_0$,Effective stress: kPa,,105.29579999999481,13.8
+(c),$p'_0$,Effective stress: kPa,,105.59279999999485,13.85
+(c),$p'_0$,Effective stress: kPa,,105.88979999999492,13.9
+(c),$p'_0$,Effective stress: kPa,,106.18679999999496,13.95
+(c),$p'_0$,Effective stress: kPa,,106.48379999999503,14.0
+(c),$p'_0$,Effective stress: kPa,,106.78079999999511,14.05
+(c),$p'_0$,Effective stress: kPa,,107.07779999999514,14.1
+(c),$p'_0$,Effective stress: kPa,,107.37479999999522,14.15
+(c),$p'_0$,Effective stress: kPa,,107.67179999999524,14.2
+(c),$p'_0$,Effective stress: kPa,,107.96879999999533,14.25
+(c),$p'_0$,Effective stress: kPa,,108.2657999999954,14.3
+(c),$p'_0$,Effective stress: kPa,,108.56279999999543,14.35
+(c),$p'_0$,Effective stress: kPa,,108.8597999999955,14.4
+(c),$p'_0$,Effective stress: kPa,,109.15679999999554,14.45
+(c),$p'_0$,Effective stress: kPa,,109.45379999999561,14.5
+(c),$p'_0$,Effective stress: kPa,,109.75079999999566,14.55
+(c),$p'_0$,Effective stress: kPa,,110.04779999999572,14.6
+(c),$p'_0$,Effective stress: kPa,,110.34479999999577,14.65
+(c),$p'_0$,Effective stress: kPa,,110.64179999999583,14.7
+(c),$p'_0$,Effective stress: kPa,,110.93879999999588,14.75
+(c),$p'_0$,Effective stress: kPa,,111.23579999999596,14.8
+(c),$p'_0$,Effective stress: kPa,,111.53279999999599,14.85
+(c),$p'_0$,Effective stress: kPa,,111.82979999999607,14.9
+(c),$p'_0$,Effective stress: kPa,,112.1267999999961,14.95
+(c),$p'_0$,Effective stress: kPa,,112.42379999999618,15.0
+(c),$p'_0$,Effective stress: kPa,,112.72079999999625,15.05
+(c),$p'_0$,Effective stress: kPa,,113.01779999999629,15.1
+(c),$p'_0$,Effective stress: kPa,,113.31479999999635,15.15
+(c),$p'_0$,Effective stress: kPa,,113.61179999999639,15.2
+(c),$p'_0$,Effective stress: kPa,,113.90879999999646,15.25
+(c),$p'_0$,Effective stress: kPa,,114.20579999999654,15.3
+(c),$p'_0$,Effective stress: kPa,,114.50279999999657,15.35
+(c),$p'_0$,Effective stress: kPa,,114.79979999999665,15.4
+(c),$p'_0$,Effective stress: kPa,,115.09679999999668,15.45
+(c),$p'_0$,Effective stress: kPa,,115.39379999999676,15.5
+(c),$p'_0$,Effective stress: kPa,,115.69079999999683,15.55
+(c),$p'_0$,Effective stress: kPa,,115.98779999999687,15.6
+(c),$p'_0$,Effective stress: kPa,,116.28479999999693,15.65
+(c),$p'_0$,Effective stress: kPa,,116.58179999999697,15.7
+(c),$p'_0$,Effective stress: kPa,,116.87879999999704,15.75
+(c),$p'_0$,Effective stress: kPa,,117.1757999999971,15.8
+(c),$p'_0$,Effective stress: kPa,,117.47279999999715,15.85
+(c),$p'_0$,Effective stress: kPa,,117.7697999999972,15.9
+(c),$p'_0$,Effective stress: kPa,,118.06679999999726,15.95
+(c),$p'_0$,Effective stress: kPa,,118.36379999999731,16.0
+(c),$p'_0$,Effective stress: kPa,,118.66079999999728,16.05
+(c),$p'_0$,Effective stress: kPa,,118.95779999999725,16.1
+(c),$p'_0$,Effective stress: kPa,,119.2547999999972,16.15
+(c),$p'_0$,Effective stress: kPa,,119.55179999999717,16.2
+(c),$p'_0$,Effective stress: kPa,,119.84879999999714,16.25
+(c),$p'_0$,Effective stress: kPa,,120.14579999999711,16.3
+(c),$p'_0$,Effective stress: kPa,,120.44279999999708,16.35
+(c),$p'_0$,Effective stress: kPa,,120.739799999997,16.4
+(c),$p'_0$,Effective stress: kPa,,121.03679999999697,16.45
+(c),$p'_0$,Effective stress: kPa,,121.33379999999694,16.5
+(c),$p'_0$,Effective stress: kPa,,121.63079999999691,16.55
+(c),$p'_0$,Effective stress: kPa,,121.92779999999688,16.6
+(c),$p'_0$,Effective stress: kPa,,122.22479999999682,16.65
+(c),$p'_0$,Effective stress: kPa,,122.52179999999679,16.7
+(c),$p'_0$,Effective stress: kPa,,122.81879999999676,16.75
+(c),$p'_0$,Effective stress: kPa,,123.11579999999672,16.8
+(c),$p'_0$,Effective stress: kPa,,123.4127999999967,16.85
+(c),$p'_0$,Effective stress: kPa,,123.70979999999662,16.9
+(c),$p'_0$,Effective stress: kPa,,124.00679999999659,16.95
+(c),$p'_0$,Effective stress: kPa,,124.30379999999656,17.0
+(c),$p'_0$,Effective stress: kPa,,124.60079999999653,17.05
+(c),$p'_0$,Effective stress: kPa,,124.8977999999965,17.1
+(c),$p'_0$,Effective stress: kPa,,125.19479999999642,17.15
+(c),$p'_0$,Effective stress: kPa,,125.49179999999639,17.2
+(c),$p'_0$,Effective stress: kPa,,125.78879999999636,17.25
+(c),$p'_0$,Effective stress: kPa,,126.08579999999633,17.3
+(c),$p'_0$,Effective stress: kPa,,126.3827999999963,17.35
+(c),$p'_0$,Effective stress: kPa,,126.67979999999625,17.4
+(c),$p'_0$,Effective stress: kPa,,126.97679999999622,17.45
+(c),$p'_0$,Effective stress: kPa,,127.27379999999619,17.5
+(c),$p'_0$,Effective stress: kPa,,127.57079999999615,17.55
+(c),$p'_0$,Effective stress: kPa,,127.86779999999612,17.6
+(c),$p'_0$,Effective stress: kPa,,128.16479999999606,17.65
+(c),$p'_0$,Effective stress: kPa,,128.46179999999603,17.7
+(c),$p'_0$,Effective stress: kPa,,128.758799999996,17.75
+(c),$p'_0$,Effective stress: kPa,,129.05579999999597,17.8
+(c),$p'_0$,Effective stress: kPa,,129.35279999999594,17.85
+(c),$p'_0$,Effective stress: kPa,,129.64979999999585,17.9
+(c),$p'_0$,Effective stress: kPa,,129.94679999999582,17.95
+(c),$p'_0$,Effective stress: kPa,,130.2437999999958,18.0
+(c),$p'_0$,Effective stress: kPa,,130.54079999999576,18.05
+(c),$p'_0$,Effective stress: kPa,,130.83779999999572,18.1
+(c),$p'_0$,Effective stress: kPa,,131.13479999999566,18.15
+(c),$p'_0$,Effective stress: kPa,,131.43179999999563,18.2
+(c),$p'_0$,Effective stress: kPa,,131.7287999999956,18.25
+(c),$p'_0$,Effective stress: kPa,,132.02579999999557,18.3
+(c),$p'_0$,Effective stress: kPa,,132.32279999999554,18.35
+(c),$p'_0$,Effective stress: kPa,,132.61979999999548,18.4
+(c),$p'_0$,Effective stress: kPa,,132.91679999999545,18.45
+(c),$p'_0$,Effective stress: kPa,,133.21379999999542,18.5
+(c),$p'_0$,Effective stress: kPa,,133.51079999999538,18.55
+(c),$p'_0$,Effective stress: kPa,,133.80779999999535,18.6
+(c),$p'_0$,Effective stress: kPa,,134.1047999999953,18.65
+(c),$p'_0$,Effective stress: kPa,,134.40179999999526,18.7
+(c),$p'_0$,Effective stress: kPa,,134.69879999999523,18.75
+(c),$p'_0$,Effective stress: kPa,,134.9957999999952,18.8
+(c),$p'_0$,Effective stress: kPa,,135.29279999999517,18.85
+(c),$p'_0$,Effective stress: kPa,,135.5897999999951,18.9
+(c),$p'_0$,Effective stress: kPa,,135.88679999999508,18.95
+(c),$p'_0$,Effective stress: kPa,,136.18379999999505,19.0
+(c),$p'_0$,Effective stress: kPa,,136.480799999995,19.05
+(c),$p'_0$,Effective stress: kPa,,136.77779999999498,19.1
+(c),$p'_0$,Effective stress: kPa,,137.0747999999949,19.15
+(c),$p'_0$,Effective stress: kPa,,137.37179999999486,19.2
+(c),$p'_0$,Effective stress: kPa,,137.66879999999483,19.25
+(c),$p'_0$,Effective stress: kPa,,137.9657999999948,19.3
+(c),$p'_0$,Effective stress: kPa,,138.26279999999477,19.35
+(c),$p'_0$,Effective stress: kPa,,138.5597999999947,19.4
+(c),$p'_0$,Effective stress: kPa,,138.85679999999468,19.45
+(c),$p'_0$,Effective stress: kPa,,139.15379999999465,19.5
+(c),$p'_0$,Effective stress: kPa,,139.45079999999462,19.55
+(c),$p'_0$,Effective stress: kPa,,139.74779999999458,19.6
+(c),$p'_0$,Effective stress: kPa,,140.04479999999452,19.65
+(c),$p'_0$,Effective stress: kPa,,140.3417999999945,19.7
+(c),$p'_0$,Effective stress: kPa,,140.63879999999446,19.75
+(c),$p'_0$,Effective stress: kPa,,140.93579999999443,19.8
+(c),$p'_0$,Effective stress: kPa,,141.2327999999944,19.85
+(c),$p'_0$,Effective stress: kPa,,141.52979999999434,19.9
+(c),$p'_0$,Effective stress: kPa,,141.8267999999943,19.95
+(c),$p'_0$,Effective stress: kPa,,142.12379999999428,20.0
+(c),,Effective stress: kPa,,0.0,3.0
+(c),,Effective stress: kPa,,1.0,3.0
+(c),,Effective stress: kPa,,0.0,5.4
+(c),,Effective stress: kPa,,1.0,5.4
+(d),,"State parameter, $\psi_0$",,-0.2884126471692724,0.0
+(d),,"State parameter, $\psi_0$",,-0.28708660358122007,0.05
+(d),,"State parameter, $\psi_0$",,-0.28585124466177503,0.1
+(d),,"State parameter, $\psi_0$",,-0.2846938652267965,0.15
+(d),,"State parameter, $\psi_0$",,-0.2836043219082178,0.2
+(d),,"State parameter, $\psi_0$",,-0.28257437988038814,0.25
+(d),,"State parameter, $\psi_0$",,-0.28159725669732516,0.3
+(d),,"State parameter, $\psi_0$",,-0.28066729563739534,0.35
+(d),,"State parameter, $\psi_0$",,-0.27977972661718087,0.4
+(d),,"State parameter, $\psi_0$",,-0.2789304878155935,0.45
+(d),,"State parameter, $\psi_0$",,-0.2781160903216633,0.5
+(d),,"State parameter, $\psi_0$",,-0.2773335138706945,0.55
+(d),,"State parameter, $\psi_0$",,-0.2765801254375403,0.6
+(d),,"State parameter, $\psi_0$",,-0.27585361489887983,0.65
+(d),,"State parameter, $\psi_0$",,-0.2751519436225839,0.7
+(d),,"State parameter, $\psi_0$",,-0.2744733029730261,0.75
+(d),,"State parameter, $\psi_0$",,-0.27381608051157935,0.8
+(d),,"State parameter, $\psi_0$",,-0.27317883223281747,0.85
+(d),,"State parameter, $\psi_0$",,-0.2725602595813609,0.9
+(d),,"State parameter, $\psi_0$",,-0.2719591902896057,0.95
+(d),,"State parameter, $\psi_0$",,-0.2713745622948488,1.0
+(d),,"State parameter, $\psi_0$",,-0.27080541015751836,1.05
+(d),,"State parameter, $\psi_0$",,-0.27025085352550426,1.1
+(d),,"State parameter, $\psi_0$",,-0.269710087283652,1.15
+(d),,"State parameter, $\psi_0$",,-0.2691823730998987,1.2
+(d),,"State parameter, $\psi_0$",,-0.26866703213577003,1.25
+(d),,"State parameter, $\psi_0$",,-0.26816343873296644,1.3
+(d),,"State parameter, $\psi_0$",,-0.2676710149224819,1.35
+(d),,"State parameter, $\psi_0$",,-0.2671892256302586,1.4
+(d),,"State parameter, $\psi_0$",,-0.26671757447542244,1.45
+(d),,"State parameter, $\psi_0$",,-0.26625560007486837,1.5
+(d),,"State parameter, $\psi_0$",,-0.2658028727823111,1.55
+(d),,"State parameter, $\psi_0$",,-0.2653589918015926,1.6
+(d),,"State parameter, $\psi_0$",,-0.26492358262358506,1.65
+(d),,"State parameter, $\psi_0$",,-0.2644962947438849,1.7
+(d),,"State parameter, $\psi_0$",,-0.2640767996249792,1.75
+(d),,"State parameter, $\psi_0$",,-0.26366478887195044,1.8
+(d),,"State parameter, $\psi_0$",,-0.26325997259527756,1.85
+(d),,"State parameter, $\psi_0$",,-0.2628620779380453,1.9
+(d),,"State parameter, $\psi_0$",,-0.2624708477480334,1.95
+(d),,"State parameter, $\psi_0$",,-0.26208603937782127,2.0
+(d),,"State parameter, $\psi_0$",,-0.26174231872726483,2.05
+(d),,"State parameter, $\psi_0$",,-0.2614035318237178,2.1
+(d),,"State parameter, $\psi_0$",,-0.2610695242839428,2.15
+(d),,"State parameter, $\psi_0$",,-0.2607401490821878,2.2
+(d),,"State parameter, $\psi_0$",,-0.2604152660831298,2.25
+(d),,"State parameter, $\psi_0$",,-0.2600947416116173,2.3
+(d),,"State parameter, $\psi_0$",,-0.259778448055766,2.35
+(d),,"State parameter, $\psi_0$",,-0.2594662635003354,2.4
+(d),,"State parameter, $\psi_0$",,-0.259158071387641,2.45
+(d),,"State parameter, $\psi_0$",,-0.2588537602035418,2.5
+(d),,"State parameter, $\psi_0$",,-0.2585532231862995,2.55
+(d),,"State parameter, $\psi_0$",,-0.2582563580563273,2.6
+(d),,"State parameter, $\psi_0$",,-0.2579630667650441,2.65
+(d),,"State parameter, $\psi_0$",,-0.2576732552612291,2.7
+(d),,"State parameter, $\psi_0$",,-0.25738683327342193,2.75
+(d),,"State parameter, $\psi_0$",,-0.25710371410706045,2.8
+(d),,"State parameter, $\psi_0$",,-0.25682381445516467,2.85
+(d),,"State parameter, $\psi_0$",,-0.25654705422149005,2.9
+(d),,"State parameter, $\psi_0$",,-0.2562733563551737,2.95
+(d),,"State parameter, $\psi_0$",,-0.25600264669598116,3.0
+(d),,"State parameter, $\psi_0$",,-0.16773485382934605,3.05
+(d),,"State parameter, $\psi_0$",,-0.16746990895046165,3.1
+(d),,"State parameter, $\psi_0$",,-0.1672077457367539,3.15
+(d),,"State parameter, $\psi_0$",,-0.16694830022811635,3.2
+(d),,"State parameter, $\psi_0$",,-0.16669151071434585,3.25
+(d),,"State parameter, $\psi_0$",,-0.16643731762926173,3.3
+(d),,"State parameter, $\psi_0$",,-0.1661856634510357,3.35
+(d),,"State parameter, $\psi_0$",,-0.16593649260829701,3.4
+(d),,"State parameter, $\psi_0$",,-0.1656897513916148,3.45
+(d),,"State parameter, $\psi_0$",,-0.16544538786998908,3.5
+(d),,"State parameter, $\psi_0$",,-0.16520335181201296,3.55
+(d),,"State parameter, $\psi_0$",,-0.16496359461139387,3.6
+(d),,"State parameter, $\psi_0$",,-0.16472606921654565,3.65
+(d),,"State parameter, $\psi_0$",,-0.16449073006398662,3.7
+(d),,"State parameter, $\psi_0$",,-0.164257533015298,3.75
+(d),,"State parameter, $\psi_0$",,-0.164026435297414,3.8
+(d),,"State parameter, $\psi_0$",,-0.16379739544603555,3.85
+(d),,"State parameter, $\psi_0$",,-0.1635703732519702,3.9
+(d),,"State parameter, $\psi_0$",,-0.1633453297102191,3.95
+(d),,"State parameter, $\psi_0$",,-0.16312222697164247,4.0
+(d),,"State parameter, $\psi_0$",,-0.1630255323960328,4.05
+(d),,"State parameter, $\psi_0$",,-0.16292919692881325,4.1
+(d),,"State parameter, $\psi_0$",,-0.16283321762517922,4.15
+(d),,"State parameter, $\psi_0$",,-0.1627375915775674,4.2
+(d),,"State parameter, $\psi_0$",,-0.16264231591502132,4.25
+(d),,"State parameter, $\psi_0$",,-0.16254738780256994,4.3
+(d),,"State parameter, $\psi_0$",,-0.16245280444061883,4.35
+(d),,"State parameter, $\psi_0$",,-0.16235856306435537,4.4
+(d),,"State parameter, $\psi_0$",,-0.16226466094316572,4.45
+(d),,"State parameter, $\psi_0$",,-0.16217109538006458,4.5
+(d),,"State parameter, $\psi_0$",,-0.1620778637111363,4.55
+(d),,"State parameter, $\psi_0$",,-0.1619849633049888,4.6
+(d),,"State parameter, $\psi_0$",,-0.1618923915622169,4.65
+(d),,"State parameter, $\psi_0$",,-0.161800145914879,4.7
+(d),,"State parameter, $\psi_0$",,-0.16170822382598282,4.75
+(d),,"State parameter, $\psi_0$",,-0.16161662278898237,4.8
+(d),,"State parameter, $\psi_0$",,-0.1615253403272855,4.85
+(d),,"State parameter, $\psi_0$",,-0.1614343739937707,4.9
+(d),,"State parameter, $\psi_0$",,-0.16134372137031427,4.95
+(d),,"State parameter, $\psi_0$",,-0.1612533800673268,5.0
+(d),,"State parameter, $\psi_0$",,-0.1611633477232991,5.05
+(d),,"State parameter, $\psi_0$",,-0.1610736220043567,5.1
+(d),,"State parameter, $\psi_0$",,-0.16098420060382446,5.15
+(d),,"State parameter, $\psi_0$",,-0.16089508124179808,5.2
+(d),,"State parameter, $\psi_0$",,-0.16080626166472567,5.25
+(d),,"State parameter, $\psi_0$",,-0.16071773964499636,5.3
+(d),,"State parameter, $\psi_0$",,-0.16062951298053785,5.35
+(d),,"State parameter, $\psi_0$",,-0.16054157949442127,5.4
+(d),,"State parameter, $\psi_0$",,-0.1604269304497994,5.45
+(d),,"State parameter, $\psi_0$",,-0.16031114126611945,5.5
+(d),,"State parameter, $\psi_0$",,-0.1601958552182765,5.55
+(d),,"State parameter, $\psi_0$",,-0.1600810674825961,5.6
+(d),,"State parameter, $\psi_0$",,-0.15996677330667053,5.65
+(d),,"State parameter, $\psi_0$",,-0.15985296800793936,5.7
+(d),,"State parameter, $\psi_0$",,-0.15973964697230691,5.75
+(d),,"State parameter, $\psi_0$",,-0.15962680565279241,5.8
+(d),,"State parameter, $\psi_0$",,-0.15951443956821565,5.85
+(d),,"State parameter, $\psi_0$",,-0.1594025443019128,5.9
+(d),,"State parameter, $\psi_0$",,-0.15929111550048514,5.95
+(d),,"State parameter, $\psi_0$",,-0.1591801488725778,6.0
+(d),,"State parameter, $\psi_0$",,-0.159069640187688,6.05
+(d),,"State parameter, $\psi_0$",,-0.15895958527500187,6.1
+(d),,"State parameter, $\psi_0$",,-0.15884998002226014,6.15
+(d),,"State parameter, $\psi_0$",,-0.15874082037464932,6.2
+(d),,"State parameter, $\psi_0$",,-0.15863210233372094,6.25
+(d),,"State parameter, $\psi_0$",,-0.15852382195633463,6.3
+(d),,"State parameter, $\psi_0$",,-0.15841597535362772,6.35
+(d),,"State parameter, $\psi_0$",,-0.1583085586900077,6.4
+(d),,"State parameter, $\psi_0$",,-0.1582015681821688,6.45
+(d),,"State parameter, $\psi_0$",,-0.15809500009813082,6.5
+(d),,"State parameter, $\psi_0$",,-0.1579888507563013,6.55
+(d),,"State parameter, $\psi_0$",,-0.1578831165245579,6.6
+(d),,"State parameter, $\psi_0$",,-0.15777779381935197,6.65
+(d),,"State parameter, $\psi_0$",,-0.15767287910483352,6.7
+(d),,"State parameter, $\psi_0$",,-0.157568368891995,6.75
+(d),,"State parameter, $\psi_0$",,-0.15746425973783473,6.8
+(d),,"State parameter, $\psi_0$",,-0.15736054824453882,6.85
+(d),,"State parameter, $\psi_0$",,-0.15725723105868195,6.9
+(d),,"State parameter, $\psi_0$",,-0.15715430487044535,6.95
+(d),,"State parameter, $\psi_0$",,-0.15705176641285212,7.0
+(d),,"State parameter, $\psi_0$",,-0.15694961246102002,7.05
+(d),,"State parameter, $\psi_0$",,-0.15684783983142947,7.1
+(d),,"State parameter, $\psi_0$",,-0.15674644538120908,7.15
+(d),,"State parameter, $\psi_0$",,-0.15664542600743492,7.2
+(d),,"State parameter, $\psi_0$",,-0.15654477864644656,7.25
+(d),,"State parameter, $\psi_0$",,-0.1564445002731767,7.3
+(d),,"State parameter, $\psi_0$",,-0.15634458790049588,7.35
+(d),,"State parameter, $\psi_0$",,-0.15624503857857064,7.4
+(d),,"State parameter, $\psi_0$",,-0.1561458493942357,7.45
+(d),,"State parameter, $\psi_0$",,-0.15604701747037952,7.5
+(d),,"State parameter, $\psi_0$",,-0.15594853996534186,7.55
+(d),,"State parameter, $\psi_0$",,-0.1558504140723257,7.6
+(d),,"State parameter, $\psi_0$",,-0.15575263701881936,7.65
+(d),,"State parameter, $\psi_0$",,-0.15565520606603234,7.7
+(d),,"State parameter, $\psi_0$",,-0.1555581185083421,7.75
+(d),,"State parameter, $\psi_0$",,-0.1554613716727521,7.8
+(d),,"State parameter, $\psi_0$",,-0.15536496291836122,7.85
+(d),,"State parameter, $\psi_0$",,-0.1552688896358444,7.9
+(d),,"State parameter, $\psi_0$",,-0.1551731492469426,7.95
+(d),,"State parameter, $\psi_0$",,-0.15507773920396473,8.0
+(d),,"State parameter, $\psi_0$",,-0.15498265698929858,8.05
+(d),,"State parameter, $\psi_0$",,-0.1548879001149316,8.1
+(d),,"State parameter, $\psi_0$",,-0.15479346612198153,8.15
+(d),,"State parameter, $\psi_0$",,-0.15469935258023648,8.2
+(d),,"State parameter, $\psi_0$",,-0.15460555708770418,8.25
+(d),,"State parameter, $\psi_0$",,-0.15451207727016958,8.3
+(d),,"State parameter, $\psi_0$",,-0.15441891078076153,8.35
+(d),,"State parameter, $\psi_0$",,-0.15432605529952836,8.4
+(d),,"State parameter, $\psi_0$",,-0.1542335085330211,8.45
+(d),,"State parameter, $\psi_0$",,-0.15414126821388485,8.5
+(d),,"State parameter, $\psi_0$",,-0.15404933210045846,8.55
+(d),,"State parameter, $\psi_0$",,-0.15395769797638204,8.6
+(d),,"State parameter, $\psi_0$",,-0.153866363650211,8.65
+(d),,"State parameter, $\psi_0$",,-0.15377532695503893,8.7
+(d),,"State parameter, $\psi_0$",,-0.15368458574812605,8.75
+(d),,"State parameter, $\psi_0$",,-0.15359413791053667,8.8
+(d),,"State parameter, $\psi_0$",,-0.15350398134678145,8.85
+(d),,"State parameter, $\psi_0$",,-0.15341411398446791,8.9
+(d),,"State parameter, $\psi_0$",,-0.1533245337739566,8.95
+(d),,"State parameter, $\psi_0$",,-0.15323523868802436,9.0
+(d),,"State parameter, $\psi_0$",,-0.15314622672153366,9.05
+(d),,"State parameter, $\psi_0$",,-0.15305749589110718,9.1
+(d),,"State parameter, $\psi_0$",,-0.15296904423481006,9.15
+(d),,"State parameter, $\psi_0$",,-0.1528808698118368,9.2
+(d),,"State parameter, $\psi_0$",,-0.15279297070220377,9.25
+(d),,"State parameter, $\psi_0$",,-0.1527053450064485,9.3
+(d),,"State parameter, $\psi_0$",,-0.15261799084533323,9.35
+(d),,"State parameter, $\psi_0$",,-0.15253090635955469,9.4
+(d),,"State parameter, $\psi_0$",,-0.15244408970945833,9.45
+(d),,"State parameter, $\psi_0$",,-0.15235753907475824,9.5
+(d),,"State parameter, $\psi_0$",,-0.15227125265426233,9.55
+(d),,"State parameter, $\psi_0$",,-0.1521852286656018,9.6
+(d),,"State parameter, $\psi_0$",,-0.15209946534496532,9.65
+(d),,"State parameter, $\psi_0$",,-0.15201396094683883,9.7
+(d),,"State parameter, $\psi_0$",,-0.1519287137437494,9.75
+(d),,"State parameter, $\psi_0$",,-0.15184372202601293,9.8
+(d),,"State parameter, $\psi_0$",,-0.1517589841014878,9.85
+(d),,"State parameter, $\psi_0$",,-0.1516744982953312,9.9
+(d),,"State parameter, $\psi_0$",,-0.15159026294976086,9.95
+(d),,"State parameter, $\psi_0$",,-0.15150627642382064,10.0
+(d),,"State parameter, $\psi_0$",,-0.15142253709314957,10.05
+(d),,"State parameter, $\psi_0$",,-0.1513390433497558,10.1
+(d),,"State parameter, $\psi_0$",,-0.15125579360179353,10.15
+(d),,"State parameter, $\psi_0$",,-0.15117278627334463,10.2
+(d),,"State parameter, $\psi_0$",,-0.15109001980420322,10.25
+(d),,"State parameter, $\psi_0$",,-0.1510074926496645,10.3
+(d),,"State parameter, $\psi_0$",,-0.15092520328031656,10.35
+(d),,"State parameter, $\psi_0$",,-0.15084315018183625,10.4
+(d),,"State parameter, $\psi_0$",,-0.15076133185478813,10.45
+(d),,"State parameter, $\psi_0$",,-0.1506797468144272,10.5
+(d),,"State parameter, $\psi_0$",,-0.1505983935905042,10.55
+(d),,"State parameter, $\psi_0$",,-0.15051727072707477,10.6
+(d),,"State parameter, $\psi_0$",,-0.1504363767823117,10.65
+(d),,"State parameter, $\psi_0$",,-0.15035571032831996,10.7
+(d),,"State parameter, $\psi_0$",,-0.1502752699509552,10.75
+(d),,"State parameter, $\psi_0$",,-0.15019505424964463,10.8
+(d),,"State parameter, $\psi_0$",,-0.15011506183721168,10.85
+(d),,"State parameter, $\psi_0$",,-0.15003529133970273,10.9
+(d),,"State parameter, $\psi_0$",,-0.14995574139621692,10.95
+(d),,"State parameter, $\psi_0$",,-0.1498764106587389,11.0
+(d),,"State parameter, $\psi_0$",,-0.14979729779197415,11.05
+(d),,"State parameter, $\psi_0$",,-0.14971840147318682,11.1
+(d),,"State parameter, $\psi_0$",,-0.1496397203920401,11.15
+(d),,"State parameter, $\psi_0$",,-0.1495612532504399,11.2
+(d),,"State parameter, $\psi_0$",,-0.14948299876237992,11.25
+(d),,"State parameter, $\psi_0$",,-0.14940495565378953,11.3
+(d),,"State parameter, $\psi_0$",,-0.14932712266238501,11.35
+(d),,"State parameter, $\psi_0$",,-0.14924949853752145,11.4
+(d),,"State parameter, $\psi_0$",,-0.1491720820400484,11.45
+(d),,"State parameter, $\psi_0$",,-0.14909487194216708,11.5
+(d),,"State parameter, $\psi_0$",,-0.14901786702728992,11.55
+(d),,"State parameter, $\psi_0$",,-0.14894106608990254,11.6
+(d),,"State parameter, $\psi_0$",,-0.1488644679354275,11.65
+(d),,"State parameter, $\psi_0$",,-0.14878807138009043,11.7
+(d),,"State parameter, $\psi_0$",,-0.14871187525078788,11.75
+(d),,"State parameter, $\psi_0$",,-0.14863587838495784,11.8
+(d),,"State parameter, $\psi_0$",,-0.1485600796304518,11.85
+(d),,"State parameter, $\psi_0$",,-0.1484844778454083,11.9
+(d),,"State parameter, $\psi_0$",,-0.14840907189812935,11.95
+(d),,"State parameter, $\psi_0$",,-0.14833386066695853,12.0
+(d),,"State parameter, $\psi_0$",,-0.14825884304016002,12.05
+(d),,"State parameter, $\psi_0$",,-0.1481840179158005,12.1
+(d),,"State parameter, $\psi_0$",,-0.14810938420163267,12.15
+(d),,"State parameter, $\psi_0$",,-0.1480349408149797,12.2
+(d),,"State parameter, $\psi_0$",,-0.14796068668262252,12.25
+(d),,"State parameter, $\psi_0$",,-0.14788662074068804,12.3
+(d),,"State parameter, $\psi_0$",,-0.14781274193453908,12.35
+(d),,"State parameter, $\psi_0$",,-0.14773904921866676,12.4
+(d),,"State parameter, $\psi_0$",,-0.14766554155658296,12.45
+(d),,"State parameter, $\psi_0$",,-0.14759221792071553,12.5
+(d),,"State parameter, $\psi_0$",,-0.14751907729230507,12.55
+(d),,"State parameter, $\psi_0$",,-0.14744611866130242,12.6
+(d),,"State parameter, $\psi_0$",,-0.14737334102626842,12.65
+(d),,"State parameter, $\psi_0$",,-0.14730074339427468,12.7
+(d),,"State parameter, $\psi_0$",,-0.1472283247808054,12.75
+(d),,"State parameter, $\psi_0$",,-0.1471560842096623,12.8
+(d),,"State parameter, $\psi_0$",,-0.1470840207128684,12.85
+(d),,"State parameter, $\psi_0$",,-0.1470121333305755,12.9
+(d),,"State parameter, $\psi_0$",,-0.1469404211109714,12.95
+(d),,"State parameter, $\psi_0$",,-0.14686888311018953,13.0
+(d),,"State parameter, $\psi_0$",,-0.14679751839221888,13.05
+(d),,"State parameter, $\psi_0$",,-0.14672632602881608,13.1
+(d),,"State parameter, $\psi_0$",,-0.14665530509941804,13.15
+(d),,"State parameter, $\psi_0$",,-0.1465844546910564,13.2
+(d),,"State parameter, $\psi_0$",,-0.1465137738982727,13.25
+(d),,"State parameter, $\psi_0$",,-0.14644326182303524,13.3
+(d),,"State parameter, $\psi_0$",,-0.14637291757465654,13.35
+(d),,"State parameter, $\psi_0$",,-0.14630274026971202,13.4
+(d),,"State parameter, $\psi_0$",,-0.14623272903196083,13.45
+(d),,"State parameter, $\psi_0$",,-0.14616288299226576,13.5
+(d),,"State parameter, $\psi_0$",,-0.14609320128851688,13.55
+(d),,"State parameter, $\psi_0$",,-0.14602368306555324,13.6
+(d),,"State parameter, $\psi_0$",,-0.14595432747508863,13.65
+(d),,"State parameter, $\psi_0$",,-0.14588513367563594,13.7
+(d),,"State parameter, $\psi_0$",,-0.14581610083243424,13.75
+(d),,"State parameter, $\psi_0$",,-0.14574722811737562,13.8
+(d),,"State parameter, $\psi_0$",,-0.145678514708934,13.85
+(d),,"State parameter, $\psi_0$",,-0.145609959792094,13.9
+(d),,"State parameter, $\psi_0$",,-0.145541562558282,13.95
+(d),,"State parameter, $\psi_0$",,-0.1454733222052963,14.0
+(d),,"State parameter, $\psi_0$",,-0.14540523793724047,14.05
+(d),,"State parameter, $\psi_0$",,-0.1453373089644554,14.1
+(d),,"State parameter, $\psi_0$",,-0.14526953450345392,14.15
+(d),,"State parameter, $\psi_0$",,-0.14520191377685554,14.2
+(d),,"State parameter, $\psi_0$",,-0.1451344460133217,14.25
+(d),,"State parameter, $\psi_0$",,-0.1450671304474931,14.3
+(d),,"State parameter, $\psi_0$",,-0.1449999663199264,14.35
+(d),,"State parameter, $\psi_0$",,-0.14493295287703278,14.4
+(d),,"State parameter, $\psi_0$",,-0.14486608937101697,14.45
+(d),,"State parameter, $\psi_0$",,-0.144799375059817,14.5
+(d),,"State parameter, $\psi_0$",,-0.144732809207045,14.55
+(d),,"State parameter, $\psi_0$",,-0.14466639108192825,14.6
+(d),,"State parameter, $\psi_0$",,-0.1446001199592517,14.65
+(d),,"State parameter, $\psi_0$",,-0.14453399511930076,14.7
+(d),,"State parameter, $\psi_0$",,-0.14446801584780466,14.75
+(d),,"State parameter, $\psi_0$",,-0.14440218143588135,14.8
+(d),,"State parameter, $\psi_0$",,-0.14433649117998215,14.85
+(d),,"State parameter, $\psi_0$",,-0.14427094438183763,14.9
+(d),,"State parameter, $\psi_0$",,-0.1442055403484045,14.95
+(d),,"State parameter, $\psi_0$",,-0.14414027839181198,15.0
+(d),,"State parameter, $\psi_0$",,-0.14407515782931046,15.05
+(d),,"State parameter, $\psi_0$",,-0.14401017798321947,15.1
+(d),,"State parameter, $\psi_0$",,-0.14394533818087696,15.15
+(d),,"State parameter, $\psi_0$",,-0.14388063775458937,15.2
+(d),,"State parameter, $\psi_0$",,-0.14381607604158142,15.25
+(d),,"State parameter, $\psi_0$",,-0.14375165238394805,15.3
+(d),,"State parameter, $\psi_0$",,-0.1436873661286051,15.35
+(d),,"State parameter, $\psi_0$",,-0.14362321662724242,15.4
+(d),,"State parameter, $\psi_0$",,-0.14355920323627636,15.45
+(d),,"State parameter, $\psi_0$",,-0.14349532531680298,15.5
+(d),,"State parameter, $\psi_0$",,-0.14343158223455266,15.55
+(d),,"State parameter, $\psi_0$",,-0.14336797335984408,15.6
+(d),,"State parameter, $\psi_0$",,-0.14330449806753964,15.65
+(d),,"State parameter, $\psi_0$",,-0.14324115573700158,15.7
+(d),,"State parameter, $\psi_0$",,-0.14317794575204745,15.75
+(d),,"State parameter, $\psi_0$",,-0.14311486750090718,15.8
+(d),,"State parameter, $\psi_0$",,-0.14305192037618097,15.85
+(d),,"State parameter, $\psi_0$",,-0.142989103774796,15.9
+(d),,"State parameter, $\psi_0$",,-0.14292641709796594,15.95
+(d),,"State parameter, $\psi_0$",,-0.1428638597511488,16.0
+(d),,"State parameter, $\psi_0$",,-0.14280143114400723,16.05
+(d),,"State parameter, $\psi_0$",,-0.14273913069036737,16.1
+(d),,"State parameter, $\psi_0$",,-0.1426769578081798,16.15
+(d),,"State parameter, $\psi_0$",,-0.1426149119194804,16.2
+(d),,"State parameter, $\psi_0$",,-0.14255299245035113,16.25
+(d),,"State parameter, $\psi_0$",,-0.14249119883088224,16.3
+(d),,"State parameter, $\psi_0$",,-0.14242953049513385,16.35
+(d),,"State parameter, $\psi_0$",,-0.14236798688109953,16.4
+(d),,"State parameter, $\psi_0$",,-0.14230656743066816,16.45
+(d),,"State parameter, $\psi_0$",,-0.14224527158958855,16.5
+(d),,"State parameter, $\psi_0$",,-0.14218409880743277,16.55
+(d),,"State parameter, $\psi_0$",,-0.14212304853756053,16.6
+(d),,"State parameter, $\psi_0$",,-0.1420621202370843,16.65
+(d),,"State parameter, $\psi_0$",,-0.14200131336683408,16.7
+(d),,"State parameter, $\psi_0$",,-0.1419406273913234,16.75
+(d),,"State parameter, $\psi_0$",,-0.14188006177871482,16.8
+(d),,"State parameter, $\psi_0$",,-0.14181961600078696,16.85
+(d),,"State parameter, $\psi_0$",,-0.14175928953290073,16.9
+(d),,"State parameter, $\psi_0$",,-0.14169908185396685,16.95
+(d),,"State parameter, $\psi_0$",,-0.1416389924464131,17.0
+(d),,"State parameter, $\psi_0$",,-0.1415790207961526,17.05
+(d),,"State parameter, $\psi_0$",,-0.1415191663925519,17.1
+(d),,"State parameter, $\psi_0$",,-0.14145942872839945,17.15
+(d),,"State parameter, $\psi_0$",,-0.1413998072998749,17.2
+(d),,"State parameter, $\psi_0$",,-0.14134030160651845,17.25
+(d),,"State parameter, $\psi_0$",,-0.14128091115120034,17.3
+(d),,"State parameter, $\psi_0$",,-0.14122163544009114,17.35
+(d),,"State parameter, $\psi_0$",,-0.14116247398263193,17.4
+(d),,"State parameter, $\psi_0$",,-0.1411034262915053,17.45
+(d),,"State parameter, $\psi_0$",,-0.14104449188260626,17.5
+(d),,"State parameter, $\psi_0$",,-0.1409856702750133,17.55
+(d),,"State parameter, $\psi_0$",,-0.1409269609909608,17.6
+(d),,"State parameter, $\psi_0$",,-0.14086836355581034,17.65
+(d),,"State parameter, $\psi_0$",,-0.14080987749802376,17.7
+(d),,"State parameter, $\psi_0$",,-0.14075150234913492,17.75
+(d),,"State parameter, $\psi_0$",,-0.14069323764372343,17.8
+(d),,"State parameter, $\psi_0$",,-0.14063508291938764,17.85
+(d),,"State parameter, $\psi_0$",,-0.1405770377167178,17.9
+(d),,"State parameter, $\psi_0$",,-0.1405191015792705,17.95
+(d),,"State parameter, $\psi_0$",,-0.14046127405354258,18.0
+(d),,"State parameter, $\psi_0$",,-0.14040355468894505,18.05
+(d),,"State parameter, $\psi_0$",,-0.1403459430377787,18.1
+(d),,"State parameter, $\psi_0$",,-0.14028843865520824,18.15
+(d),,"State parameter, $\psi_0$",,-0.140231041099238,18.2
+(d),,"State parameter, $\psi_0$",,-0.1401737499306872,18.25
+(d),,"State parameter, $\psi_0$",,-0.1401165647131658,18.3
+(d),,"State parameter, $\psi_0$",,-0.14005948501305066,18.35
+(d),,"State parameter, $\psi_0$",,-0.14000251039946165,18.4
+(d),,"State parameter, $\psi_0$",,-0.1399456404442384,18.45
+(d),,"State parameter, $\psi_0$",,-0.13988887472191658,18.5
+(d),,"State parameter, $\psi_0$",,-0.1398322128097057,18.55
+(d),,"State parameter, $\psi_0$",,-0.13977565428746597,18.6
+(d),,"State parameter, $\psi_0$",,-0.1397191987376859,18.65
+(d),,"State parameter, $\psi_0$",,-0.13966284574545995,18.7
+(d),,"State parameter, $\psi_0$",,-0.13960659489846705,18.75
+(d),,"State parameter, $\psi_0$",,-0.13955044578694809,18.8
+(d),,"State parameter, $\psi_0$",,-0.13949439800368502,18.85
+(d),,"State parameter, $\psi_0$",,-0.13943845114397913,18.9
+(d),,"State parameter, $\psi_0$",,-0.13938260480563058,18.95
+(d),,"State parameter, $\psi_0$",,-0.13932685858891658,19.0
+(d),,"State parameter, $\psi_0$",,-0.1392712120965719,19.05
+(d),,"State parameter, $\psi_0$",,-0.13921566493376758,19.1
+(d),,"State parameter, $\psi_0$",,-0.1391602167080912,19.15
+(d),,"State parameter, $\psi_0$",,-0.1391048670295265,19.2
+(d),,"State parameter, $\psi_0$",,-0.13904961551043404,19.25
+(d),,"State parameter, $\psi_0$",,-0.13899446176553143,19.3
+(d),,"State parameter, $\psi_0$",,-0.13893940541187388,19.35
+(d),,"State parameter, $\psi_0$",,-0.13888444606883532,19.4
+(d),,"State parameter, $\psi_0$",,-0.1388295833580887,19.45
+(d),,"State parameter, $\psi_0$",,-0.1387748169035884,19.5
+(d),,"State parameter, $\psi_0$",,-0.1387201463315504,19.55
+(d),,"State parameter, $\psi_0$",,-0.13866557127043477,19.6
+(d),,"State parameter, $\psi_0$",,-0.1386110913509272,19.65
+(d),,"State parameter, $\psi_0$",,-0.13855670620592064,19.7
+(d),,"State parameter, $\psi_0$",,-0.1385024154704979,19.75
+(d),,"State parameter, $\psi_0$",,-0.13844821878191416,19.8
+(d),,"State parameter, $\psi_0$",,-0.1383941157795786,19.85
+(d),,"State parameter, $\psi_0$",,-0.13834010610503833,19.9
+(d),,"State parameter, $\psi_0$",,-0.13828618940196002,19.95
+(d),,"State parameter, $\psi_0$",,-0.13823236531611405,20.0
+(d),,"State parameter, $\psi_0$",,0.0,3.0
+(d),,"State parameter, $\psi_0$",,1.0,3.0
+(d),,"State parameter, $\psi_0$",,0.0,5.4
+(d),,"State parameter, $\psi_0$",,1.0,5.4

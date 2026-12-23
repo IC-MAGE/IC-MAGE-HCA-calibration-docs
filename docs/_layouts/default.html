@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  {% if page.math %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>{% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Walkthroughs">
+    <a href="{{ '/' | relative_url }}">IC-MAGE HCA calibration</a>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/clay/index.html' | relative_url }}">Clay · Cowden till</a>
+    <a href="{{ '/sand/index.html' | relative_url }}">Sand · Dunkirk sand</a>
+    <a href="{{ '/licences.html' | relative_url }}">Licence</a>
+  </nav>
+  {% if page.walkthrough %}{% assign w = site.data[page.walkthrough] %}
+  <div class="with-aside">
+  <main id="main">{{ content }}</main>
+  <aside aria-label="Pages of the {{ w.material }} walkthrough">
+    <p class="aside-title">{{ w.material }}</p>
+    <ul class="aside-pages">
+      {% for p in w.pages %}<li><a href="{{ p.url }}"{% if page.name == p.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
+    <ul class="aside-links">
+      <li><a href="#main">Back to top</a></li>
+      <li><a href="index.html">Start of the walkthrough</a></li>
+      <li><a href="{{ w.summary }}">Parameter summary</a></li>
+    </ul>
+  </aside>
+  </div>
+  {% else %}
+  <main id="main">{{ content }}</main>
+  {% endif %}
+  <footer>
+    <span>© 2026 Imperial College London</span>
+    <a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/LICENSE">BSD-3-Clause</a>
+    <a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs">Source of this site</a>
+  </footer>
+</body>
+</html>

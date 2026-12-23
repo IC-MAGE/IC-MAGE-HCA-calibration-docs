@@ -1,0 +1,325 @@
+---
+layout: default
+title: "C3 · HCA-sand parameters"
+math: true
+walkthrough: sand
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="c3-hca-sand-parameters">C3 · HCA-sand parameters</h1>
+<span class="paragraph">Part C: high-cycle accumulation response. Use this notebook to calibrate the HCA-sand parameters: the
+direction \(\phi'_{dir}\), the six magnitude parameters and \(K_{ref,HCA}\).</span>
+<blockquote>
+<span class="paragraph"><a href="C3b-staged-calibration.html">C3b</a> can be used instead of the automatic calibration of step 2. It
+calibrates the parameters that govern the rate of strain accumulation one function at a time, which is
+slightly more explainable.</span>
+</blockquote>
+<span class="paragraph">The rate of accumulation of the strain norm \(\|\varepsilon^{acc}\|\) with the number of cycles is a
+product of functions, each with its own parameters:</span>
+\[ \frac{\partial \|\varepsilon^{acc}\|}{\partial N} = \frac{\partial g^{cyc}}{\partial N}\,f_e\,f_p\,f_Y,
+\qquad g^{cyc} = f_{ampl}\,C_{N1}\left[(1 + N)^{C_{N2}} - 1\right] \]<span class="paragraph">The direction \(m\) is a unit tensor. It splits the accumulated strain into its volumetric and deviatoric
+parts, so that \(\partial \varepsilon^{acc}/\partial N = m\,\partial \|\varepsilon^{acc}\|/\partial N\).</span>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Parameters</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(f_{ampl} = \left(\min(\varepsilon^{ampl}, \varepsilon_{lim})/10^{-4}\right)^{C_{ampl}}\)</td>
+<td>\(C_{ampl}\), \(\varepsilon_{lim}\)</td>
+<td>effect of strain amplitude (<a href="C1-strain-amplitude.html">C1</a>)</td>
+</tr>
+<tr>
+<td>\(\partial g^{cyc}/\partial N\)</td>
+<td>\(C_{N1}\), \(C_{N2}\)</td>
+<td>rate of accumulation with cycles</td>
+</tr>
+<tr>
+<td>\(f_e = 1 - C_e\,(e_{max} - e)\), between 0 and 1</td>
+<td>\(C_e\), \(e_{max}\)</td>
+<td>void ratio</td>
+</tr>
+<tr>
+<td>\(f_p = \exp\left[-C_p\,(p'/p_{ref} - 1)\right]\)</td>
+<td>\(C_p\)</td>
+<td>mean effective stress</td>
+</tr>
+<tr>
+<td>\(f_Y = \exp\left[C_Y\,\eta_J / g(\phi'_{mag}, \theta)\right]\)</td>
+<td>\(C_Y\), \(\phi'_{mag}\)</td>
+<td>average stress ratio \(\eta_J = J/p'\)</td>
+</tr>
+<tr>
+<td>direction \(m(\omega)\)</td>
+<td>\(\phi'_{dir}\)</td>
+<td>split between volumetric and deviatoric accumulation</td>
+</tr>
+<tr>
+<td>\(K_{HCA} = K_{ref,HCA}\,\frac{(1.63 - e)^2}{1 + e}\left(\frac{p'}{p_{ref}}\right)^{0.5}\)</td>
+<td>\(K_{ref,HCA}\), \(\nu_{HCA}\)</td>
+<td>stress relaxation, pore pressure in undrained tests (<a href="C2-cyclic-data.html">C2</a>)</td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph">Here \(g(\phi', \theta) = \sin\phi' / (\cos\theta + \sin\theta\sin\phi'/\sqrt{3})\) is the Mohr-Coulomb
+strength in stress ratio terms, with \(\theta\) = −30° in triaxial compression, and \(p_{ref}\) = 100 kPa.</span>
+<span class="paragraph">The calibration has three steps. Each step uses the test type whose boundary conditions isolate its
+parameters (<a href="C2-cyclic-data.html">C2</a>):</span>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Parameters</th>
+<th>Tests</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Direction</td>
+<td>\(\phi'_{dir}\)</td>
+<td>drained, \(q_{av}\) &gt; 0</td>
+<td>accumulation direction \(\omega\)</td>
+</tr>
+<tr>
+<td>2. Magnitude</td>
+<td>\(C_{ampl}\), \(C_{N1}\), \(C_{N2}\), \(C_e\), \(C_p\), \(C_Y\)</td>
+<td>all drained</td>
+<td>\(\|\varepsilon^{acc}\|\)</td>
+</tr>
+<tr>
+<td>3. Stiffness</td>
+<td>\(K_{ref,HCA}\)</td>
+<td>undrained</td>
+<td>\(u^{acc}\)</td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph">The other parameters are set beforehand:</span>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\varepsilon_{lim}\)</td>
+<td>0.001</td>
+<td>upper bound of the strain amplitude effect</td>
+</tr>
+<tr>
+<td>\(e_{max}\), \(e_{min}\)</td>
+<td>0.91, 0.54</td>
+<td>laboratory void ratio limits</td>
+</tr>
+<tr>
+<td>\(\phi'_{mag}\)</td>
+<td>33.9°</td>
+<td>equal to \(\phi'_{cs}\) (<a href="B2-strength.html">B2</a>)</td>
+</tr>
+<tr>
+<td>\(\nu_{HCA}\)</td>
+<td>0.32</td>
+<td><strong>taken from strain-controlled cyclic tests on a reconstituted fine sand</strong></td>
+</tr>
+</tbody>
+</table></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="step-1-direction-of-accumulation-phi_dir">Step 1: direction of accumulation \(\phi'_{dir}\)</h3>
+<span class="paragraph">The direction is the normal to a Modified Cam Clay surface through the average stress state, sized by
+\(\phi'_{dir}\). The ratio of volumetric to deviatoric accumulation is</span>
+\[ \omega = \frac{\partial\varepsilon_{vol}^{acc}}{\partial E_d^{acc}} = \frac{g^2(\phi'_{dir}, \theta) - \eta_J^2}{2\,\eta_J} \]<span class="paragraph">The measured \(\omega\) of each drained test with \(q_{av}\) &gt; 0 is the average over \(N \geq\) 10 of the
+incremental ratio \(\Delta\varepsilon_{vol}^{acc}/\Delta E_d^{acc}\), weighted by the number of cycles. The
+isotropic tests (\(\eta_J\) = 0) accumulate volumetric strain only. Step 1 uses the tests with \(q_{av}\) &gt; 0.</span>
+<span class="paragraph">The figure below uses \(\phi'_{dir}\) = 26.8° from Tantivangphaisal et al. (2025).</span></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/C3-hca-calibration_1.png" width="672" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Dunkirk%20sand/plotted%20data/C3-hca-calibration_1.csv">Plotted data (CSV)</a></figcaption></figure><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">direction</span><span class="p">(</span><span class="n">om</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Accumulation direction omega against the stress ratio eta_J = J/p', with the MCC normal sized by phi'_dir."""</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="p">(</span><span class="n">grp</span><span class="p">,</span> <span class="n">d</span><span class="p">),</span> <span class="n">marker</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">om</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"group"</span><span class="p">),</span> <span class="s2">"osD^v&lt;"</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">eta_J</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">omega</span><span class="p">,</span> <span class="n">marker</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"group </span><span class="si">{</span><span class="n">grp</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">ws</span><span class="o">.</span><span class="n">DRAINED_GROUPS</span><span class="p">[</span><span class="n">grp</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.15</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">ws</span><span class="o">.</span><span class="n">omega_model</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">ws</span><span class="o">.</span><span class="n">EXAMPLE</span><span class="p">[</span><span class="s2">"phi_dir"</span><span class="p">]),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">ws</span><span class="o">.</span><span class="n">SOURCE</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"grey"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Average stress ratio, $\eta_J = J_</span><span class="si">{av}</span><span class="s2">/p'_</span><span class="si">{av}</span><span class="s2">$"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Accumulation direction, $\omega = \partial\varepsilon_</span><span class="si">{vol}</span><span class="s2">^</span><span class="si">{acc}</span><span class="s2">/\partial E_d^</span><span class="si">{acc}</span><span class="s2">$"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><h3 id="steps-2-and-3-magnitude-and-hca-bulk-modulus">Steps 2 and 3: magnitude and HCA bulk modulus</h3>
+<span class="paragraph">In the drained tests \(p'\) and \(J\) stay constant. Only the void ratio changes, and only through \(f_e\).
+The norm \(\|\varepsilon^{acc}\|\) then follows from the magnitude parameters alone, since \(m\) is a
+unit tensor. In the undrained tests the volume is constant and \(p'\) falls with the pore pressure. Their
+fit uses the magnitude parameters of step 2 and calibrates \(K_{ref,HCA}\) only.</span>
+<h4 id="error-minimised-by-the-objective-function">Error minimised by the objective function</h4>
+<span class="paragraph">The calibration reduces the discrepancy between the lab data and the model response at the 20 points of
+each test. The error of a test is the mean absolute difference, normalised by the mean of the lab and
+model values. The errors are summed over the tests, with equal weights. Step 2 uses the drained tests and
+step 3 the undrained tests.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h2 id="automatic-fit-genetic-algorithm">Automatic fit: genetic algorithm</h2>
+<span class="paragraph">A genetic algorithm searches the six magnitude parameters of step 2 within a set of bounds. It
+starts from a random population, evaluates the objective function for each candidate set, and combines and
+mutates the better sets over a number of generations. The algorithm is the genetic algorithm of
+<a href="https://pymoo.org/algorithms/soo/ga.html" rel="noopener noreferrer" target="_blank">pymoo</a>. The best set is then refined with the bounded Nelder-Mead
+search of <a href="https://docs.scipy.org/doc/scipy/reference/optimize.minimize-neldermead.html" rel="noopener noreferrer" target="_blank">SciPy</a>.
+Step 3 is a one-parameter search for \(K_{ref,HCA}\) with the step 2 values fixed.</span>
+<span class="paragraph">The bound on \(C_e\) keeps \(f_e\) between 0 and 1 for every void ratio down to 0.95 \(e_{min}\):
+\(0 \leq C_e \leq 1/(e_{max} - 0.95\,e_{min})\) = 2.52.
+\(C_{N1}\), \(C_{N2}\) and \(C_e\) can trade off against each other in these tests. Running the search
+from several random seeds shows whether they reach the same set. The best estimate of parameters is then
+checked against the lab data below.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="hca-parameters-for-dunkirk-sand">HCA parameters for Dunkirk sand</h3>
+<span class="paragraph">The figure below uses these values from Tantivangphaisal et al. (2025). The same set is used in the illustrative boundary value problem.</span>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Tantivangphaisal et al. (2025)</th>
+<th>Calibrated in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\phi'_{dir}\) (°)</td>
+<td>26.8</td>
+<td>step 1</td>
+</tr>
+<tr>
+<td>\(C_{ampl}\)</td>
+<td>1.52</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(\varepsilon_{lim}\) (m/m)</td>
+<td>0.001</td>
+<td>set beforehand</td>
+</tr>
+<tr>
+<td>\(C_{N1}\)</td>
+<td>0.000229</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(C_{N2}\)</td>
+<td>0.167</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(C_e\)</td>
+<td>0.168</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(e_{min}\)</td>
+<td>0.54</td>
+<td>set beforehand</td>
+</tr>
+<tr>
+<td>\(e_{max}\)</td>
+<td>0.91</td>
+<td>set beforehand</td>
+</tr>
+<tr>
+<td>\(C_p\)</td>
+<td>0.222</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(C_Y\)</td>
+<td>1.49</td>
+<td>step 2</td>
+</tr>
+<tr>
+<td>\(\phi'_{mag}\) (°)</td>
+<td>33.9</td>
+<td>set beforehand</td>
+</tr>
+<tr>
+<td>\(K_{ref,HCA}\) (kPa)</td>
+<td>91,200</td>
+<td>step 3</td>
+</tr>
+<tr>
+<td>\(\nu_{HCA}\)</td>
+<td>0.32</td>
+<td>set beforehand</td>
+</tr>
+</tbody>
+</table></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/C3-hca-calibration_2.png" width="1728" alt="Figure 2"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Dunkirk%20sand/plotted%20data/C3-hca-calibration_2.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><span class="paragraph"><strong>Figure subplots:</strong></span>
+<span class="paragraph">(a) to (c) Norm of the accumulated strain against \(N\), drained tests, by consolidation.<br>
+(d) Accumulated excess pore pressure against \(N\), undrained tests.</span>
+<span class="paragraph">Lab data shown using markers. Model response shown as lines. In (c) each test has its own line style,
+because two of the model lines nearly coincide.</span></span><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">hca_fit</span><span class="p">(</span><span class="n">rd</span><span class="p">,</span> <span class="n">ru</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Drained ||eps_acc|| (isotropic, K0, anisotropic) and undrained u_acc against N.</span>
+<span class="sd">    Markers: lab data. Lines: model with the values from Tantivangphaisal et al. (2025)."""</span>
+    <span class="n">panels</span> <span class="o">=</span> <span class="p">[(</span><span class="s2">"(a) drained, isotropic"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="n">t</span><span class="p">[</span><span class="s2">"q_av"</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">),</span>
+              <span class="p">(</span><span class="s2">"(b) drained, $K_0$ consolidated"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="n">t</span><span class="p">[</span><span class="s2">"q_av"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">t</span><span class="p">[</span><span class="s2">"id"</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="ow">in</span> <span class="s2">"CDE"</span><span class="p">),</span>
+              <span class="p">(</span><span class="s2">"(c) drained, anisotropic"</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="n">t</span><span class="p">[</span><span class="s2">"q_av"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">t</span><span class="p">[</span><span class="s2">"id"</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="ow">in</span> <span class="s2">"FGH"</span><span class="p">)]</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">18</span><span class="p">,</span> <span class="mf">6.5</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">keep</span><span class="p">))</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">[:</span><span class="mi">3</span><span class="p">],</span> <span class="n">panels</span><span class="p">)):</span>
+        <span class="n">markers</span> <span class="o">=</span> <span class="nb">iter</span><span class="p">(</span><span class="s2">"osD^v&lt;&gt;p"</span><span class="p">)</span>
+        <span class="n">styles</span> <span class="o">=</span> <span class="nb">iter</span><span class="p">(</span><span class="n">ANISO_LINES</span> <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="mi">2</span> <span class="k">else</span> <span class="p">[])</span>
+        <span class="n">handles</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">tid</span><span class="p">,</span> <span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">sim</span><span class="p">)</span> <span class="ow">in</span> <span class="n">rd</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">keep</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+                <span class="k">continue</span>
+            <span class="n">mark</span><span class="p">,</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"N"</span><span class="p">],</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">t</span><span class="p">[</span><span class="s2">"lab"</span><span class="p">],</span> <span class="nb">next</span><span class="p">(</span><span class="n">markers</span><span class="p">),</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">)</span>
+            <span class="n">model</span><span class="p">,</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"N"</span><span class="p">],</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">sim</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="n">mark</span><span class="o">.</span><span class="n">get_color</span><span class="p">(),</span> <span class="o">**</span><span class="nb">next</span><span class="p">(</span><span class="n">styles</span><span class="p">,</span> <span class="nb">dict</span><span class="p">(</span><span class="n">ls</span><span class="o">=</span><span class="s2">"-"</span><span class="p">)))</span>
+            <span class="n">handles</span><span class="o">.</span><span class="n">append</span><span class="p">(((</span><span class="n">mark</span><span class="p">,</span> <span class="n">model</span><span class="p">),</span> <span class="n">tid</span><span class="p">))</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">legend</span><span class="p">([</span><span class="n">h</span> <span class="k">for</span> <span class="n">h</span><span class="p">,</span> <span class="n">_</span> <span class="ow">in</span> <span class="n">handles</span><span class="p">],</span> <span class="p">[</span><span class="n">l</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">l</span> <span class="ow">in</span> <span class="n">handles</span><span class="p">],</span> <span class="n">handlelength</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+                 <span class="n">loc</span><span class="o">=</span><span class="s2">"upper center"</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.16</span><span class="p">),</span> <span class="n">ncols</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">sharey</span><span class="p">(</span><span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="k">if</span> <span class="n">k</span> <span class="k">else</span> <span class="n">a</span><span class="o">.</span><span class="n">set_yscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="n">title</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Accumulated strain, $\|\varepsilon^</span><span class="si">{acc}</span><span class="s2">\|$: %"</span><span class="p">)</span>
+    <span class="n">markers</span> <span class="o">=</span> <span class="nb">iter</span><span class="p">(</span><span class="s2">"osD^v"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">tid</span><span class="p">,</span> <span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">sim</span><span class="p">)</span> <span class="ow">in</span> <span class="n">ru</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="n">line</span><span class="p">,</span> <span class="o">=</span> <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"N"</span><span class="p">],</span> <span class="n">t</span><span class="p">[</span><span class="s2">"lab"</span><span class="p">],</span> <span class="nb">next</span><span class="p">(</span><span class="n">markers</span><span class="p">),</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"CSR </span><span class="si">{</span><span class="n">t</span><span class="p">[</span><span class="s1">'CSR'</span><span class="p">]</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"N"</span><span class="p">],</span> <span class="n">sim</span><span class="p">,</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">line</span><span class="o">.</span><span class="n">get_color</span><span class="p">())</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"(d) undrained, isotropic"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Accumulated excess pore pressure, $u^</span><span class="si">{acc}</span><span class="s2">$: kPa"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="s2">"upper center"</span><span class="p">,</span> <span class="n">bbox_to_anchor</span><span class="o">=</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="o">-</span><span class="mf">0.16</span><span class="p">),</span> <span class="n">ncols</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">ax</span><span class="p">:</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Number of cycles, $N$"</span><span class="p">)</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="C2-cyclic-data.html">C2 · Cyclic triaxial data</a> · Next: <a href="C3b-staged-calibration.html">C3b · Stage-by-stage calibration</a></div></div></span>
+</div>{% endraw %}

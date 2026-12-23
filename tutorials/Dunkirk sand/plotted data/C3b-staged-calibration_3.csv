@@ -1,0 +1,62 @@
+panel,series,x_label,y_label,x,y
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.05916978144906252
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.07476552938374886
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.1019844148465337
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.09207200550732968
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.07462138542031688
+(a) $N$ = 1000,isotropic,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.08258472546131868
+(a) $N$ = 1000,$K_0$,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5473515046013911,0.21719443587632942
+(a) $N$ = 1000,$K_0$,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5473515046013911,0.07800467216542763
+(a) $N$ = 1000,$K_0$,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5473515046013911,0.13401081177301608
+(a) $N$ = 1000,$K_0$,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5473515046013911,0.0846046617570618
+(a) $N$ = 1000,$\eta_{av}$ = 1.2,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.8757427031021455,0.3842297490970978
+(a) $N$ = 1000,$\eta_{av}$ = 1.2,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.8757427031021455,0.7750971519829786
+(a) $N$ = 1000,$\eta_{av}$ = 0.43,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.31276257033949295,0.06081885477380643
+(a) $N$ = 1000,$\eta_{av}$ = 1.07,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.7797166427711595,0.19293719940696527
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.0691443182319437
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.05263157894736842,0.07518478191832476
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.10526315789473684,0.08175294191409876
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.15789473684210525,0.08889489789131157
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.21052631578947367,0.09666077680005679
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.2631578947368421,0.10510508469242076
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.3157894736842105,0.11428708928184869
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.3684210526315789,0.1242712359229861
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.42105263157894735,0.1351275999316155
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.47368421052631576,0.14693237841936785
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5263157894736842,0.1597684250952285
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5789473684210527,0.1737258317874268
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.631578947368421,0.18890256076721296
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.6842105263157894,0.20540513231258667
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.7368421052631579,0.22334937233775293
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.7894736842105263,0.24286122533566015
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.8421052631578947,0.26407763833938735
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.894736842105263,0.28714752210660344
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.9473684210526315,0.31223279627332334
+(a) $N$ = 1000,stage 3,"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",1.0,0.3395095258125396
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.0,0.07170913315435862
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.05263157894736842,0.07755901824142762
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.10526315789473684,0.08388612504387069
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.15789473684210525,0.09072938433763218
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.21052631578947367,0.09813090279209709
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.2631578947368421,0.1061362220530121
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.3157894736842105,0.11479459896086376
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.3684210526315789,0.12415930862890143
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.42105263157894735,0.13428797224564828
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.47368421052631576,0.1452429116188738
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5263157894736842,0.15709153264254164
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.5789473684210527,0.16990674004621054
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.631578947368421,0.18376738597884681
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.6842105263157894,0.19875875518719105
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.7368421052631579,0.21497308977398805
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.7894736842105263,0.23251015676492487
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.8421052631578947,0.2514778619765244
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.894736842105263,0.27199291396213104
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",0.9473684210526315,0.29418154212125985
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Normalised stress ratio, $\eta_J/g(\phi'_{mag}, \theta)$","Normalised strain, $\|\varepsilon^{acc}\|/(f_{ampl} f_p)$: %",1.0,0.3181802733908417
+(b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,100.0,1.5300906107569887
+(b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,1000.0,1.6359183115683134
+(b),fitted at each $N$,"Number of cycles, $N$",$C_Y$,5000.0,1.6079094258887026
+(b),mean,"Number of cycles, $N$",$C_Y$,0.0,1.5913061160713349
+(b),mean,"Number of cycles, $N$",$C_Y$,1.0,1.5913061160713349
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,0.0,1.49
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_Y$,1.0,1.49

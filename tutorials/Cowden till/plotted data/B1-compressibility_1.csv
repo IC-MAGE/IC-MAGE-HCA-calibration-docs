@@ -1,0 +1,577 @@
+panel,series,x_label,y_label,x,y
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",20.4,0.7506
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",67.1,0.7347
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",110.9,0.7139
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",229.6,0.6752
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",310.8,0.6578
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",404.4,0.6371
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",519.8,0.6172
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",642.7,0.5994
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",793.0,0.5798
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",969.1,0.5616
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1163.9,0.5418
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1382.9,0.523
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1560.4,0.5022
+(a) upper till,GOED0.75N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1922.7,0.485
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",248.0,0.5505
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",298.9,0.5409
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",359.1,0.5316
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",431.8,0.5221
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",528.9,0.5127
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",642.7,0.5032
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",781.6,0.495
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",943.8,0.4878
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1162.7,0.4803
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1471.2,0.4731
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2119.0,0.468
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2704.1,0.441
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3092.4,0.4245
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3637.9,0.4074
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4133.0,0.3908
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1922.7,0.485
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1495.0,0.4887
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1050.0,0.505
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",859.4,0.522
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",609.2,0.538
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",395.4,0.5551
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",204.6,0.564
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",17.7,0.7541
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",40.7,0.7477
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",90.0,0.72
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",175.0,0.671
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",355.0,0.609
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",720.0,0.541
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1471.2,0.4731
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3000.0,0.403
+(a) upper till,OED0.5N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5600.0,0.338
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5600.0,0.338
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3500.0,0.351
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2100.0,0.372
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1350.0,0.398
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",18.3,0.788
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",39.1,0.7766
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",87.3,0.743
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",170.6,0.6967
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",349.9,0.6399
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",742.0,0.5721
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1450.0,0.501
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3092.4,0.4245
+(a) upper till,OED1.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5583.2,0.3595
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5583.2,0.3595
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3578.5,0.372
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2168.6,0.3928
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1328.4,0.4189
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",40.6,0.5503
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",76.6,0.5485
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",181.6,0.5362
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",359.0,0.5232
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",719.4,0.499
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1478.1,0.4565
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2922.8,0.4035
+(a) upper till,OED2.25N,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5820.0,0.3506
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3421.5,0.3619
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2083.8,0.3745
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1259.8,0.3897
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",794.1,0.4048
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3.1622776601683795,1.1598116975248185
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3.454489193044877,1.150354817738845
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3.7737026495732926,1.1408979379528714
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4.1224131533160895,1.1314410581668979
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4.503346390727187,1.1219841783809243
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4.9194799164082195,1.1125272985949508
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",5.37406642708554,1.1030704188089773
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",5.870659186228383,1.0936135390230037
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",6.4131397980390314,1.0841566592370302
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",7.005748547909678,1.0746997794510567
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",7.653117546501338,1.0652428996650833
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",8.360306936514641,1.0557860198791098
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",9.132844445161773,1.0463291400931363
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",9.976768591500404,1.0368722603071627
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",10.898675886358628,1.0274153805211892
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",11.905772393787833,1.0179585007352157
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",13.005930057072273,1.0085016209492421
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",14.207748229566096,0.9990447411632686
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",15.520620891311994,0.989587861377295
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",16.954810076838413,0.9801309815913215
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",18.521526088081725,0.970674101805348
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",20.233015119415622,0.9612172220193744
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",22.102654979706365,0.9517603422334009
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",24.14505965960296,0.9423034624474275
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",26.37619356140948,0.9328465826614538
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",28.813496284414608,0.9233897028754804
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",31.476018941059422,0.9139328230895067
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",34.38457306945525,0.9044759433035333
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",37.561893306222316,0.8950190635175599
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",41.03281509117723,0.8855621837315863
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",44.82446879289308,0.8761053039456128
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",48.966491772509805,0.8666484241596393
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",53.49126004338568,0.8571915443736657
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",58.434141337351754,0.8477346645876922
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",63.833771555654685,0.8382777848017187
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",69.7323567654597,0.8288209050157451
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",76.17600310246124,0.8193640252297716
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",83.21507715827634,0.809907145443798
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",90.90459966957954,0.8004502656578246
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",99.30467558623948,0.790993385871851
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",108.48096388007433,0.7815365060858774
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",118.5051907664726,0.7720796262999039
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",129.45571035046413,0.7626227465139304
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",141.41811707951484,0.7531658667279569
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",154.4859147902675,0.7437089869419834
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",168.7612475788147,0.7342521071560099
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",184.3556982073309,0.7247952273700364
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",201.39116028778994,0.7153383475840628
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",220.00079106016747,0.7058814677980894
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",240.33005221249482,0.6964245880121158
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",262.5378468783062,0.6869677082261423
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",286.79776169879045,0.6775108284401686
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",313.2994236581927,0.6680539486541952
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",342.24998229813485,0.6585970688682217
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",373.875728896543,0.6491401890822481
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",408.42386526745213,0.6396833092962746
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",446.1644360074643,0.6302264295103012
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",487.3924392922161,0.6207695497243276
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",532.4301327218343,0.6113126699383541
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",581.629552238968,0.6018557901523806
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",635.375263808448,0.592398910366407
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",694.0873693670061,0.5829420305804336
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",758.2247905389816,0.5734851507944599
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",828.2888557850928,0.5640282710084864
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",904.827219023125,0.554571391222513
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",988.438140350333,0.5451145114365394
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1079.7751623277093,0.5356576316505658
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1179.552218378173,0.5262007518645924
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1288.5492132283362,0.5167438720786188
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1407.618119013228,0.5072869922926453
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1537.689634694013,0.49783011250667175
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1679.7804608418705,0.4883732327206982
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",1835.0012466511903,0.4789163529347247
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",2004.5652712996998,0.46945947314875125
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",2189.7979275131606,0.4600025933627777
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",2392.1470814626364,0.4505457135768042
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",2613.19438997223,0.44108883379083075
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",2854.6676634979303,0.4316319540048571
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3118.454371512458,0.4221750742188837
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3406.616395860614,0.41271819443291
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",3721.4061474043274,0.4032613146469366
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4065.284171932742,0.39380443486096306
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4440.938382953471,0.3843475550749894
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",4851.305071697625,0.374890675289016
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",5299.591858562763,0.36543379550304245
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",5789.3027653931185,0.3559769157170688
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",6324.265604573911,0.34652003593109537
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",6908.661899025882,0.33706315614512194
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",7547.059566968896,0.3276062763591484
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",8244.448626934236,0.31814939657317476
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",9006.280202112777,0.30869251678720133
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",9838.509128915648,0.2992356370012278
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",10747.640502795948,0.28977875721525415
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",11740.780525155753,0.28032187742928083
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",12825.692048781928,0.2708649976433073
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",14010.85525598016,0.26140811785733353
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",15305.533943696246,0.2519512380713602
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",16719.847933740562,0.24249435828538668
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",18264.852174108288,0.23303747849941292
+(a) upper till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa","Void ratio, $e$",19952.62314968879,0.2235805987134396
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",204.6,0.5140337804007624
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",239.6672956767129,0.5075477919586171
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",280.74492970180313,0.5010618035164717
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",328.8630404524927,0.4945758150743263
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",385.2283262623185,0.48808982663218087
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",451.2543068101481,0.4816038381900355
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",528.5967711420228,0.4751178497478901
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",619.1953012856844,0.4686318613057447
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",725.3219127803883,0.4621458728635993
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",849.638031921487,0.4556598844214539
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",995.2612385860579,0.4491738959793085
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1165.8434484055533,0.44268790753716314
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1365.6624949255734,0.43620191909501776
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1599.729408435605,0.4297159306528724
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1873.9140817901714,0.42322994221072696
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2195.0924746488827,0.41674395376858153
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2571.3190476999075,0.41025796532643616
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3012.0287511449533,0.4037719768842908
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3528.2736328808296,0.39728598844214535
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4133.0,0.3908
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1350.0,0.3963291422169214
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1454.9645558660486,0.3932591873633992
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1568.090265797397,0.3901892325098771
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1690.0116719509513,0.3871192776563549
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1821.4126531026327,0.38404932280283266
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1963.030260644645,0.38097936794931053
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2115.65885283737,0.37790941309578835
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2280.154550505626,0.37483945824226617
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2457.4400391721247,0.371769503388744
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2648.5097445640854,0.3686995485352218
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2854.4354105233947,0.36562959368169967
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3076.372110607773,0.36255963882817743
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3315.564727103061,0.3594896839746553
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3573.354933788624,0.3564197291211331
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3851.1887216233476,0.35334977426761094
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4150.6245095652175,0.35027981941408876
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4473.341886019476,0.3472098645605666
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4821.151029947644,0.3441399097070444
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5196.002864482156,0.3410699548535222
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5600.0,0.338
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1328.4,0.4183672620062143
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1432.6744480733057,0.4152689850585189
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1545.134051612582,0.41217070811082335
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1666.421314809792,0.40907243116312786
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1797.229176040887,0.40597415421543237
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1938.3049667612322,0.4028758772677369
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2090.454681159588,0.3997776003200414
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2254.547580963998,0.3966793233723459
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2431.521161707771,0.3935810464246504
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2622.386508828851,0.3904827694769549
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2828.234074202998,0.38738449252925944
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3050.239906113293,0.38428621558156395
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3289.672368249048,0.38118793863386846
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3547.8993861210597,0.3780896616861729
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3826.396262293444,0.3749913847384775
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4126.754105082075,0.37189310779078194
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4450.688918874369,0.36879483084308645
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4800.051408005357,0.36569655389539096
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5176.83755020143,0.3625982769476955
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5583.2,0.3595
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",794.1,0.43226569185579705
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",881.8688999251859,0.4279674975475972
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",979.3385677562754,0.42366930323939733
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1087.5811930506657,0.41937110893119756
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1207.7874704633066,0.41507291462299767
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1341.2796976714521,0.41077472031479784
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1489.526320963996,0.406476526006598
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1654.1580885003507,0.4021783316983982
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",1836.9859889285383,0.39788013739019834
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2040.0211726915898,0.39358194308199845
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2265.4970751613396,0.3892837487737986
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2515.893984959396,0.3849855544655988
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",2793.9663277226255,0.3806873601573989
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3102.7729654410814,0.37638916584919907
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3445.7108446683455,0.37209097154099924
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",3826.552363742551,0.36779277723279935
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4249.486870066444,0.3634945829245996
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",4719.1667439264775,0.3591963886163997
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5240.758575783866,0.35489819430819985
+(a) upper till,,"Mean effective stress, $p'$: kPa","Void ratio, $e$",5820.0,0.3506
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,19.4,0.4954
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,64.3,0.4834
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,129.5,0.4671
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,220.4,0.4512
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,310.0,0.434
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,468.8,0.4202
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,625.4,0.4044
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,814.2,0.3885
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,1038.4,0.3731
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,1596.3,0.3439
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,2050.0,0.324
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,2964.8,0.2931
+(b) lower till,GOED3.50N,"Mean effective stress, $p'$: kPa",,4300.0,0.264
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2076.8,0.3127
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1040.7,0.3452
+(b) lower till,,"Mean effective stress, $p'$: kPa",,470.0,0.371
+(b) lower till,,"Mean effective stress, $p'$: kPa",,208.9,0.3826
+(b) lower till,GOED5.90N,"Mean effective stress, $p'$: kPa",,2037.7,0.2985
+(b) lower till,GOED5.90N,"Mean effective stress, $p'$: kPa",,950.4,0.3239
+(b) lower till,GOED5.90N,"Mean effective stress, $p'$: kPa",,573.5,0.3339
+(b) lower till,GOED5.90N,"Mean effective stress, $p'$: kPa",,206.1,0.3453
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,40.1,0.3975
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,79.8,0.393
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,168.4,0.3808
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,383.4,0.3602
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,763.8,0.3314
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,1580.0,0.29
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,5883.9,0.2082
+(b) lower till,OED3.30N,"Mean effective stress, $p'$: kPa",,11540.0,0.1586
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6768.3,0.167
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4093.2,0.1767
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2511.9,0.1904
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,79.8,0.4734
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,180.5,0.4497
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,360.6,0.4201
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,760.2,0.3786
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,1593.5,0.3318
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,3281.9,0.2793
+(b) lower till,OED4.30N,"Mean effective stress, $p'$: kPa",,5623.7,0.2396
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3628.6,0.2472
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2099.3,0.259
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1301.3,0.2745
+(b) lower till,,"Mean effective stress, $p'$: kPa",,779.7,0.292
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,40.6,0.436
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,80.2,0.4218
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,180.6,0.3929
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,430.0,0.362
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,830.0,0.332
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,1650.0,0.294
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,3100.0,0.257
+(b) lower till,OED6.00N,"Mean effective stress, $p'$: kPa",,5667.1,0.2209
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3703.8,0.2291
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2350.0,0.238
+(b) lower till,,"Mean effective stress, $p'$: kPa",,845.6,0.2633
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,8.7,0.4571
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,40.6,0.436
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,80.2,0.4218
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,160.8,0.4059
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,323.6,0.379
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,641.1,0.342
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,1290.4,0.3036
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,2846.6,0.2538
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,2846.6,0.2538
+(b) lower till,OED7.00N,"Mean effective stress, $p'$: kPa",,3872.4,0.2296
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3703.8,0.2291
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2875.2,0.2477
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1515.0,0.2649
+(b) lower till,,"Mean effective stress, $p'$: kPa",,915.2,0.2758
+(b) lower till,,"Mean effective stress, $p'$: kPa",,561.6,0.2888
+(b) lower till,,"Mean effective stress, $p'$: kPa",,353.7,0.3034
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,40.6,0.4521
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,79.9,0.4388
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,166.7,0.4191
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,330.0,0.394
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,733.5,0.3616
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,1519.4,0.3227
+(b) lower till,OED7.30N,"Mean effective stress, $p'$: kPa",,11555.0,0.1888
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6763.4,0.1968
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4091.7,0.2073
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2400.0,0.221
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1577.0,0.2344
+(b) lower till,,"Mean effective stress, $p'$: kPa",,999.1,0.252
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3.1622776601683795,0.7308633993846995
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3.454489193044877,0.7249418017617068
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3.7737026495732926,0.7190202041387139
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4.1224131533160895,0.7130986065157212
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4.503346390727187,0.7071770088927284
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4.9194799164082195,0.7012554112697357
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,5.37406642708554,0.6953338136467428
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,5.870659186228383,0.6894122160237501
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,6.4131397980390314,0.6834906184007574
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,7.005748547909678,0.6775690207777646
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,7.653117546501338,0.6716474231547718
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,8.360306936514641,0.6657258255317791
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,9.132844445161773,0.6598042279087863
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,9.976768591500404,0.6538826302857935
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,10.898675886358628,0.6479610326628007
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,11.905772393787833,0.642039435039808
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,13.005930057072273,0.6361178374168153
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,14.207748229566096,0.6301962397938224
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,15.520620891311994,0.6242746421708296
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,16.954810076838413,0.6183530445478369
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,18.521526088081725,0.6124314469248442
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,20.233015119415622,0.6065098493018514
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,22.102654979706365,0.6005882516788587
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,24.14505965960296,0.5946666540558658
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,26.37619356140948,0.5887450564328731
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,28.813496284414608,0.5828234588098803
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,31.476018941059422,0.5769018611868875
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,34.38457306945525,0.5709802635638948
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,37.561893306222316,0.565058665940902
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,41.03281509117723,0.5591370683179093
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,44.82446879289308,0.5532154706949165
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,48.966491772509805,0.5472938730719237
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,53.49126004338568,0.541372275448931
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,58.434141337351754,0.5354506778259381
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,63.833771555654685,0.5295290802029454
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,69.7323567654597,0.5236074825799526
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,76.17600310246124,0.5176858849569599
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,83.21507715827634,0.5117642873339672
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,90.90459966957954,0.5058426897109743
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,99.30467558623948,0.4999210920879816
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,108.48096388007433,0.4939994944649888
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,118.5051907664726,0.488077896841996
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,129.45571035046413,0.4821562992190032
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,141.41811707951484,0.47623470159601045
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,154.4859147902675,0.47031310397301773
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,168.7612475788147,0.46439150635002496
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,184.3556982073309,0.4584699087270322
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,201.39116028778994,0.4525483111040394
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,220.00079106016747,0.4466267134810467
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,240.33005221249482,0.4407051158580539
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,262.5378468783062,0.4347835182350611
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,286.79776169879045,0.4288619206120683
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,313.2994236581927,0.4229403229890756
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,342.24998229813485,0.4170187253660828
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,373.875728896543,0.41109712774309
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,408.42386526745213,0.40517553012009727
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,446.1644360074643,0.39925393249710456
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,487.3924392922161,0.39333233487411173
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,532.4301327218343,0.387410737251119
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,581.629552238968,0.38148913962812625
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,635.375263808448,0.3755675420051334
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,694.0873693670061,0.3696459443821407
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,758.2247905389816,0.3637243467591479
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,828.2888557850928,0.3578027491361551
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,904.827219023125,0.3518811515131624
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,988.438140350333,0.3459595538901696
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1079.7751623277093,0.3400379562671768
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1179.552218378173,0.3341163586441841
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1288.5492132283362,0.3281947610211913
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1407.618119013228,0.3222731633981985
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1537.689634694013,0.31635156577520573
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1679.7804608418705,0.31042996815221297
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,1835.0012466511903,0.3045083705292202
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,2004.5652712996998,0.2985867729062275
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,2189.7979275131606,0.29266517528323466
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,2392.1470814626364,0.28674357766024194
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,2613.19438997223,0.28082198003724923
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,2854.6676634979303,0.2749003824142564
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3118.454371512458,0.2689787847912637
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3406.616395860614,0.26305718716827087
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,3721.4061474043274,0.25713558954527804
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4065.284171932742,0.25121399192228533
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4440.938382953471,0.2452923942992925
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,4851.305071697625,0.2393707966762998
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,5299.591858562763,0.23344919905330708
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,5789.3027653931185,0.22752760143031414
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,6324.265604573911,0.22160600380732143
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,6908.661899025882,0.21568440618432871
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,7547.059566968896,0.209762808561336
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,8244.448626934236,0.20384121093834318
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,9006.280202112777,0.19791961331535046
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,9838.509128915648,0.19199801569235764
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,10747.640502795948,0.1860764180693648
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,11740.780525155753,0.1801548204463721
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,12825.692048781928,0.17423322282337939
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,14010.85525598016,0.16831162520038656
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,15305.533943696246,0.16239002757739374
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,16719.847933740562,0.15646842995440102
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,18264.852174108288,0.1505468323314082
+(b) lower till,"NCL and swelling lines, Tantivangphaisal et al. (2026)","Mean effective stress, $p'$: kPa",,19952.62314968879,0.14462523470841548
+(b) lower till,,"Mean effective stress, $p'$: kPa",,208.9,0.3335638365617401
+(b) lower till,,"Mean effective stress, $p'$: kPa",,244.9467032813889,0.32990258200585904
+(b) lower till,,"Mean effective stress, $p'$: kPa",,287.2134391978016,0.32624132744997797
+(b) lower till,,"Mean effective stress, $p'$: kPa",,336.7735044021595,0.3225800728940969
+(b) lower till,,"Mean effective stress, $p'$: kPa",,394.88539806524255,0.3189188183382159
+(b) lower till,,"Mean effective stress, $p'$: kPa",,463.0247794640502,0.3152575637823348
+(b) lower till,,"Mean effective stress, $p'$: kPa",,542.9219400062767,0.31159630922645376
+(b) lower till,,"Mean effective stress, $p'$: kPa",,636.6057412334775,0.3079350546705727
+(b) lower till,,"Mean effective stress, $p'$: kPa",,746.4551345387516,0.30427380011469163
+(b) lower till,,"Mean effective stress, $p'$: kPa",,875.2595708603761,0.30061254555881056
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1026.2898343596567,0.2969512910029295
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1203.3810987917689,0.2932900364470485
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1411.0303156542798,0.2896287818911674
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1654.510407130748,0.28596752733528635
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1940.004163577909,0.2823062727794053
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2274.7612456705456,0.2786450182235242
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2667.2822780242486,0.27498376366764316
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3127.534709061333,0.2713225091117621
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3667.205918538489,0.2676612545558811
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4300.0,0.264
+(b) lower till,,"Mean effective stress, $p'$: kPa",,206.1,0.35119795677394094
+(b) lower till,,"Mean effective stress, $p'$: kPa",,232.51431150587462,0.3484243801016283
+(b) lower till,,"Mean effective stress, $p'$: kPa",,262.31394980616625,0.3456508034293156
+(b) lower till,,"Mean effective stress, $p'$: kPa",,295.93278717888074,0.34287722675700294
+(b) lower till,,"Mean effective stress, $p'$: kPa",,333.86030210049455,0.34010365008469023
+(b) lower till,,"Mean effective stress, $p'$: kPa",,376.6487058808337,0.33733007341237753
+(b) lower till,,"Mean effective stress, $p'$: kPa",,424.92098266599055,0.3345564967400649
+(b) lower till,,"Mean effective stress, $p'$: kPa",,479.3799598689108,0.3317829200677522
+(b) lower till,,"Mean effective stress, $p'$: kPa",,540.8185410899249,0.3290093433954395
+(b) lower till,,"Mean effective stress, $p'$: kPa",,610.1312505149709,0.3262357667231268
+(b) lower till,,"Mean effective stress, $p'$: kPa",,688.3272568738801,0.3234621900508141
+(b) lower till,,"Mean effective stress, $p'$: kPa",,776.5450665830062,0.32068861337850146
+(b) lower till,,"Mean effective stress, $p'$: kPa",,876.0690999991807,0.31791503670618876
+(b) lower till,,"Mean effective stress, $p'$: kPa",,988.3483921294555,0.3151414600338761
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1115.0176900723854,0.3123678833615634
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1257.9212543622086,0.3095943066892507
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1419.139710755143,0.30682073001693805
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1601.0203434103746,0.30404715334462534
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1806.2112705238349,0.30127357667231264
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2037.7,0.2985
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2511.9,0.19366993591022266
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2721.793419623386,0.19182414980968462
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2949.225454478748,0.18997836370914659
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3195.6616246610297,0.18813257760860858
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3462.6899085733394,0.18628679150807054
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3752.0309754971227,0.1844410054075325
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4065.5492731920795,0.18259521930699443
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4405.265041971752,0.1807494332064564
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4773.367332670746,0.17890364710591838
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5172.22811238842,0.17705786100538035
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5604.417548903178,0.1752120749048423
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6072.720572246705,0.17336628880430427
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6580.154820157106,0.17152050270376623
+(b) lower till,,"Mean effective stress, $p'$: kPa",,7129.9900830473825,0.1696747166032282
+(b) lower till,,"Mean effective stress, $p'$: kPa",,7725.769373788116,0.16782893050269015
+(b) lower till,,"Mean effective stress, $p'$: kPa",,8371.331758073326,0.16598314440215212
+(b) lower till,,"Mean effective stress, $p'$: kPa",,9070.837092483083,0.16413735830161408
+(b) lower till,,"Mean effective stress, $p'$: kPa",,9828.792829649336,0.16229157220107604
+(b) lower till,,"Mean effective stress, $p'$: kPa",,10650.08306325137,0.16044578610053797
+(b) lower till,,"Mean effective stress, $p'$: kPa",,11540.0,0.1586
+(b) lower till,,"Mean effective stress, $p'$: kPa",,779.7,0.2850442247555203
+(b) lower till,,"Mean effective stress, $p'$: kPa",,865.1480006488893,0.2826524234525982
+(b) lower till,,"Mean effective stress, $p'$: kPa",,959.9603219530197,0.2802606221496761
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1065.1632079516723,0.27786882084675396
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1181.8953696603119,0.27547701954383186
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1311.4203104242636,0.2730852182409097
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1455.1400020185918,0.2706934169379876
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1614.6100595236692,0.2683016156350655
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1791.5565792285317,0.26590981433214333
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1987.894821814705,0.26351801302922123
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2205.7499430463918,0.26112621172629913
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2447.4799963549885,0.25873441042337697
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2715.701456296869,0.25634260912045487
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3013.3175391490445,0.25395080781753276
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3343.5496271835655,0.2515590065146106
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3709.972136755419,0.24916720521168848
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4116.5512076145105,0.24677540390876637
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4567.687632212984,0.24438360260584424
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5068.264489672593,0.2419918013029221
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5623.7,0.2396
+(b) lower till,,"Mean effective stress, $p'$: kPa",,845.6,0.2646548864520107
+(b) lower till,,"Mean effective stress, $p'$: kPa",,934.6499113821375,0.2623519976913785
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1033.0776452774812,0.2600491089307464
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1141.8707776838514,0.2577462201701142
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1262.1208859650708,0.2554433314094821
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1395.0345012071891,0.25314044264884994
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1541.9452139644316,0.2508375538882178
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1704.3270548580492,0.2485346651275857
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1883.8092842824697,0.24623177636695354
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2082.1927396114684,0.2439288876063214
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2301.4679039243006,0.24162599884568928
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2543.8348775445606,0.23932311008505713
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2811.725452776509,0.237020221324425
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3107.8275133259976,0.23471733256379285
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3435.1120032179692,0.2324144438031607
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3796.8627358034423,0.23011155504252856
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4196.7093419451585,0.22780866628189642
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4638.663687967869,0.2255057775212643
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5127.160128773305,0.22320288876063216
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5667.1,0.2209
+(b) lower till,,"Mean effective stress, $p'$: kPa",,353.7,0.28464315501059306
+(b) lower till,,"Mean effective stress, $p'$: kPa",,401.17830231788156,0.28174614685214083
+(b) lower till,,"Mean effective stress, $p'$: kPa",,455.02977170103946,0.27884913869368855
+(b) lower till,,"Mean effective stress, $p'$: kPa",,516.1098991097441,0.27595213053523626
+(b) lower till,,"Mean effective stress, $p'$: kPa",,585.389010840544,0.273055122376784
+(b) lower till,,"Mean effective stress, $p'$: kPa",,663.9676832472534,0.27015811421833175
+(b) lower till,,"Mean effective stress, $p'$: kPa",,753.0942266301107,0.26726110605987946
+(b) lower till,,"Mean effective stress, $p'$: kPa",,854.1845160442915,0.26436409790142723
+(b) lower till,,"Mean effective stress, $p'$: kPa",,968.8444840623984,0.26146708974297495
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1098.8956328136755,0.25857008158452266
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1246.403970587292,0.2556730734260704
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1413.7128326900672,0.25277606526761814
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1603.4801079547776,0.24987905710916586
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1818.7204622838321,0.2469820489507136
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2062.8532299966664,0.24408504079226134
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2339.756733788582,0.24118803263380906
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2653.8298962344793,0.2382910244753568
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3010.0621216052864,0.23539401631690451
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3414.1125581480637,0.23249700815845226
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3872.4,0.2296
+(b) lower till,,"Mean effective stress, $p'$: kPa",,999.1,0.2451044289262987
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1136.487859101568,0.2421410379301777
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1292.768145215959,0.23917764693405671
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1470.5387865791108,0.2362142559379357
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1672.754956746182,0.23325086494181474
+(b) lower till,,"Mean effective stress, $p'$: kPa",,1902.77819997398,0.23028747394569377
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2164.4323119142855,0.2273240829495728
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2462.066904551819,0.2243606919534518
+(b) lower till,,"Mean effective stress, $p'$: kPa",,2800.6297120597737,0.2213973009573308
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3185.748839550647,0.21843390996120982
+(b) lower till,,"Mean effective stress, $p'$: kPa",,3623.826321986005,0.21547051896508884
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4122.1445485234535,0.21250712796896787
+(b) lower till,,"Mean effective stress, $p'$: kPa",,4688.98732144792,0.20954373697284687
+(b) lower till,,"Mean effective stress, $p'$: kPa",,5333.777562112641,0.2065803459767259
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6067.233953047115,0.20361695498060492
+(b) lower till,,"Mean effective stress, $p'$: kPa",,6901.549120175014,0.20065356398448392
+(b) lower till,,"Mean effective stress, $p'$: kPa",,7850.5923171574495,0.19769017298836294
+(b) lower till,,"Mean effective stress, $p'$: kPa",,8930.139981188553,0.19472678199224197
+(b) lower till,,"Mean effective stress, $p'$: kPa",,10158.137992891894,0.19176339099612097
+(b) lower till,,"Mean effective stress, $p'$: kPa",,11555.0,0.1888

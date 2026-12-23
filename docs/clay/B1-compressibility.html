@@ -1,0 +1,97 @@
+---
+layout: default
+title: "B1 · Compressibility"
+math: true
+walkthrough: clay
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="b1-compressibility">B1 · Compressibility</h1>
+<span class="paragraph">Part B: elasto-plastic response. Use this notebook to fit \(\nu_1\), \(\lambda\) and \(\kappa\) to the
+oedometer tests of the upper and lower till.</span>
+<span class="paragraph">The elasto-plastic component of IC-MAGE-M06-HCA uses a Modified Cam Clay (MCC) yield surface on the wet
+side and a Hvorslev surface on the dry side (<a href="B2-strength.html">B2</a>). The normal compression
+line (NCL) and the unloading-reloading line (URL) in \(e\)–\(\ln p'\) fix the void ratio and the
+overconsolidation of every specimen:</span>
+\[ e_{NCL} = \nu_1 - 1 - \lambda \ln p', \qquad e_{URL} = e_{NCL}(p'_{0,MCC}) + \kappa \ln\left(p'_{0,MCC}/p'\right) \]<span class="paragraph">\(\kappa\) also sets the bulk stiffness \(K = (1+e)\,p'/\kappa\).</span>
+<span class="paragraph">\(OCR_p = p'_{0,MCC}/p'_0\), with \(p'_{0,MCC}\) from the <a href="0b-site-profile.html">site profile</a>
+determined earlier.</span>
+<h3 id="calibrating-nu_1-lambda-and-kappa">Calibrating \(\nu_1\), \(\lambda\) and \(\kappa\)</h3>
+<span class="paragraph">\(\lambda\) and \(\nu_1\) are fitted to the loading branches of the intact oedometer tests. \(\kappa\) is
+fitted to the unloading branches. Each layer is fitted separately. Each swelling line starts at the
+measured point with the largest \(p'\) of its test.</span></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/B1-compressibility_1.png" width="1056" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/B1-compressibility_1.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><span class="paragraph"><strong>Figure subplots:</strong></span>
+<span class="paragraph">(a) Upper till oedometer tests, with the NCL and swelling lines.<br>
+(b) Lower till oedometer tests, with the NCL and swelling lines.</span></span><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">compressibility</span><span class="p">(</span><span class="n">oedo</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""e against p' for the oedometer tests of each layer, with the NCL and swelling lines.</span>
+<span class="sd">    Each swelling line starts at the measured point with the largest p' of its test."""</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mf">4.8</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">logspace</span><span class="p">(</span><span class="mf">0.5</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="p">[</span><span class="s2">"upper"</span><span class="p">,</span> <span class="s2">"lower"</span><span class="p">]):</span>
+        <span class="n">ex</span> <span class="o">=</span> <span class="n">wt</span><span class="o">.</span><span class="n">EXAMPLE</span><span class="p">[</span><span class="n">layer</span><span class="p">]</span>
+        <span class="n">d_layer</span> <span class="o">=</span> <span class="n">oedo</span><span class="p">[</span><span class="n">oedo</span><span class="o">.</span><span class="n">layer</span> <span class="o">==</span> <span class="n">layer</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">test</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">d_layer</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"test"</span><span class="p">):</span>
+            <span class="n">color</span> <span class="o">=</span> <span class="kc">None</span>
+            <span class="k">for</span> <span class="n">branch</span><span class="p">,</span> <span class="n">db</span> <span class="ow">in</span> <span class="n">d</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"branch"</span><span class="p">,</span> <span class="n">sort</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+                <span class="n">db</span> <span class="o">=</span> <span class="n">db</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"order"</span><span class="p">)</span>
+                <span class="n">line</span><span class="p">,</span> <span class="o">=</span> <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">db</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">db</span><span class="o">.</span><span class="n">e</span><span class="p">,</span> <span class="s2">"o-"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span>
+                               <span class="n">label</span><span class="o">=</span><span class="n">test</span> <span class="k">if</span> <span class="n">color</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+                <span class="n">color</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">get_color</span><span class="p">()</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"nu1"</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"lam"</span><span class="p">]</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">p</span><span class="p">),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"NCL and swelling lines, Tantivangphaisal et al. (2026)"</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">d_layer</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"test"</span><span class="p">):</span>
+            <span class="n">top</span> <span class="o">=</span> <span class="n">d</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">d</span><span class="o">.</span><span class="n">p_kPa</span><span class="o">.</span><span class="n">idxmax</span><span class="p">()]</span>
+            <span class="n">unload</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="n">d</span><span class="o">.</span><span class="n">branch</span> <span class="o">==</span> <span class="s2">"unloading"</span><span class="p">]</span>
+            <span class="n">ps</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">geomspace</span><span class="p">(</span><span class="n">unload</span><span class="o">.</span><span class="n">p_kPa</span><span class="o">.</span><span class="n">min</span><span class="p">()</span> <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">unload</span><span class="p">)</span> <span class="k">else</span> <span class="n">top</span><span class="o">.</span><span class="n">p_kPa</span> <span class="o">/</span> <span class="mi">10</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="mi">20</span><span class="p">)</span>
+            <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">ps</span><span class="p">,</span> <span class="n">top</span><span class="o">.</span><span class="n">e</span> <span class="o">+</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"kappa"</span><span class="p">]</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log</span><span class="p">(</span><span class="n">top</span><span class="o">.</span><span class="n">p_kPa</span> <span class="o">/</span> <span class="n">ps</span><span class="p">),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Mean effective stress, $p'$: kPa"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="s1">'ab'</span><span class="p">[</span><span class="n">layer</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s1">'lower'</span><span class="p">]</span><span class="si">}</span><span class="s2">) </span><span class="si">{</span><span class="n">layer</span><span class="si">}</span><span class="s2"> till"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Void ratio, $e$"</span><span class="p">)</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><h3 id="summary-of-calibrated-model-parameters-for-cowden-till">Summary of calibrated model parameters for Cowden till</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Upper till (above 3 m)</th>
+<th>Lower till (below 3 m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\nu_1\)</td>
+<td><strong>2.283</strong></td>
+<td><strong>1.808</strong></td>
+</tr>
+<tr>
+<td>\(\lambda\)</td>
+<td><strong>0.107</strong></td>
+<td><strong>0.067</strong></td>
+</tr>
+<tr>
+<td>\(\kappa\)</td>
+<td><strong>0.041</strong></td>
+<td><strong>0.023</strong></td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph">Values from Tantivangphaisal et al. (2026). Values in bold differ between the upper and lower till.</span></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="A2-stiffness-reduction.html">A2 · Stiffness reduction</a> · Next: <a href="B2-strength.html">B2 · Strength</a></div></div></span>
+</div>{% endraw %}

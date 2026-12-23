@@ -1,0 +1,180 @@
+panel,series,x_label,y_label,x,y
+(a) $N$ = 1000,"isotropic, $p'_0$ = 100 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.004160435665073038,0.014916719254760279
+(a) $N$ = 1000,"isotropic, $p'_0$ = 100 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.017448848726458088,0.17929844090959812
+(a) $N$ = 1000,"isotropic, $p'_0$ = 100 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.036051436272386675,0.7648851219275635
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.004160435665073038,0.019335337017337237
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.004661179746616644,0.023115527138394914
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005222192669066969,0.02763477018304673
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005850728303848802,0.033037556033119156
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00655491358796869,0.03949662332676421
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007343853604938641,0.04721848228278322
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008227749313089462,0.05645001727473411
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00921802944349538,0.06748638025326106
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010327498272944043,0.08068042738626799
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011570501182649594,0.09645400062653844
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012963110143375669,0.11531141490268966
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.014523331525282146,0.13785558214784688
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016271338919467637,0.16480728768577863
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0182297339815796,0.19702823528185454
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.020423838670187988,0.23554859765847386
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.022882022658551264,0.28159995332396587
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025636070153193885,0.3366546627759428
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.02872159086224279,0.40247294302068404
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.032178480427324546,0.48115914548178385
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.036051436272386675,0.5752290366233701
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.004160435665073038,0.020559224969928507
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.004661179746616644,0.024435961921917573
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005222192669066969,0.029043713268510473
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005850728303848802,0.0345203222659653
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00655491358796869,0.04102962449495418
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007343853604938641,0.04876634908639577
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008227749313089462,0.05796194414376549
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00921802944349538,0.06889150063239417
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010327498272944043,0.08188198186747117
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011570501182649594,0.09732200479012647
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012963110143375669,0.11567346564350957
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.014523331525282146,0.13748535783695298
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016271338919467637,0.16341019536675055
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0182297339815796,0.1942235331086468
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.020423838670187988,0.23084716794164695
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.022882022658551264,0.2743767147767249
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025636070153193885,0.32611438244153806
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.02872159086224279,0.3876079299286348
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.032178480427324546,0.4606969684033935
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.036051436272386675,0.5475679941201274
+(a) $N$ = 1000,"isotropic, $p'_0$ = 400 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009595145065172535,0.02857414816317603
+(a) $N$ = 1000,"isotropic, $p'_0$ = 400 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04481295515586608,0.2608709752773753
+(a) $N$ = 1000,"isotropic, $p'_0$ = 400 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.09529103848508834,0.9446666102468231
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009595145065172535,0.025692669837573522
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010827426800980797,0.031064069488236704
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012217967559043794,0.03755843278532288
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.013787092170442966,0.045410530446559676
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.015557735736136313,0.05490421517917435
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01755577885773112,0.06638268293273054
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01981042592115014,0.0802608794054653
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.022354631962372404,0.0970405002983461
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025225584354529054,0.11732812757484035
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.028465246356931276,0.1418571573507501
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0321209704708114,0.17151431210558873
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.03624619056688775,0.20737169562983457
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04090120290123207,0.2507255494918634
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04615404743515367,0.30314311206776273
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.052081502340906624,0.36651927408423296
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.05877020622940797,0.4431450787679585
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.06631792450300161,0.5357905428764145
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.07483497834290527,0.6478047925837862
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.08444585721812842,0.7832371341263451
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.09529103848508834,0.9469834359014984
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009595145065172535,0.02743303846788058
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010827426800980797,0.03296354824734599
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012217967559043794,0.03960901065798179
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.013787092170442966,0.04759420052513405
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.015557735736136313,0.057189207354518955
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01755577885773112,0.06871857078702241
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01981042592115014,0.08257225776425915
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.022354631962372404,0.09921885269439985
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025225584354529054,0.11922140675986322
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.028465246356931276,0.1432564824507692
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0321209704708114,0.17213703748273995
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.03624619056688775,0.2068399221202232
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04090120290123207,0.24853891996944427
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04615404743515367,0.29864444980632865
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.052081502340906624,0.35885127130627964
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.05877020622940797,0.43119580826512316
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.06631792450300161,0.5181250282006721
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.07483497834290527,0.6225792081051192
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.08444585721812842,0.7480913858009495
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.09529103848508834,0.8989068607236453
+(a) $N$ = 1000,"$K_0$, $p'_0$ = 133 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005192758771564724,0.06860276002645671
+(a) $N$ = 1000,"$K_0$, $p'_0$ = 133 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.020867773709520504,0.2191637132819362
+(a) $N$ = 1000,"$K_0$, $p'_0$ = 133 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.02890087737602149,0.6280828244939923
+(a) $N$ = 1000,"$K_0$, $p'_0$ = 133 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04482675865797278,0.7903004221513394
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005192758771564724,0.03718508289963688
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005816592401767963,0.0444411008274817
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006515370471967851,0.05311300362268885
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007298096454908499,0.06347707642919802
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008174855458228625,0.07586351659985933
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009156944166993522,0.09066695372015993
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010257016396911994,0.10835902243040549
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011489246133632785,0.12950338861404093
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012869510158815484,0.15477370768355458
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01441559261603931,0.18497508711148256
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016147414152298527,0.2210697369985929
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01808728858748016,0.26420762590138724
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.020260210418906074,0.3157631186076442
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.02269417686531953,0.37737876313244473
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025420548599722387,0.45101762197988976
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.028474453818959876,0.5390258149343821
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0318952408563257,0.64420726598268
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.03572698516891824,0.7699130357892017
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04001905723207472,0.9201480858399429
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04482675865797278,1.0996988757399415
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005192758771564724,0.03977886869929668
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005816592401767963,0.047265424513727304
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006515370471967851,0.056160982640070856
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007298096454908499,0.06673072343150747
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008174855458228625,0.07928973533513518
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009156944166993522,0.09421240781195261
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010257016396911994,0.11194359204516709
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011489246133632785,0.13301186214227056
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012869510158815484,0.15804527215292455
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01441559261603931,0.1877900786260325
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016147414152298527,0.223132986833348
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.01808728858748016,0.2651275838289638
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.020260210418906074,0.3150257463253691
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.02269417686531953,0.374314959668162
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.025420548599722387,0.44476266040384355
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.028474453818959876,0.528468924311417
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0318952408563257,0.6279290705503046
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.03572698516891824,0.7461080481807436
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04001905723207472,0.8865288225503228
+(a) $N$ = 1000,,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.04482675865797278,1.0533773963822333
+(a) $N$ = 1000,"$\eta_{av}$ = 1.2, $p'_0$ = 167 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005875592525542285,0.13033252316643024
+(a) $N$ = 1000,"$\eta_{av}$ = 1.2, $p'_0$ = 167 kPa","Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.024606358987017515,2.4953199444973566
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005875592525542285,0.18511234394273562
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006335607798939979,0.20838797667817796
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006831638853016662,0.23459023800951015
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007366505456012516,0.26408711599684864
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007943248143086513,0.2972928687369589
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008565145500727117,0.33467384225933
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00923573280440407,0.37675501995214206
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009958822115409972,0.4241273954991379
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010738523951135288,0.4774562728739032
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011579270651964941,0.5374906099577857
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012485841577629631,0.605073537004488
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.013463390276244214,0.6811541976740318
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.014517473780480166,0.7668010789331756
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.015654084197410822,0.8632170170291797
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016879682771606983,0.9717560902828258
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.018201236615120027,1.0939426359453275
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.019626258313149975,1.2314926581944172
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.021162848630543355,1.3863379279263655
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0228197425618928,1.5606531128046326
+(a) $N$ = 1000,stage 1,"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.024606358987017515,1.756886318583183
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.005875592525542285,0.192031643591973
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006335607798939979,0.2153438404082688
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.006831638853016662,0.24148608393059723
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007366505456012516,0.27080193527511837
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.007943248143086513,0.30367666308185964
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.008565145500727117,0.34054230671152275
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.00923573280440407,0.38188335410266167
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.009958822115409972,0.4282431089075732
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.010738523951135288,0.48023083058373606
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.011579270651964941,0.5385297412758117
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.012485841577629631,0.603906004714589
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.013463390276244214,0.6772187951334562
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.014517473780480166,0.7594315885280201
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.015654084197410822,0.8516248246484909
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.016879682771606983,0.9550101061286224
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.018201236615120027,1.0709461213560205
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.019626258313149975,1.200956500342034
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.021162848630543355,1.3467498382528946
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.0228197425618928,1.5102421497511724
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Strain amplitude, $\varepsilon^{ampl}$: %","Accumulated strain, $\|\varepsilon^{acc}\|$: %",0.024606358987017515,1.693582049242278
+(b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,100.0,1.6876173916019517
+(b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,1000.0,1.554543998755068
+(b),fitted at each $N$,"Number of cycles, $N$",$C_{ampl}$,5000.0,1.4715768370605613
+(b),mean,"Number of cycles, $N$",$C_{ampl}$,0.0,1.5712460758058604
+(b),mean,"Number of cycles, $N$",$C_{ampl}$,1.0,1.5712460758058604
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,0.0,1.52
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_{ampl}$,1.0,1.52

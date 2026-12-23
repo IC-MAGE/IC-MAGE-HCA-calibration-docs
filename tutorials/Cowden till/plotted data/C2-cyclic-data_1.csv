@@ -1,0 +1,321 @@
+panel,series,x_label,y_label,x,y
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.000968921
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49238,0.0013197600000000001
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.22721,0.00170174
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.32386,0.00234227
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.96048,0.0032772499999999998
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.40294,0.00403845
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.048,0.0050988200000000004
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",16.4879,0.00708009
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",24.6063,0.009258220000000001
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",36.7221,0.011851200000000001
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",54.8035,0.0145764
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",81.7879,0.0169732
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",122.059,0.018855
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",182.159,0.0175498
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",271.851,0.016994699999999998
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",405.707,0.0236028
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",605.471,0.022979700000000002
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",903.596,0.0211352
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1348.51,0.0215509
+(a),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2012.5,0.0241544
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0028442700000000003
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.47894,0.00373253
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.18725,0.00486584
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.23481,0.006454239999999999
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.78408,0.00845997
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.07535,0.0106136
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",10.464,0.0136269
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",15.4756,0.0165928
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",22.8874,0.020162700000000002
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",33.849,0.0243474
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",50.0605,0.028345600000000002
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",74.0364,0.0320322
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",109.495,0.0367904
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",161.936,0.0431432
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",239.494,0.052127900000000005
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",354.196,0.0571273
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",523.833,0.0643755
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",774.716,0.0709467
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1145.76,0.0797224
+(a),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1694.5,0.0885253
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0066098699999999995
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.46646,0.00978981
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.1505,0.014093699999999999
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.15361,0.0198248
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",4.62463,0.0276696
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",6.78182,0.0359912
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",9.94525,0.046679399999999996
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",14.5843,0.05876870000000001
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",21.3872,0.0748655
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",31.3634,0.0910188
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",45.9931,0.10915899999999999
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",67.4469,0.129966
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",98.9079,0.153338
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",145.044,0.180393
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",212.701,0.217771
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",311.917,0.25650999999999996
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",457.413,0.289344
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",670.776,0.328437
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.664,0.379099
+(a),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1442.5,0.43745399999999995
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.0,0.0208775
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1.49981,0.0281985
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2.24943,0.0370112
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",3.37372,0.049014999999999996
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",5.05993,0.0644197
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",7.58893,0.0825012
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",11.382,0.11363300000000001
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",17.0708,0.128335
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",25.6029,0.158794
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",38.3995,0.190738
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",57.5919,0.22529
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",86.3769,0.262094
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",129.549,0.300453
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",194.299,0.34153
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",291.411,0.380451
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",437.061,0.42256000000000005
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",655.509,0.463904
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",983.138,0.5021570000000001
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",1474.52,0.5331469999999999
+(a),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated shear strain, $E_d^{acc}$: %",2211.5,0.561691
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.150348
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49238,-0.223348
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.22721,-0.3057
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.32386,-0.312314
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.96048,-0.343095
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.40294,-0.292625
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.048,-0.331974
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",16.4879,-0.404585
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",24.6063,-0.410101
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",36.7221,-0.390881
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",54.8035,-0.368296
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",81.7879,-0.455192
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",122.059,-0.768207
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",182.159,-1.55562
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",271.851,-2.35704
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",405.707,-2.03963
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",605.471,-3.01601
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",903.596,-4.20621
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1348.51,-4.83892
+(b),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2012.5,-4.74374
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.25235
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.47894,-0.30946
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.18725,-0.385049
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.23481,-0.484507
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.78408,-0.59391
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.07535,-0.667686
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10.464,-0.735652
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",15.4756,-0.819693
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",22.8874,-0.935555
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",33.849,-1.04017
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",50.0605,-1.16742
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",74.0364,-1.30911
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",109.495,-1.35929
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",161.936,-1.36579
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",239.494,-1.4056
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",354.196,-1.51914
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",523.833,-1.46411
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",774.716,-1.41023
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1145.76,-1.21065
+(b),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1694.5,-0.714484
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.316456
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.46646,-0.213489
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.1505,-0.0791834
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.15361,0.0904512
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.62463,0.299652
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.78182,0.608166
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",9.94525,0.845295
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",14.5843,1.23932
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",21.3872,1.45324
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",31.3634,2.20263
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",45.9931,2.83349
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",67.4469,3.59667
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",98.9079,4.35137
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",145.044,5.29137
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",212.701,6.372
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",311.917,7.88753
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",457.413,8.97511
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",670.776,10.1723
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.664,11.5874
+(b),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1442.5,13.2968
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-2.66648
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.49981,-3.38866
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.24943,-4.18915
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.37372,-5.08185
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.05993,-5.57575
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.58893,-5.76252
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.382,-5.37816
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",17.0708,-4.85211
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",25.6029,-4.4312
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",38.3995,-3.90981
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",57.5919,-2.67183
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",86.3769,-1.82307
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",129.549,-0.516708
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",194.299,0.692223
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",291.411,1.9134
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",437.061,3.32029
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",655.509,5.01147
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",983.138,7.34721
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1474.52,9.38002
+(b),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2211.5,12.1295
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.3503,-0.3657623651867425
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.4233,-0.3653726537550395
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5057,-0.364932712849917
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5123,-0.36489807183376566
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5431,-0.3647335270070466
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.4926,-0.3650019948822198
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.532,-0.3647924167345039
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.6046,-0.3644079014552236
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.6101,-0.364378456591495
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5909,-0.36448064758914156
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5683,-0.36460015909486376
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.6552,-0.3641377015292429
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.9682,-0.3624853250588222
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",69.7556,-0.3583942210513445
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.557,-0.35432390165355765
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.2396,-0.3559243165997513
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",71.216,-0.35104512947482974
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.4062,-0.34527393618401025
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",73.0389,-0.3422826844393388
+(c),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.9437,-0.3427295535476916
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.2524,-0.37173447637124
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.3095,-0.37141924312426244
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.385,-0.37100181887963835
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.4845,-0.37045622287525415
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.5939,-0.36985520124502774
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.6677,-0.36945336545767177
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.7357,-0.36908270658485204
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.8197,-0.36862371312084624
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.9356,-0.3679949786776988
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.0402,-0.3674303301144313
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.1674,-0.3667444379946341
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.3091,-0.3659840676901113
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.3593,-0.3657155998149381
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.3658,-0.3656792267479792
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.4056,-0.36546791654945576
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.5191,-0.3648616987668067
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.4641,-0.36515441535328585
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.4102,-0.3654419357873423
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.2107,-0.3665123431864198
+(c),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",67.7145,-0.3691970219381516
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",76.2165,-0.32801231783577883
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",76.1135,-0.328457454893324
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",75.9792,-0.3290376919138596
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",75.8095,-0.3297738135070764
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",75.6003,-0.33068660428266516
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",75.2918,-0.33204106801418404
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",75.0547,-0.3330906908035708
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",74.6607,-0.3348487223732532
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",74.4468,-0.33581001057145393
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",73.6974,-0.3392256147639797
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",73.0665,-0.3421545126795787
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.3033,-0.3457658386133598
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",71.5486,-0.3494135376140999
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.6086,-0.3540640940324223
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",69.528,-0.3595668194480686
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.0125,-0.3675792864838823
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",66.9249,-0.3735531297191873
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",65.7277,-0.38035662529131786
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",64.3126,-0.3887258947934907
+(c),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",62.6032,-0.3993399021422727
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.2665,-0.3557892166367609
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.9887,-0.35216923044894194
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",71.7891,-0.3482426712681833
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.6818,-0.34396450577348814
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",73.1757,-0.3416435576913459
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",73.3625,-0.3407740681859463
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.9782,-0.3425684728225877
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.4521,-0.3450556977822566
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",72.0312,-0.34707180492226675
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",71.5098,-0.34960233115212486
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",70.2718,-0.3557615038238398
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",69.4231,-0.36011068340164526
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",68.1167,-0.3670163699714224
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",66.9078,-0.3736483925136036
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",65.6866,-0.3805956483027623
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",64.2797,-0.3889250806363611
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",62.5885,-0.3994334328858815
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",60.2528,-0.41491796710554724
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",58.22,-0.4294065721108609
+(c),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Mean effective stress, $p'$: kPa","Average stress ratio, $\eta_{av} = q_{av}/p'$",55.4705,-0.45069001243426726
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0021979300000000003
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.49238,0.00324023
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.22721,0.0044125200000000005
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.32386,0.00487461
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.96048,0.00566109
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.40294,0.00654298
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.048,0.00746973
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",16.4879,0.00919348
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",24.6063,0.0107355
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",36.7221,0.0125882
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",54.8035,0.014540399999999998
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.7879,0.0166176
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",122.059,0.0211322
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",182.159,0.031938
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",271.851,0.042778899999999995
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",405.707,0.0491128
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",605.471,0.0622125
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",903.596,0.0779854
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1348.51,0.0862419
+(d),qm-25qc10 ($q_{ampl}$ = 10 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2012.5,0.0884596
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.00409252
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.47894,0.00511339
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.18725,0.006445520000000001
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.23481,0.00823907
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.78408,0.0103296
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.07535,0.0121704
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.464,0.014504099999999999
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",15.4756,0.0169083
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",22.8874,0.0199068
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",33.849,0.0232059
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",50.0605,0.026542200000000002
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",74.0364,0.029808900000000003
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",109.495,0.033244699999999995
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",161.936,0.0377377
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",239.494,0.044114799999999996
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",354.196,0.0479838
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",523.833,0.0531654
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",774.716,0.057871500000000006
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1145.76,0.0646671
+(d),qm-25qc25 ($q_{ampl}$ = 25 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1694.5,0.073976
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0061213100000000005
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.46646,0.00871083
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.1505,0.012186
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.15361,0.0167612
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.62463,0.0228982
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.78182,0.0299492
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9.94525,0.0380794
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",14.5843,0.0479831
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",21.3872,0.0596871
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",31.3634,0.07461530000000001
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",45.9931,0.089822
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",67.4469,0.107598
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",98.9079,0.126898
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",145.044,0.149786
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",212.701,0.180006
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",311.917,0.21448399999999998
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",457.413,0.24229699999999998
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",670.776,0.274827
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",983.664,0.31619
+(d),qm-25qc50 ($q_{ampl}$ = 50 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1442.5,0.364746
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0395435
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.49981,0.0505349
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.24943,0.0628592
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.37372,0.07732900000000001
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5.05993,0.08997379999999999
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.58893,0.10298600000000001
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.382,0.125556
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.0708,0.138011
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",25.6029,0.160246
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",38.3995,0.183861
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",57.5919,0.213376
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",86.3769,0.241838
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",129.549,0.27439800000000003
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",194.299,0.308043
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",291.411,0.340639
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",437.061,0.376807
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",655.509,0.41545699999999997
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",983.138,0.460538
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1474.52,0.499772
+(d),qm-25qc75 ($q_{ampl}$ = 75 kPa),"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2211.5,0.5498890000000001

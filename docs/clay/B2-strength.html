@@ -1,0 +1,157 @@
+---
+layout: default
+title: "B2 · Strength"
+math: true
+walkthrough: clay
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="b2-strength">B2 · Strength</h1>
+<span class="paragraph">Part B: elasto-plastic response. Use this notebook to fit the critical state strength and the Hvorslev
+surface to the undrained TXC and TXE tests.</span>
+<h3 id="critical-state-strength">Critical state strength</h3>
+<span class="paragraph">The critical state friction angles in compression and extension set the critical state stress ratios</span>
+\[ M_c = \frac{6\sin\phi'_{cs,c}}{3 - \sin\phi'_{cs,c}}, \qquad M_e = \frac{6\sin\phi'_{cs,e}}{3 + \sin\phi'_{cs,e}} \]<span class="paragraph">The Lode angle dependency of the strength, between the values in triaxial compression and extension, is
+set by the van Eekelen shape factor \(n_{VE}\). The friction angles are fitted to the end-of-test stress
+ratios of the undrained TXC and TXE tests of each layer. \(n_{VE}\) can be calibrated to direct shear tests,
+with a value selected to preserve convexity of the yield surface.</span></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/B2-strength_1.png" width="1056" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/B2-strength_1.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><span class="paragraph"><strong>Figure subplots:</strong></span>
+<span class="paragraph">(a) Upper till undrained stress paths, end-of-test states and critical state lines.<br>
+(b) Lower till undrained stress paths, end-of-test states and critical state lines.</span></span><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">critical_state</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="n">end</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Undrained stress paths of each layer, end-of-test states and critical state lines."""</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">M</span><span class="p">(</span><span class="n">phi</span><span class="p">,</span> <span class="n">compression</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sin</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">radians</span><span class="p">(</span><span class="n">phi</span><span class="p">))</span>
+        <span class="k">return</span> <span class="mi">6</span> <span class="o">*</span> <span class="n">s</span> <span class="o">/</span> <span class="p">(</span><span class="mi">3</span> <span class="o">-</span> <span class="n">s</span><span class="p">)</span> <span class="k">if</span> <span class="n">compression</span> <span class="k">else</span> <span class="mi">6</span> <span class="o">*</span> <span class="n">s</span> <span class="o">/</span> <span class="p">(</span><span class="mi">3</span> <span class="o">+</span> <span class="n">s</span><span class="p">)</span>
+
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mf">4.8</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">700</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="p">[</span><span class="s2">"upper"</span><span class="p">,</span> <span class="s2">"lower"</span><span class="p">]):</span>
+        <span class="n">ex</span> <span class="o">=</span> <span class="n">wt</span><span class="o">.</span><span class="n">EXAMPLE</span><span class="p">[</span><span class="n">layer</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">paths</span><span class="p">[</span><span class="n">paths</span><span class="o">.</span><span class="n">layer</span> <span class="o">==</span> <span class="n">layer</span><span class="p">]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"TestID"</span><span class="p">)):</span>
+            <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">q_kPa</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"grey"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"stress paths"</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="n">e</span> <span class="o">=</span> <span class="n">end</span><span class="p">[</span><span class="n">end</span><span class="o">.</span><span class="n">layer</span> <span class="o">==</span> <span class="n">layer</span><span class="p">]</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">p_end_kPa</span><span class="p">,</span> <span class="n">e</span><span class="o">.</span><span class="n">q_end_kPa</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"end of test"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">M</span><span class="p">(</span><span class="n">ex</span><span class="p">[</span><span class="s2">"phi_txc"</span><span class="p">])</span> <span class="o">*</span> <span class="n">p</span><span class="p">,</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Tantivangphaisal et al. (2026)"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="o">-</span><span class="n">M</span><span class="p">(</span><span class="n">ex</span><span class="p">[</span><span class="s2">"phi_txe"</span><span class="p">],</span> <span class="kc">False</span><span class="p">)</span> <span class="o">*</span> <span class="n">p</span><span class="p">,</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"k"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">600</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Mean effective stress, $p'$: kPa"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="s1">'ab'</span><span class="p">[</span><span class="n">layer</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s1">'lower'</span><span class="p">]</span><span class="si">}</span><span class="s2">) </span><span class="si">{</span><span class="n">layer</span><span class="si">}</span><span class="s2"> till"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"Deviatoric stress, $q$: kPa"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><h4 id="summary-of-calibrated-model-parameters-for-cowden-till-critical-state">Summary of calibrated model parameters for Cowden till: critical state</h4>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Upper till (above 3 m)</th>
+<th>Lower till (below 3 m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\phi'_{cs,c}\) (°)</td>
+<td><strong>26.5</strong></td>
+<td><strong>25.1</strong></td>
+</tr>
+<tr>
+<td>\(\phi'_{cs,e}\) (°)</td>
+<td><strong>26.8</strong></td>
+<td><strong>25.4</strong></td>
+</tr>
+<tr>
+<td>\(n_{VE}\)</td>
+<td><strong>-0.5</strong></td>
+<td><strong>-0.1</strong></td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph">Values from Tantivangphaisal et al. (2026). Values in bold differ between the upper and lower till.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="dry-of-critical-strength-hvorslev-surface">Dry of critical strength (Hvorslev surface)</h3>
+<span class="paragraph">On the dry side (\(p' &lt; p'_{cs}\)) the yield surface is</span>
+\[ \frac{J}{p' g(\theta)} - \frac{\alpha_{HV}}{g(\theta)} - \left(1 - \frac{\alpha_{HV}}{g(\theta)}\right)\left(\frac{p'_{cs}}{p'}\right)^{n_{HV}} = 0 \]<span class="paragraph">In triaxial compression \(g(\theta) = M_c/\sqrt{3}\), so \(J/(p' g) = \eta/M_c\). \(\alpha_{HV}\) and \(n_{HV}\)
+are fitted to the maximum stress ratio reached on each undrained TXC stress path. <strong>For simplicity with the
+Cowden data, only triaxial compression tests are used.</strong> \(p'_{cs} = p'_{0,MCC}/2\), with \(p'_{0,MCC}\) from the
+<a href="0b-site-profile.html">site profile</a> at the sample depth. \(M_c\) depends on the layer (upper or lower till).</span></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/B2-strength_2.png" width="1056" alt="Figure 2"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/B2-strength_2.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><span class="paragraph"><strong>Figure subplots:</strong></span>
+<span class="paragraph">(a) Upper till maximum stress ratio of each undrained TXC test, with the Hvorslev surface.<br>
+(b) Lower till maximum stress ratio of each undrained TXC test, with the Hvorslev surface.</span></span><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">hvorslev</span><span class="p">(</span><span class="n">peaks</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Dry side of the yield surface in TXC: J/(p' g) = alpha/g + (1 - alpha/g)(p'_cs/p')^n."""</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">surface</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">alpha</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">g</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">alpha</span> <span class="o">/</span> <span class="n">g</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">alpha</span> <span class="o">/</span> <span class="n">g</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">x</span><span class="p">)</span> <span class="o">**</span> <span class="n">n</span>
+
+    <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mf">0.02</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mf">4.8</span><span class="p">),</span> <span class="n">sharey</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="p">[</span><span class="s2">"upper"</span><span class="p">,</span> <span class="s2">"lower"</span><span class="p">]):</span>
+        <span class="n">ex</span> <span class="o">=</span> <span class="n">wt</span><span class="o">.</span><span class="n">EXAMPLE</span><span class="p">[</span><span class="n">layer</span><span class="p">]</span>
+        <span class="n">g</span> <span class="o">=</span> <span class="n">wt</span><span class="o">.</span><span class="n">g_txc</span><span class="p">(</span><span class="n">ex</span><span class="p">[</span><span class="s2">"phi_txc"</span><span class="p">])</span>
+        <span class="n">d</span> <span class="o">=</span> <span class="n">peaks</span><span class="p">[</span><span class="n">peaks</span><span class="o">.</span><span class="n">layer</span> <span class="o">==</span> <span class="n">layer</span><span class="p">]</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">x</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">y</span><span class="p">,</span> <span class="s2">"o"</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"maximum stress ratio, TXC tests"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">surface</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"alpha_HV"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"n_HV"</span><span class="p">],</span> <span class="n">g</span><span class="p">),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Tantivangphaisal et al. (2026)"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"grey"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">ls</span><span class="o">=</span><span class="s2">":"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.05</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Normalised mean effective stress, $p'/p'_</span><span class="si">{cs}</span><span class="s2">$"</span><span class="p">)</span>
+        <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="s1">'ab'</span><span class="p">[</span><span class="n">layer</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s1">'lower'</span><span class="p">]</span><span class="si">}</span><span class="s2">) </span><span class="si">{</span><span class="n">layer</span><span class="si">}</span><span class="s2"> till"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Normalised stress ratio, $J/(p' g(\theta)) = \eta/M_c$"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fig</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tidy</span><span class="p">(</span><span class="o">*</span><span class="n">axes</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Remove the top and right spines, and label log axes with plain numbers."""</span>
+    <span class="k">class</span><span class="w"> </span><span class="nc">Plain</span><span class="p">(</span><span class="n">mticker</span><span class="o">.</span><span class="n">LogFormatter</span><span class="p">):</span>
+        <span class="c1"># keep matplotlib's choice of which ticks get a label, but write it as a plain number</span>
+        <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">x</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__call__</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">pos</span><span class="p">)</span> <span class="k">else</span> <span class="s2">""</span>
+
+    <span class="k">for</span> <span class="n">ax</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">ravel</span><span class="p">(</span><span class="n">axes</span><span class="p">):</span>
+        <span class="n">ax</span><span class="o">.</span><span class="n">spines</span><span class="p">[[</span><span class="s2">"top"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">]]</span><span class="o">.</span><span class="n">set_visible</span><span class="p">(</span><span class="kc">False</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">axis</span><span class="p">,</span> <span class="n">scale</span> <span class="ow">in</span> <span class="p">((</span><span class="n">ax</span><span class="o">.</span><span class="n">xaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_xscale</span><span class="p">()),</span> <span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">yaxis</span><span class="p">,</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_yscale</span><span class="p">())):</span>
+            <span class="k">if</span> <span class="n">scale</span> <span class="o">==</span> <span class="s2">"log"</span><span class="p">:</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_major_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">())</span>
+                <span class="n">axis</span><span class="o">.</span><span class="n">set_minor_formatter</span><span class="p">(</span><span class="n">Plain</span><span class="p">(</span><span class="n">labelOnlyBase</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">minor_thresholds</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">)))</span>
+</code></pre></div></span></details></div>
+<span class="markdown prose dark:prose-invert contents"><h4 id="summary-of-calibrated-model-parameters-for-cowden-till-hvorslev-surface">Summary of calibrated model parameters for Cowden till: Hvorslev surface</h4>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Upper till (above 3 m)</th>
+<th>Lower till (below 3 m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\alpha_{HV}\)</td>
+<td><strong>0.31</strong></td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>\(n_{HV}\)</td>
+<td><strong>0.26</strong></td>
+<td><strong>0.22</strong></td>
+</tr>
+</tbody>
+</table>
+<span class="paragraph">Values from Tantivangphaisal et al. (2026). Values in bold differ between the upper and lower till.</span></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="B1-compressibility.html">B1 · Compressibility</a> · Next: <a href="B3-single-element.html">B3 · Monotonic single element response</a></div></div></span>
+</div>{% endraw %}

@@ -1,0 +1,715 @@
+panel,series,x_label,y_label,x,y
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",17.30999999999997,57.71230457237708
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",22.965000000000057,48.01595844781513
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",28.620000000000108,44.98187202371806
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",33.74999999999998,41.63558689664198
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",38.87999999999985,59.66026282267981
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",44.00999999999973,57.76411418150018
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",49.139999999999645,75.79033692111544
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",51.37714285714238,69.89457815961522
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",53.6142857142851,58.2904359656746
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",55.993799999999226,86.80599900106428
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",58.96379999999895,76.05038850083642
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",61.933799999998676,77.35595072581242
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",64.90379999999838,77.35595072581242
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",67.87379999999851,78.67262411866056
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",70.84379999999888,80.00040867938085
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",73.8137999999985,83.36848144062215
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",76.78379999999812,103.51302879280512
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",79.75379999999774,110.45056423297018
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",82.72379999999735,101.25051723484138
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",85.69379999999698,81.33930440797326
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",88.66379999999658,100.50190229945619
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",91.6337999999962,72.20036883314121
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",94.60379999999583,91.02268720853998
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",97.57379999999544,76.7017807173404
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",100.54379999999507,86.1129399050398
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",103.51379999999467,67.22256562642418
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",106.48379999999503,64.20171686118715
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",109.45379999999561,80.66846764769303
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",115.39379999999676,99.75606515603907
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",118.36379999999731,101.25051723484138
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",121.33379999999694,106.56859995764258
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",124.30379999999656,117.613100822546
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",127.27379999999619,102.75608048151585
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",130.2437999999958,97.53522047759584
+(a),SCPT1,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",133.21379999999542,72.20036883314121
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",17.30999999999997,44.55651392030653
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",22.965000000000057,20.660683745041908
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",28.620000000000108,38.41862679863164
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",33.74999999999998,41.63558689664198
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",38.87999999999985,48.9010266154838
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",44.00999999999973,57.240179344192775
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",49.139999999999645,71.63824284596174
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",51.37714285714238,67.03620928637775
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",53.6142857142851,61.498492554928156
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",55.993799999999226,86.1129399050398
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",58.96379999999895,77.35595072581242
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",61.933799999998676,74.75593744373255
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",64.90379999999838,87.50183588905682
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",67.87379999999851,68.45034967629523
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",70.84379999999888,99.75606515603907
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",73.8137999999985,123.3395189646482
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",76.78379999999812,89.6060133048426
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",79.75379999999774,120.05061327449587
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",82.72379999999735,121.68951053563597
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",85.69379999999698,91.73519084834072
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",88.66379999999658,99.75606515603907
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",91.6337999999962,78.01289852625248
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",94.60379999999583,79.33512750303669
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",97.57379999999544,83.36848144062215
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",100.54379999999507,111.2352904639398
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",103.51379999999467,99.01300580458995
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",106.48379999999503,95.3393759268649
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",109.45379999999561,91.73519084834072
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",112.42379999999618,113.60613590865687
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",115.39379999999676,84.05042936877449
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",118.36379999999731,93.16853150384628
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",121.33379999999694,110.45056423297018
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",124.30379999999656,113.60613590865687
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",127.27379999999619,104.27275489606242
+(a),SCPT2,"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",130.2437999999958,130.90205759762094
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",5.0,20.180947217865732
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",5.390947546526872,20.978745962140174
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",5.812463089880819,21.808083505336914
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",6.266936726734202,22.670206647911087
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",6.756945434245377,23.566411479175606
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",7.285267682152213,24.498045325801833
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",7.854899187377995,25.466508777348878
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",8.469069900482264,26.473257791866722
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",9.131262320273887,27.51980588473857
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",9.845231240434757,28.607726404053157
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",10.615025040122296,29.73865489592769
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",11.44500863927372,30.914291563337358
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",12.339888248774301,32.136403822148004
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",13.304738055829118,33.40682895819459
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",14.345028995850935,34.72747688939994
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",15.466659774007887,36.10033303708639
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",16.675990312330732,37.52746131079695
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",17.97987781203305,39.01100721111311
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",19.3857156355265,40.5532010551342
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",20.90147522860184,42.15636132946727
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",22.535751320484653,43.82289817576826
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",24.297810658061287,45.5553170140745
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",26.197644550609994,47.356222309375916
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",28.2460255229788,49.22832148708719
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",30.45456839844759,51.17442900330764
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",32.83579615762918,53.197470575987516
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",35.403210946845505,55.30048758336204
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",38.17137063861401,57.48664163626562
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",41.1559713783608,59.759219331199894
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",44.373936585420864,62.12163719130141
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",47.843512912982746,64.5774468026371
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",51.5843737110942,67.130340153549
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",55.61773057938971,69.78415518507562
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",59.9664536420707,72.54288156079394
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",64.65520122712768,75.41066666475656
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",69.71055968511702,78.39182183654059
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",75.16119414029933,81.49082885278271
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",81.0380110289353,84.7123466649436
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",87.37433334637127,88.06121840343184
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",94.20608959660824,91.54247865861647
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",101.57201751574516,95.16136104967491
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",109.51388372445815,98.92330609265422
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",118.07672055499935,102.83396937957511
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",127.30908139558255,106.89923008087422
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",137.2633160000211,111.1251997839675
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",147.99586732369127,115.51823168122212
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",159.567591568954,120.08493012114943
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",172.04410325477087,124.83216053717885
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",185.49614726714455,129.76705976893845
+(a),Tantivangphaisal et al. (2025),"Mean effective stress, $p'_0$: kPa","Normalised very small strain shear modulus,
+$G_{max}(1 + e)/(a_G - e)^2$: MPa",200.0,134.89704679155918
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.56871559633028,1.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",82.84,1.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",77.60541284403669,2.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",71.83220183486239,2.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",102.9294495412844,3.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",84.36697247706422,3.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",110.69504587155963,4.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",102.08403669724771,4.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",85.1356880733945,5.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",126.78389398572884,5.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",111.07486238532108,6.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.98169215086645,6.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.98169215086645,7.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",114.90475025484199,7.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",116.8440366972477,8.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.76325178389398,8.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.18522935779814,9.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.31779816513762,9.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.88073394495413,10.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",118.79955147808359,10.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.78734964322118,11.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.45174311926604,11.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.9425484199796,12.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.02624872579001,12.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.77165137614678,13.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.18144750254841,13.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",93.76936799184504,14.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",117.81976554536186,14.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.69802242609583,15.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.88073394495413,16.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.64802242609582,16.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",171.77899082568806,17.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.0796738022426,17.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",142.45438328236492,18.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.45174311926604,18.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",76.87155963302753,1.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",35.64504587155963,1.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",66.28211009174312,2.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",71.83220183486239,2.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",84.36697247706422,3.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",83.60174311926606,3.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",104.63073394495413,4.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.90926605504586,4.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",89.82119266055045,5.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.77165137614678,5.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.98169215086645,6.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",109.18426095820591,6.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",127.80019367991845,7.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.97467889908256,7.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.69802242609583,8.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",180.14267074413863,8.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.87343527013252,9.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",175.33908256880733,9.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",177.7327624872579,10.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.98319062181446,10.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.69802242609583,11.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",113.94119266055046,11.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",115.87236493374108,12.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.76325178389398,12.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.4639245667686,13.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.61275229357798,13.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.2472579001019,14.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.98319062181446,14.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",165.92664627930682,15.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.75926605504587,15.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.07664627930683,16.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.31779816513762,16.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",165.92664627930682,17.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.29484199796124,17.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",191.18808358817532,18.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",40.06078011580286,0.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",41.802182507183446,0.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",43.477795774723305,0.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",45.094684777294326,0.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",46.65872975145186,0.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",48.17488740312905,0.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",49.64738231637474,0.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",51.07985015457503,0.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",52.475446718139615,0.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",53.836932315107575,0.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",55.16673795254251,0.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",56.467017920747445,0.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",57.73969204212673,0.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",58.986479965252485,0.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",60.20892926240792,0.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",61.40843864710539,0.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",62.5862773096593,0.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",63.74360113618481,0.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",64.88146640414436,0.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",66.00084141856333,1.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",67.10261645537166,1.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",68.18761230364267,1.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",69.2565876408485,1.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",70.3102454303616,1.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",71.3492384951916,1.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",72.37417439407025,1.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",73.38561970378844,1.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",74.38410379387507,1.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",75.37012216532807,1.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",76.34413941343145,1.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",77.30659186515646,1.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",78.25788993381562,1.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",79.19842022717769,1.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",80.12854743989438,1.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",81.04861605662647,1.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",81.95895188852367,1.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",82.8598634625747,1.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",83.75164328069864,1.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",84.63456896320842,1.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",85.50890428937144,2.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",86.29484734604006,2.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",87.07410635469122,2.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",87.84685237185812,2.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",88.61324925237771,2.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",89.37345406753448,2.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",90.12761749246985,2.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",90.87588416557675,2.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",91.61839302231655,2.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",92.35527760565068,2.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",93.08666635505908,2.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",93.81268287592505,2.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",94.53344619089306,2.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",95.24907097465302,2.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",95.9596677734688,2.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.66534321064519,2.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.36620017901997,2.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.0623380214689,2.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.75385270032415,2.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.4408369565277,2.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.12338045927038,3.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",85.33499257623552,3.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",85.90550857188005,3.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",86.4724784723576,3.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",87.03596891169143,3.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",87.596044454768,3.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",88.1527676863336,3.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",88.70619929512482,3.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",89.25639815345399,3.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",89.80342139254685,3.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",90.34732447390581,3.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",90.8881612569528,3.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",91.42598406318584,3.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",91.96084373706675,3.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",92.4927897038414,3.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",93.02187002447918,3.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",93.54813144790572,3.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",94.0716194606897,3.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",94.59237833433424,3.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",95.11045117031237,3.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",95.62587994297711,4.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",95.84983588538648,4.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.07330011120749,4.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.29627591116322,4.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.51876653928949,4.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.74077521350583,4.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",96.96230511617513,4.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.18335939465223,4.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.40394116182162,4.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.62405349662457,4.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",97.84369944457588,4.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.06288201827063,4.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.28160419788105,4.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.49986893164379,4.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.71767913633785,4.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",98.93503769775307,4.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.15194747115022,4.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.36841128171181,4.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.58443192498461,4.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",99.8000121673138,4.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.01515474626899,5.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.22986237106221,5.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.44413772295825,5.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.6579834556771,5.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",100.8714021957894,5.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",101.08439654310416,5.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",101.29696907104976,5.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",101.50912232704766,5.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",101.72085883287971,5.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",101.99735665654804,5.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",102.27710136055903,5.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",102.5561273372533,5.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",102.83444021079676,5.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",103.11204553209453,5.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",103.3889487801224,5.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",103.66515536322724,5.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",103.94067062039717,5.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",104.21549982250264,5.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",104.48964817350901,5.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",104.76312081166147,5.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.03592281064324,6.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.30805918070736,6.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.57953486978334,6.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",105.85035476455893,6.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",106.12052369153784,6.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",106.39004641807426,6.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",106.65892765338437,6.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",106.92717204953576,6.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",107.1947842024154,6.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",107.46176865267647,6.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",107.72812988666483,6.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",107.99387233732557,6.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",108.25900038509019,6.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",108.52351835874484,6.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",108.7874305362803,6.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",109.05074114572383,6.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",109.31345436595386,6.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",109.57557432749742,6.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",109.83710511331105,6.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",110.09805075954564,6.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",110.3584152562955,7.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",110.61820254833191,7.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",110.87741653582194,7.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",111.13606107503246,7.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",111.39413997902011,7.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",111.65165701830729,7.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",111.90861592154435,7.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.16502037615903,7.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.42087402899283,7.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.6761804869244,7.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",112.93094331748135,7.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",113.18516604943956,7.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",113.43885217341087,7.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",113.69200514241956,7.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",113.94462837246733,7.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",114.1967252430879,7.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",114.44829909789031,7.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",114.69935324509244,7.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",114.94989095804407,7.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",115.19991547574007,7.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",115.44943000332397,8.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",115.69843771258195,8.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",115.94694174242787,8.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",116.19494519937892,8.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",116.44245115802264,8.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",116.68946266147528,8.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",116.93598272183165,8.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",117.18201432060691,8.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",117.42756040917011,8.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",117.67262390916996,8.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",117.91720771295282,8.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",118.16131468397326,8.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",118.40494765719707,8.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",118.6481094394973,8.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",118.89080281004298,8.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",119.13303052068125,8.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",119.37479529631237,8.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",119.61609983525848,8.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",119.85694680962571,8.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",120.09733886565988,8.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",120.33727862409627,9.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",120.57676868050311,9.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",120.81581160561926,9.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.05440994568595,9.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.29256622277295,9.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.53028293509924,9.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",121.76756255734797,9.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.00440754097643,9.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.24082031452039,9.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.4768032838937,9.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.7123588326827,9.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",122.94748932243562,9.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",123.18219709294742,9.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",123.41648446253963,9.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",123.65035372833576,9.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",123.88380716653222,9.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",124.1168470326646,9.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",124.34947556186971,9.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",124.58169496914346,9.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",124.8135074495944,9.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.04491517869324,10.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.27592031251838,10.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.50652498799738,10.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.73673132314484,10.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",125.96654141729606,10.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",126.19595735133754,10.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",126.42498118793334,10.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",126.65361497174814,10.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",126.88186072966685,10.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",127.10972047101048,10.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",127.33719618774896,10.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",127.56428985471062,10.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",127.79100342978813,10.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",128.01733885414174,10.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",128.2432980523989,10.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",128.4688829328512,10.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",128.6940953876481,10.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",128.9189372929878,10.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",129.14341050930526,10.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",129.36751688145708,10.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",129.5912582389041,11.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",129.8146363958908,11.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.03765315162232,11.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.26031029043855,11.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.482609581986,11.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.70455278138678,11.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",130.92614162940527,11.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",131.14737785261232,11.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",131.36826316354708,11.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",131.58879926087621,11.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",131.8089878295512,11.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.02883054096293,11.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.2483290530944,11.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.46748501067114,11.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.68630004530905,11.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",132.90477577566102,11.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.12291380756042,11.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.3407157341632,11.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.55818313608802,11.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.77531758155374,11.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",133.9921206265158,12.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",134.2085938148001,12.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",134.42473867823526,12.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",134.6405567367829,12.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",134.85604949866627,12.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",135.0712184604968,12.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",135.28606510739937,12.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",135.50059091313526,12.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",135.71479734022404,12.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",135.92868584006308,12.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.1422578530462,12.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.35551480868,12.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.56845812569904,12.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.78108921217944,12.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",136.99340946565061,12.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",137.20542027320585,12.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",137.41712301161132,12.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",137.62851904741342,12.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",137.8396097370451,12.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",138.0503964269302,12.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",138.2608804535871,13.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",138.47106314373016,13.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",138.68094581437074,13.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",138.89052977291604,13.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.0998163172674,13.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.30880673591662,13.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.51750230804146,13.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.72590430359998,13.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",139.93401398342309,13.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",140.14183259930667,13.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",140.3493613941018,13.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",140.55660160180432,13.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",140.763554447643,13.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",140.97022114816664,13.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",141.17660291133,13.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",141.3827009365789,13.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",141.58851641493382,13.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",141.79405052907268,13.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",141.99930445341278,13.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",142.20427935419127,13.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",142.40897638954493,14.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",142.61339670958878,14.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",142.8175414564939,14.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",143.02141176456405,14.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",143.2250087603115,14.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",143.42833356253203,14.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",143.63138728237845,14.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",143.8341710234341,14.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.03668588178468,14.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.2389329460895,14.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.4409132976521,14.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.64262801048937,14.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",144.84407815140054,14.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.04526478003496,14.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.24618894895892,14.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.44685170372222,14.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.6472540829233,14.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",145.84739711827393,14.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.0472818346632,14.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.2469092502205,14.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.44628037637816,15.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.64539621793247,15.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",146.8442577731051,15.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.04286603360336,15.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.241221984679,15.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.43932660518777,15.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.637180867647,15.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",147.8347857382931,15.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",148.03214217713847,15.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",148.22925113802742,15.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",148.42611356869165,15.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",148.62273041080502,15.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",148.8191026000377,15.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.01523106610992,15.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.21111673284457,15.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.4067605182197,15.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.60216333442034,15.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.79732608788936,15.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",149.9922496793783,15.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.18693500399735,15.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.38138295126456,16.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.57559440515485,16.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.76957024414838,16.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",150.96331134127828,16.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.1568185641779,16.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.35009277512742,16.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.54313483110025,16.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.73594558380864,16.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",151.92852587974878,16.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.12087656024562,16.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.31299846149702,16.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.50489241461742,16.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.69655924568102,16.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",152.88799977576474,16.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",153.07921482099044,16.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",153.27020519256652,16.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",153.46097169682974,16.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",153.65151513528565,16.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",153.84183630464952,16.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.0319359968862,16.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.22181499924974,17.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.41147409432256,17.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.6009140600544,17.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.79013566980055,17.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",154.9791396923598,17.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.1679268920121,17.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.35649802855562,17.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.54485385734364,17.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.73299512932084,17.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",155.92092259105922,17.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",156.10863698479397,17.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",156.29613904845849,17.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",156.48342951571937,17.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",156.67050911601086,17.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",156.85737857456922,17.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.04403861246618,17.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.23048994664268,17.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.4167332899419,17.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.602769351142,17.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.78859883498853,17.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",157.97422244222673,18.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",158.15964086963305,18.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",158.34485481004666,18.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",158.52986495240063,18.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",158.71467198175287,18.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",158.89927657931636,18.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",159.08367942248955,18.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",159.2678811848862,18.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",159.45188253636482,18.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",159.63568414305826,18.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",159.81928666740248,18.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.00269076816528,18.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.1858971004748,18.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.3689063158476,18.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.55171906221656,18.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.7343359839584,18.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",160.9167577219211,18.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.0989849134508,18.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.2810181924187,18.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.46285818924756,18.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.64450553093786,19.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",161.82596084109383,19.05
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.00722473994924,19.1
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.18829784439293,19.15
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.369180767994,19.2
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.54987412102662,19.25
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.7303785104952,19.3
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",162.91069454015857,19.35
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.09082281055436,19.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.27076391902312,19.45
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.45051845973208,19.5
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.63008702369868,19.55
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.80947019881407,19.6
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",163.98866856986612,19.65
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",164.1676827185625,19.7
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",164.34651322355325,19.75
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",164.52516066045325,19.8
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",164.70362560186467,19.85
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",164.88190861739886,19.9
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",165.06001027369834,19.95
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",165.23793113445836,20.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",0.0,3.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",1.0,3.0
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",0.0,5.4
+(b),,"Very small strain shear modulus, $G_{max}$: MPa","Depth, $z$: m",1.0,5.4

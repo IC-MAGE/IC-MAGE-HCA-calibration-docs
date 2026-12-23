@@ -1,0 +1,245 @@
+panel,series,x_label,y_label,x,y
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-9.81,0.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",-4.97237,0.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.407854,1.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",4.90021,1.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",9.72054,2.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",14.306,2.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",19.0152,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",22.9152,3.4
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",23.8698,3.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",28.5532,4.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",33.1967,4.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",37.6516,5.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",41.4782,5.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",44.8175,6.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",48.2277,6.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",51.5805,7.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",54.3078,7.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",56.9189,8.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",59.2184,8.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",61.0509,9.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",61.6346,9.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",61.2387,10.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",59.1903,10.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",55.1089,11.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",46.7708,11.5
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",33.5996,12.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",0.0,3.0
+(a),,"Pore pressure, $u_0$: kPa","Depth, $z$: m",1.0,3.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,0.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,0.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,1.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,1.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,2.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,2.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,3.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,3.4
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,3.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.5,4.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.43642,4.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.36219,5.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.30917,5.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.25614,6.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.18897,6.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.12559,7.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.066,7.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.00162,8.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.00106,8.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.00049,9.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.999933,9.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.99937,10.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.985654,10.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.958727,11.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.928979,11.5
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.895,12.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,0.0,3.0
+(b),,"Coefficient of earth
+pressure at rest, $K_0$",,1.0,3.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,25.0,0.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,50.0,0.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,75.0,1.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,100.0,1.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,125.0,2.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,150.0,2.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,150.0,3.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,136.0,3.4
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,132.5,3.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,115.0,4.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,115.0,4.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,115.0,5.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,115.0,5.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,115.0,6.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,117.917,6.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,120.833,7.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,123.75,7.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,126.667,8.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,129.583,8.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,132.5,9.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,135.417,9.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,138.333,10.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,141.25,10.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,144.167,11.0
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,147.083,11.5
+(c),profile,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,150.0,12.0
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,129.95,3.45
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,203.54,12.85
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,168.2635,2.05
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,150.7285,2.6
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,109.3405,5.1
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,78.2875,7.25
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,135.337,8.2
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,46.9,0.5
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,60.05,0.55
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,69.45,1.0
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,41.1,1.25
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,101.7,1.35
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,124.15,1.65
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,175.3,10.0
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,140.65,10.15
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,152.2,11.5
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,164.95,3.0
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,161.6,3.1
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,136.35,3.7
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,127.35,3.9
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,128.8,5.1
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,107.6,5.35
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,125.4,7.05
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,124.6,7.95
+(c),undrained TXC tests,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,123.733,7.95
+(c),,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,0.0,3.0
+(c),,"Undrained shear strength
+in TXC, $s_{u,TXC}$: kPa",,1.0,3.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,16.290776711789114,0.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,23.705399199340793,0.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,28.635629373801898,1.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,30.07329786385891,1.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,31.498981219889245,2.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,32.191692040183284,2.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,25.585157673745215,3.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,17.799203649778228,3.4
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,16.50701067236925,3.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,11.233184331673344,4.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,10.1229850741082,4.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,9.30809596345538,5.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,8.423142510269662,5.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,7.658284319415706,6.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,7.432784948219002,6.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,7.263516300472265,7.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,7.078090532352105,7.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,6.989565958201529,8.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,6.497399021639401,8.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,6.045582793875687,9.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,5.583395937512871,9.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,5.142120228233359,10.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,4.761335231140294,10.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,4.430272158266422,11.0
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,4.0406021646268755,11.5
+(d),$OCR_p$,"Overconsolidation ratio, $OCR$",,3.630724569452051,12.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,22.61649546625942,0.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,32.910220488736954,0.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,39.75486211393476,1.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,41.75077817506574,1.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,43.730055267154775,2.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,44.691746130873476,2.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,35.519890350780095,3.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,24.361534531189058,3.4
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,22.59292710023239,3.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,15.374710766606784,4.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,13.414739059690172,4.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,11.862027198249798,5.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,10.428638166600559,5.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,9.203747470171566,6.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,8.591076305473475,6.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,8.080384143917756,7.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,7.585460377553775,7.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,7.182643721571157,8.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,6.674391293711056,8.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,6.2079091396388995,9.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,5.73118410429127,9.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,5.276246985238073,10.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,4.840837561554784,10.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,4.422608549965058,11.0
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,3.9513546576913106,11.5
+(d),$OCR_\sigma$,"Overconsolidation ratio, $OCR$",,3.466103963937662,12.0
+(d),,"Overconsolidation ratio, $OCR$",,0.0,3.0
+(d),,"Overconsolidation ratio, $OCR$",,1.0,3.0
