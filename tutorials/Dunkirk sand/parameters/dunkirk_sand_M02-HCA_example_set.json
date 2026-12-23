@@ -1,0 +1,361 @@
+{
+  "model": "IC-MAGE-M02-HCA",
+  "base_model": "IC MAGE model 02",
+  "base_manual_version": "2.6",
+  "base_doi": "10.5281/zenodo.7629677",
+  "material": "Dunkirk sand",
+  "set": "example_set",
+  "note": "Blank cells correspond to default values or numerical integration settings.",
+  "parameters": [
+    {
+      "input": "P01",
+      "parameter": "MaterialID",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P02",
+      "parameter": "REF e_0",
+      "unit": "-",
+      "fill": 0.54,
+      "dunkirk_sand": 0.628
+    },
+    {
+      "input": "P03",
+      "parameter": "REF p_ref",
+      "unit": "kPa",
+      "fill": 100.0,
+      "dunkirk_sand": 100.0
+    },
+    {
+      "input": "P04",
+      "parameter": "VSS G_ref",
+      "unit": "kPa",
+      "fill": 94400.0,
+      "dunkirk_sand": 94400.0
+    },
+    {
+      "input": "P05",
+      "parameter": "VSS m_G",
+      "unit": "-",
+      "fill": 0.515,
+      "dunkirk_sand": 0.515
+    },
+    {
+      "input": "P06",
+      "parameter": "VSS \u03bd or K_ref",
+      "unit": "- or kPa",
+      "fill": 0.18,
+      "dunkirk_sand": 0.18
+    },
+    {
+      "input": "P07",
+      "parameter": "NLE a",
+      "unit": "m/m",
+      "fill": 9.25e-05,
+      "dunkirk_sand": 9.25e-05
+    },
+    {
+      "input": "P08",
+      "parameter": "NLE b",
+      "unit": "-",
+      "fill": 0.765,
+      "dunkirk_sand": 0.765
+    },
+    {
+      "input": "P09",
+      "parameter": "NLE RG_min",
+      "unit": "-",
+      "fill": 0.104,
+      "dunkirk_sand": 0.104
+    },
+    {
+      "input": "P10",
+      "parameter": "CSL e_CS,ref",
+      "unit": "-",
+      "fill": 0.91,
+      "dunkirk_sand": 0.91
+    },
+    {
+      "input": "P11",
+      "parameter": "CSL \u03bb",
+      "unit": "-",
+      "fill": 0.135,
+      "dunkirk_sand": 0.135
+    },
+    {
+      "input": "P12",
+      "parameter": "CSL \u03be",
+      "unit": "-",
+      "fill": 0.179,
+      "dunkirk_sand": 0.179
+    },
+    {
+      "input": "P13",
+      "parameter": "STR \u03c6_CS",
+      "unit": "deg",
+      "fill": 33.9,
+      "dunkirk_sand": 33.9
+    },
+    {
+      "input": "P14",
+      "parameter": "STR c",
+      "unit": "kPa",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P15",
+      "parameter": "STR k1",
+      "unit": "-",
+      "fill": 2.34,
+      "dunkirk_sand": 2.34
+    },
+    {
+      "input": "P16",
+      "parameter": "DIL l1",
+      "unit": "-",
+      "fill": 3.91,
+      "dunkirk_sand": 3.91
+    },
+    {
+      "input": "P17",
+      "parameter": "STR m1",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P18",
+      "parameter": "DIL n1",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P19",
+      "parameter": "HCA mag C_ampl",
+      "unit": "-",
+      "fill": 1.52,
+      "dunkirk_sand": 1.52
+    },
+    {
+      "input": "P20",
+      "parameter": "HCA mag C_e",
+      "unit": "-",
+      "fill": 0.168,
+      "dunkirk_sand": 0.168
+    },
+    {
+      "input": "P21",
+      "parameter": "HCA mag e_ref",
+      "unit": "-",
+      "fill": 0.91,
+      "dunkirk_sand": 0.91
+    },
+    {
+      "input": "P22",
+      "parameter": "HCA mag C_p",
+      "unit": "-",
+      "fill": 0.222,
+      "dunkirk_sand": 0.222
+    },
+    {
+      "input": "P23",
+      "parameter": "HCA mag C_Y",
+      "unit": "-",
+      "fill": 1.49,
+      "dunkirk_sand": 1.49
+    },
+    {
+      "input": "P24",
+      "parameter": "HCA mag C_N1",
+      "unit": "-",
+      "fill": 0.000229,
+      "dunkirk_sand": 0.000229
+    },
+    {
+      "input": "P25",
+      "parameter": "HCA mag C_N2",
+      "unit": "-",
+      "fill": 0.167,
+      "dunkirk_sand": 0.167
+    },
+    {
+      "input": "P26",
+      "parameter": "HCA mag \u03c6_mag",
+      "unit": "deg",
+      "fill": 33.9,
+      "dunkirk_sand": 33.9
+    },
+    {
+      "input": "P27",
+      "parameter": "HCA dir \u03c6_dir",
+      "unit": "deg",
+      "fill": 26.8,
+      "dunkirk_sand": 26.8
+    },
+    {
+      "input": "P28",
+      "parameter": "HCA stiffness K_ref,HCA",
+      "unit": "kPa",
+      "fill": 91200.0,
+      "dunkirk_sand": 91200.0
+    },
+    {
+      "input": "P29",
+      "parameter": "HCA stiffness \u03bd_HCA",
+      "unit": "-",
+      "fill": 0.32,
+      "dunkirk_sand": 0.32
+    },
+    {
+      "input": "P30",
+      "parameter": "Option a_Gmax",
+      "unit": "-",
+      "fill": 2.17,
+      "dunkirk_sand": 2.17
+    },
+    {
+      "input": "P31",
+      "parameter": "Option G_min",
+      "unit": "kPa",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P32",
+      "parameter": "Option \u03c6_min",
+      "unit": "deg",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P33",
+      "parameter": "Option \u03c6_max",
+      "unit": "deg",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P34",
+      "parameter": "Option \u03c8_min",
+      "unit": "deg",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P35",
+      "parameter": "Option \u03c8_max",
+      "unit": "deg",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P36",
+      "parameter": "Option E_tol",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P37",
+      "parameter": "Option U_tol,M",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P38",
+      "parameter": "Option HCA \u03b5_ref",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P39",
+      "parameter": "Option HCA \u03b5_limit",
+      "unit": "-",
+      "fill": 0.001,
+      "dunkirk_sand": 0.001
+    },
+    {
+      "input": "P40",
+      "parameter": "Option NLE RevMode",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P41",
+      "parameter": "Option VSS a_Kmax",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P42",
+      "parameter": "Option VSS m_K",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P43",
+      "parameter": "Option K_min",
+      "unit": "kPa",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P44",
+      "parameter": "Option NLE r",
+      "unit": "m/m",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P45",
+      "parameter": "Option NLE s",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P46",
+      "parameter": "Option NLE RK_min",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P47",
+      "parameter": "K_0,input",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P48",
+      "parameter": "SettingsFile",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P49",
+      "parameter": "OutputControl",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    },
+    {
+      "input": "P50",
+      "parameter": "EnergyCalc",
+      "unit": "-",
+      "fill": null,
+      "dunkirk_sand": null
+    }
+  ]
+}

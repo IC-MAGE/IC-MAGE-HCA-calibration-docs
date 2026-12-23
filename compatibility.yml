@@ -6,4 +6,5 @@ clay:
   marimo: "0.26.1"
 sand:
   model: IC-MAGE-M02-HCA
-  status: in preparation
+  calibration_code: IC-MAGE-HCA-calibration (private), dev_working area/08_calibration_walkthrough_ui
+  marimo: "0.26.1"

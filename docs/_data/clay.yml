@@ -1,0 +1,28 @@
+# Written by export_docs.py from wt_clay.NOTEBOOKS. Do not edit by hand.
+material: "Cowden till"
+summary: C4-summary.html
+pages:
+  - url: index.html
+    title: "Overview"
+  - url: 0b-site-profile.html
+    title: "0b · Site profile"
+  - url: A1-very-small-strain-stiffness.html
+    title: "A1 · Stiffness at very small strains"
+  - url: A2-stiffness-reduction.html
+    title: "A2 · Stiffness reduction"
+  - url: B1-compressibility.html
+    title: "B1 · Compressibility"
+  - url: B2-strength.html
+    title: "B2 · Strength"
+  - url: B3-single-element.html
+    title: "B3 · Monotonic single element response"
+  - url: C1-strain-amplitude.html
+    title: "C1 · Strain amplitude"
+  - url: C2-cyclic-data.html
+    title: "C2 · Cyclic triaxial data"
+  - url: C3-hca-calibration.html
+    title: "C3 · HCA-clay parameters"
+  - url: C4-summary.html
+    title: "C4 · Summary and export"
+  - url: glossary.html
+    title: "Glossary"

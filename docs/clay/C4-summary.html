@@ -2,31 +2,34 @@
 layout: default
 title: "C4 · Summary and export"
 math: true
+walkthrough: clay
 ---
 {% raw %}<div class="notebook">
 <span class="markdown prose dark:prose-invert contents"><h1 id="c4-summary-and-export">C4 · Summary and export</h1>
 <span class="paragraph">Part C: high-cycle accumulation response. Use this notebook to export the calibrated parameter set for
 IC-MAGE-M06-HCA.</span>
-<span class="paragraph">The table lists the calibrated parameters for Cowden till in the input order of the
+<span class="paragraph">The full parameter set at the end of this page follows the input order of the
 IC-MAGE-M06-HCA manual (version 2.0,
-2026-12-13, doi:10.5281/zenodo.24837337).</span>
+2026-12-13, see <a href="../index.html#references">references</a>).</span>
 <ul>
-<li>The low-cycle values come from Parts A and B.</li>
+<li>The low-cycle values come from <a href="A1-very-small-strain-stiffness.html">Part A</a> and <a href="B1-compressibility.html">Part B</a>. They are summarised at the end of
+  <a href="B3-single-element.html">B3</a>.</li>
 <li>The HCA values come from <a href="C3-hca-calibration.html">C3</a>.</li>
-<li>\(OCR_{max}\) = 17.1 is the largest OCR of the intact samples tested in the laboratory. It
-  matches the in-situ stress state and the \(OCR_p\) of the Cowden till profile
-  (<a href="0b-site-profile.html">site profile</a>).</li>
+<li>\(OCR_{max}\) = 17.1 is the cap on \(OCR_p\) used in the Cowden PLAXIS workbooks. The initial
+  \(OCR_p\) of the cyclic tests ranges from 6.8 to 17.9 (<a href="0b-site-profile.html">site profile</a>).
+  The fit in <a href="C3-hca-calibration.html">C3</a> applies no cap on \(OCR_p\).</li>
 <li>Blank cells correspond to default values or numerical integration settings.</li>
-<li>The upper till has no cyclic tests, so its HCA parameters are left blank.</li>
+<li>No cyclic triaxial tests were carried out on intact upper till samples, so its HCA parameters are left blank.</li>
 </ul></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="parameter-set-for-ic-mage-m06-hca">Parameter set for IC-MAGE-M06-HCA</h3></span>
 <div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><table class="dataframe">
   <thead>
     <tr style="text-align: right;">
-      <th>input</th>
-      <th>parameter</th>
-      <th>unit</th>
-      <th>upper_till</th>
-      <th>lower_till</th>
+      <th>Input</th>
+      <th>Parameter</th>
+      <th>Unit</th>
+      <th>Upper till</th>
+      <th>Lower till</th>
     </tr>
   </thead>
   <tbody>
@@ -48,197 +51,197 @@ IC-MAGE-M06-HCA manual (version 2.0,
       <td>P03</td>
       <td>REF p_ref</td>
       <td>kPa</td>
-      <td>100.000000</td>
-      <td>100.000000</td>
+      <td>100</td>
+      <td>100</td>
     </tr>
     <tr>
       <td>P04</td>
       <td>VSS G_ref</td>
       <td>kPa</td>
-      <td>113000.000000</td>
-      <td>113000.000000</td>
+      <td>113,000</td>
+      <td>113,000</td>
     </tr>
     <tr>
       <td>P05</td>
       <td>VSS m_G</td>
       <td>-</td>
-      <td>0.400000</td>
-      <td>0.400000</td>
+      <td>0.4</td>
+      <td>0.4</td>
     </tr>
     <tr>
       <td>P06</td>
       <td>NLE a</td>
       <td>-</td>
-      <td>0.000027</td>
-      <td>0.000027</td>
+      <td>0.0000267</td>
+      <td>0.0000267</td>
     </tr>
     <tr>
       <td>P07</td>
       <td>NLE b</td>
       <td>-</td>
-      <td>0.840000</td>
-      <td>0.840000</td>
+      <td>0.84</td>
+      <td>0.84</td>
     </tr>
     <tr>
       <td>P08</td>
       <td>NLE R_G,min</td>
       <td>-</td>
-      <td>0.050000</td>
-      <td>0.050000</td>
+      <td>0.05</td>
+      <td>0.05</td>
     </tr>
     <tr>
       <td>P09</td>
       <td>MCC kappa</td>
       <td>-</td>
-      <td>0.041000</td>
-      <td>0.023000</td>
+      <td>0.041</td>
+      <td>0.023</td>
     </tr>
     <tr>
       <td>P10</td>
       <td>MCC lambda</td>
       <td>-</td>
-      <td>0.107000</td>
-      <td>0.067000</td>
+      <td>0.107</td>
+      <td>0.067</td>
     </tr>
     <tr>
       <td>P11</td>
       <td>MCC v_1</td>
       <td>-</td>
-      <td>2.283000</td>
-      <td>1.808000</td>
+      <td>2.283</td>
+      <td>1.808</td>
     </tr>
     <tr>
       <td>P12</td>
       <td>MCC phi'_cs,TXC</td>
       <td>deg</td>
-      <td>26.500000</td>
-      <td>25.100000</td>
+      <td>26.5</td>
+      <td>25.1</td>
     </tr>
     <tr>
       <td>P13</td>
       <td>MCC phi'_cs,TXE</td>
       <td>deg</td>
-      <td>26.800000</td>
-      <td>25.400000</td>
+      <td>26.8</td>
+      <td>25.4</td>
     </tr>
     <tr>
       <td>P14</td>
       <td>MCC n_VE</td>
       <td>-</td>
-      <td>-0.500000</td>
-      <td>-0.100000</td>
+      <td>-0.5</td>
+      <td>-0.1</td>
     </tr>
     <tr>
       <td>P15</td>
       <td>HV alpha_HV</td>
       <td>-</td>
-      <td>0.310000</td>
-      <td>0.000000</td>
+      <td>0.31</td>
+      <td>0</td>
     </tr>
     <tr>
       <td>P16</td>
       <td>HV n_HV</td>
       <td>-</td>
-      <td>0.260000</td>
-      <td>0.220000</td>
+      <td>0.26</td>
+      <td>0.22</td>
     </tr>
     <tr>
       <td>P17</td>
       <td>PLA beta_HV</td>
       <td>-</td>
-      <td>0.400000</td>
-      <td>0.100000</td>
+      <td>0.4</td>
+      <td>0.1</td>
     </tr>
     <tr>
       <td>P18</td>
       <td>PLA m_HV</td>
       <td>-</td>
-      <td>1.000000</td>
-      <td>1.000000</td>
+      <td>1</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>P19</td>
       <td>HCA mag C_ampl</td>
       <td>-</td>
       <td></td>
-      <td>1.050000</td>
+      <td>1.05</td>
     </tr>
     <tr>
       <td>P20</td>
       <td>HCA mag C_p</td>
       <td>-</td>
       <td></td>
-      <td>0.130000</td>
+      <td>0.13</td>
     </tr>
     <tr>
       <td>P21</td>
       <td>HCA mag C_Y</td>
       <td>-</td>
       <td></td>
-      <td>0.740000</td>
+      <td>0.74</td>
     </tr>
     <tr>
       <td>P22</td>
       <td>HCA mag C_OCR</td>
       <td>-</td>
       <td></td>
-      <td>0.280000</td>
+      <td>0.28</td>
     </tr>
     <tr>
       <td>P23</td>
       <td>HCA mag OCR_max</td>
       <td>-</td>
       <td></td>
-      <td>17.100000</td>
+      <td>17.1</td>
     </tr>
     <tr>
       <td>P24</td>
       <td>HCA mag C_N1</td>
       <td>-</td>
       <td></td>
-      <td>0.002200</td>
+      <td>0.0022</td>
     </tr>
     <tr>
       <td>P25</td>
       <td>HCA mag C_N2</td>
       <td>-</td>
       <td></td>
-      <td>0.230000</td>
+      <td>0.23</td>
     </tr>
     <tr>
       <td>P26</td>
       <td>HCA dir phi^c_cs,dir</td>
       <td>deg</td>
       <td></td>
-      <td>26.200000</td>
+      <td>26.2</td>
     </tr>
     <tr>
       <td>P27</td>
       <td>HCA dir phi^e_cs,dir</td>
       <td>deg</td>
       <td></td>
-      <td>24.300000</td>
+      <td>24.3</td>
     </tr>
     <tr>
       <td>P28</td>
       <td>HCA dir n_VE,dir</td>
       <td>-</td>
       <td></td>
-      <td>-0.100000</td>
+      <td>-0.1</td>
     </tr>
     <tr>
       <td>P29</td>
       <td>HCA dir alpha_HV,dir</td>
       <td>-</td>
       <td></td>
-      <td>0.150000</td>
+      <td>0.15</td>
     </tr>
     <tr>
       <td>P30</td>
       <td>HCA dir n_HV,dir</td>
       <td>-</td>
       <td></td>
-      <td>0.920000</td>
+      <td>0.92</td>
     </tr>
     <tr>
       <td>P31</td>
@@ -340,5 +343,5 @@ IC-MAGE-M06-HCA manual (version 2.0,
     </tr>
   </tbody>
 </table></div>
-<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="C3-hca-calibration.html">C3 · HCA-clay parameters</a></div></div></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="C3-hca-calibration.html">C3 · HCA-clay parameters</a> · Next: <a href="glossary.html">Glossary</a></div></div></span>
 </div>{% endraw %}

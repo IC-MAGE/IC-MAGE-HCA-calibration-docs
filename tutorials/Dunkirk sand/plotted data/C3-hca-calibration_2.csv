@@ -1,0 +1,853 @@
+panel,series,x_label,y_label,x,y
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0007102549693607067
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.57383,0.0009166432865372622
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.47693,0.0011907203013304594
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.89825,0.0015763721429793577
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.13517,0.0020761472511802563
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9.65568,0.002665808280387645
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",15.1964,0.0034841728744758535
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",23.9164,0.005077543228627732
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",37.6403,0.00888426937848765
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",59.2392,0.01088986176978998
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",93.2322,0.012043331431728425
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",146.731,0.013124811592298509
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",230.929,0.013986553860745446
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",363.442,0.013742462876920327
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",571.995,0.014170849794050228
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",900.22,0.0146961040054272
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1416.79,0.015671874276178114
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2229.78,0.01748170679596246
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3509.28,0.020178208929560622
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5523.0,0.023565940659658238
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0007061909381017278
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.57383,0.000984159851792408
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.47693,0.0013312543934128587
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.89825,0.0017486358635654853
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.13517,0.002235081339885146
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9.65568,0.0027885118962196797
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",15.1964,0.00340722449515452
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",23.9164,0.004090522093740619
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",37.6403,0.0048389800060091815
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",59.2392,0.005654350218519564
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",93.2322,0.00653947784467282
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",146.731,0.007498124846966145
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",230.929,0.008534878848561646
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",363.442,0.009655045364495515
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",571.995,0.010864611142601276
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",900.22,0.01217020299128107
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1416.79,0.013579108231292564
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2229.78,0.01509926057439336
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3509.28,0.01673927939033735
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5523.0,0.018508518513371913
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.010803304396330937
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63005,0.016164616105054375
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65706,0.022688846857835974
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33114,0.030760145881668595
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05997,0.039695536073787736
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5081,0.048249180854865646
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7587,0.05863381296832912
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5777,0.07311970898997297
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8431,0.08654817826770436
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2467,0.10130959732525344
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.436,0.11640784701387524
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.877,0.13159870744743574
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.891,0.1467452568963697
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.599,0.1618665791156134
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.994,0.17714150404617032
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1524.09,0.19343254393315862
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2484.34,0.21614155347441485
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4049.59,0.2394120889438404
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6601.03,0.26485032516935547
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10760.0,0.2947107606102267
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0062509466447357295
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63005,0.008927000168704426
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65706,0.012314902491637187
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33114,0.016423870145842873
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05997,0.02123752293346421
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5081,0.0267331123952576
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7587,0.03289513927965768
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5777,0.03972191408458835
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8431,0.047226243482326284
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2467,0.05543472418349564
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.436,0.06438556805082594
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.877,0.07412709848151665
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.891,0.08471656446561583
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.599,0.09621910072243148
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.994,0.10870782807053554
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1524.09,0.12226353769008574
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2484.34,0.1369746050820652
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4049.59,0.15293780027809312
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6601.03,0.17025855456388828
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10760.0,0.1890513826041668
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.08510229320419829
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61725,0.11127907579776622
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61549,0.14253696749804357
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.22989,0.17642420930848748
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.84078,0.21089356615240779
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0632,0.24785116059671447
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.892,0.29201381259939285
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.9358,0.3345431700466075
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",46.7963,0.38201123004544424
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",75.6811,0.43973601459436246
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",122.395,0.49764733718216553
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",197.943,0.5516522625584285
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",320.123,0.6117434065777361
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",517.718,0.6713354052616571
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",837.278,0.7374655231655466
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1354.09,0.8140610360076408
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2189.89,0.8995272430259317
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3541.59,0.986791626496952
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5727.63,1.0722933870360916
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9263.0,1.1567594225585545
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.01882359433645718
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61725,0.026734885591907915
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61549,0.03671973088341319
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.22989,0.048806611950967464
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.84078,0.06294999152522593
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0632,0.07908380398634837
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.892,0.09716137081142598
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.9358,0.11717295574929915
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",46.7963,0.13915104074044443
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",75.6811,0.16316684894534383
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",122.395,0.18932527047363212
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",197.943,0.21776004466861634
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",320.123,0.24863026144064831
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",517.718,0.28211794054798794
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",837.278,0.3184270587732517
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1354.09,0.3577832610057126
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2189.89,0.40043275094590275
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3541.59,0.4466459543123347
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5727.63,0.49671606195192525
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9263.0,0.5509613343578222
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0006474409257205119
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.0010109211606440106
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.001461874382304387
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.0020973947943715423
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.0029292882886369914
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.004065783423591325
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.005503450996232576
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.007232959747443182
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.009198449344285336
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.01135818631047155
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.013649045233350574
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.01604808113124432
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.018611745026550663
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.02169196907747965
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.027112110446409984
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.03146512881998632
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,0.03599752791519162
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,0.03946087744684601
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,0.042584951366454946
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,0.045746580469582646
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0012919297773642275
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.0018356531905604281
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.002522074861192664
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.003353152388985814
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.004325767410897378
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.005435401018739034
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.006678866046941622
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.008055571889139614
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.00956779782609546
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.011220518996225507
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.013021034991552688
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.014978622361230643
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.017104363859342095
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.01941087300108703
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.021912353645034965
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.02462447184899117
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,0.02756437823459629
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,0.030750898513287356
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,0.034204443031489104
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,0.03794721833068644
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.015542356331780905
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.60411,0.025058486060813814
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.57316,0.036337223588215985
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.12763,0.04988528627887186
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.62116,0.06215926124382701
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.6211,0.0773457064443679
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.0373,0.09531023868878587
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",27.3297,0.11518384941674041
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",43.8398,0.1338704860465268
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",70.3237,0.15344704493230993
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",112.807,0.17029019931591285
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",180.954,0.19097543014937376
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",290.27,0.2088032594229434
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",465.625,0.2264810194825017
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",746.912,0.24985131870937427
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1198.13,0.2679396015616206
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1921.93,0.290887264037118
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3082.98,0.31700900049525416
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4945.43,0.3483246334793163
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7933.0,0.38737634159152434
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.013445267055684182
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.60411,0.01898814321427792
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.57316,0.025961633089727577
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.12763,0.034386793958250596
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.62116,0.04423390529004655
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.6211,0.05545828286182809
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.0373,0.06802609101664943
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",27.3297,0.08192885946465653
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",43.8398,0.09718543919462733
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",70.3237,0.11384109579533098
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",112.807,0.13196420551736587
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",180.954,0.15164242752603402
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",290.27,0.1729813840461192
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",465.625,0.1961017941995775
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",746.912,0.22113909069163196
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1198.13,0.24824351038108505
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1921.93,0.2775791858878764
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3082.98,0.30932549803267184
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4945.43,0.34367753434636283
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7933.0,0.3808468258448894
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.1415809883388303
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.17758716376144235
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.22055177256447822
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.25423532870157917
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.2884564256605031
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.31655864254484245
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.36612423641231406
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.4178035070135641
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.48879798618584064
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.5672285600443616
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.6492327635627559
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.7074541631920992
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.7795057475490479
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.8460497757542599
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.9191295114211779
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.9933869098107411
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,1.0611054743527306
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,1.1337343177648955
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,1.205661727103143
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,1.2483613306973669
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.042261266571507944
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.0600448384676002
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.08249347505142882
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.10966967565215423
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.14146963933890183
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.1777435348762468
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.21838486128184223
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.26337175856241135
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.3127758576471154
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.3667564800233158
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.42554837225712633
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.48945021188308396
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.5588188726043577
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.6340602578701768
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.7156310478365666
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.8040342934629963
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,0.8998198898644982
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,1.0035904854801252
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,1.1159981863876822
+"(a) drained, isotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,1.2377510421240168
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0020449196662889555
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.003128927473902519
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.004455021873118058
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.006252574820523569
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.008970121645078176
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.012395941183211275
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.013363630077066447
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.017052890575843735
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.020325230003326738
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.02586182517082144
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.03226550096906963
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.03889657067351439
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.046428714604685464
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.05616949560124547
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.06650713664204266
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.07639527442167283
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.08673574947948222
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.09840393688720808
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.11044043967781064
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.12228355580903603
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0020846807329387303
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.002971044227943484
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.004091908534978901
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.005450411240609648
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.0070412665712442
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.008857031591093849
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.010892516738154652
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.013147027599419613
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.015624632835170701
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.01833383558512315
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.021287037728210917
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.024499874111025163
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.027990965467682427
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.03178155432496337
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.03589543880970374
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.040358862595284706
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.045200770354826024
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.05045261016336834
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.05614868543965444
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.06232638520379853
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.019738417029319586
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.028472555927740898
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.038860981360914364
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.050864899320798816
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.06277879172442181
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.07112863286503075
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.08679757977167336
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.0983984076433828
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.11431438807894365
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.12986431060469744
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.1444674090940006
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.16010551264214273
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.17759848747726803
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.19534387653497953
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.2145164561154536
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.2360741773126263
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.26097669496815223
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.2875686891524064
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.31903074272761445
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.3558125027658528
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.017205146749771787
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.024520353882260416
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.03377085078113264
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.04498249067024111
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.05811160068147538
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.07309669868090182
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.08989489352100229
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.10850038484123317
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.12894667177961852
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.15130383807970546
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.1756741272540823
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.2021864443987733
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.2309943128242141
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.26227286459995924
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.2962182888069359
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.333046917085961
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.3729973241365045
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.41632868879429696
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.46332368804571333
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.5142903851156233
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.08476315335142112
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61067,0.12923991331859727
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.59426,0.18056792489171528
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.17851,0.22920287830252772
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.7302,0.26162745206555316
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.8401,0.28861454975607753
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.4599,0.3177565012680045
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.1222,0.348470559608704
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",45.2956,0.3849128342537827
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",72.9563,0.4205215712663026
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",117.509,0.46067023086641923
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",189.268,0.4957722978525558
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",304.848,0.5320920372563659
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",491.011,0.5688076996616108
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",790.857,0.6078373080788149
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1273.81,0.6496713186860978
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2051.69,0.6921941153472292
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3304.6,0.7357447984568652
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5322.62,0.7839932819918377
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",8573.0,0.8405267580115063
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.028234681716716017
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61067,0.039988355051925065
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.59426,0.0547997258598032
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.17851,0.07271251075136764
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.7302,0.0936615295414041
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.8401,0.11755058629253981
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.4599,0.14431015001950742
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.1222,0.17392377109972734
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",45.2956,0.2064361817877993
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",72.9563,0.24194896274240385
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",117.509,0.2806132973871038
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",189.268,0.322621878231218
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",304.848,0.36820583284406627
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",491.011,0.41763012186302334
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",790.857,0.4711906441625416
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1273.81,0.5292156150692234
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2051.69,0.5920649194993216
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3304.6,0.6601311036045174
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5322.62,0.733841118544136
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",8573.0,0.8136593728928906
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.10741281171853839
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.1613520942333902
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.2250032162212801
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.2883178436941014
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.3291545283466617
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.3610753925878639
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.39677888004770784
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.43929363746957456
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.4781007276010081
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.5258300835078128
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.575917720484735
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.6224030028272143
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.6699259854217728
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.7241119842064025
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.778275279011439
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.8334609150556092
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.9021567355132919
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.9636528505848636
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,1.0358468421708555
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,1.1310190249860226
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0550634370763325
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.07847451116318145
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.10807867957656563
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.14395834729327597
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.185973351407439
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.23392648449272008
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.28767998625508967
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.3472147353349346
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.41263729795900467
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.4841712153115757
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.5621428156808805
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.6469635900725592
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.7391236188892344
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.8391819040683164
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.9477645593858388
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,1.0655618343759117
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,1.1933347740977704
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,1.3319099087501607
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,1.482188430458597
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,1.6451521375058917
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.027318207694942823
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61825,0.04399002263634486
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61874,0.06418994528765805
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.23778,0.0904494884084666
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.8578,0.11937661102158997
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0977,0.15064681689790196
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9588,0.18752765363639037
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0619,0.2314703718853668
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0295,0.2813476205657336
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.1055,0.3307669264145525
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.158,0.37700905890212155
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.301,0.4248789267648294
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.519,0.4765806965960749
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.917,0.528338251203242
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",844.593,0.5815779264671531
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1366.76,0.6387640689345585
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2211.77,0.6975445736713413
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3579.2,0.7603816026452331
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5792.05,0.8316050922645516
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9373.0,0.9089454274357361
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.023605430296094895
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61825,0.033541382266060536
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61874,0.04608516259570236
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.23778,0.0612725436925423
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.8578,0.0790464238861379
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0977,0.09932440472128919
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9588,0.1220473750985858
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0619,0.14720507227269547
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0295,0.1748390413763763
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.1055,0.2050399575114479
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.158,0.23794127128074108
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.301,0.27371264643392257
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.519,0.31255565355098863
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.917,0.35470154523946823
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",844.593,0.40040899314350553
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1366.76,0.44996378454526087
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2211.77,0.5036807788918181
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3579.2,0.5619014445232662
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5792.05,0.624999266103683
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9373.0,0.6933794082203057
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.029542173622439046
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62893,0.04450561159947511
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65343,0.06361948646869132
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32225,0.08877138574706003
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.04067,0.11858441459919315
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4688,0.15434248106241955
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6819,0.19684303606554132
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.4316,0.24305210981563877
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.571,0.29070093468717983
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7479,0.3460653471997738
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.533,0.40485965225104037
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.258,0.46282804276894607
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",349.013,0.5222063153117741
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.519,0.5816030930242146
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",926.079,0.6440910430016863
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1508.52,0.7125632650999021
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2457.28,0.7895720043994298
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4002.75,0.877884658560755
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6520.22,0.9816442587115423
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10621.0,1.1017553101121562
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.035501443616171566
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62893,0.05067555651948997
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65343,0.06988131232122521
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32225,0.09317060766642772
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.04067,0.12045163306524719
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4688,0.1515954047110205
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6819,0.18651399396651702
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.4316,0.22519665765211835
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.571,0.2677156421038294
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7479,0.31422048638298833
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.533,0.36492659724778215
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.258,0.42010618022573865
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",349.013,0.4800827895002753
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.519,0.5452239937574315
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",926.079,0.6159422671840358
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1508.52,0.6926933246804817
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2457.28,0.7759772429304003
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4002.75,0.8663398765703437
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6520.22,0.9643757460732529
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10621.0,1.0707311256136542
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.031257517616407104
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62885,0.04134495234439144
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65316,0.05382024726692858
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32161,0.06842036032863316
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.03927,0.08518524423516668
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4659,0.10600301355838113
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6763,0.1322843386327346
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.421,0.16178425846117828
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.5513,0.19299489696966945
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7118,0.23332753889293337
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.468,0.27978655653610907
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.142,0.328328898125797
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",348.805,0.3798962355071448
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.152,0.4375630050270856
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",925.437,0.4988943400889945
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1507.4,0.5625656699510734
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2455.33,0.6286121585055446
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3999.38,0.7000820039066853
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6514.4,0.7744985936164336
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10611.0,0.8502250817908945
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.039808649393984825
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62885,0.05682177615610852
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65316,0.0783545372096854
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.32161,0.10446558551673073
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.03927,0.13505144302069544
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.4659,0.16996745111634526
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.6763,0.20911576103735327
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.421,0.25248359593793557
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.5513,0.30015190290477395
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",80.7118,0.3522881694617754
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",131.468,0.40913409386067146
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",214.142,0.47099439440941
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",348.805,0.5382305747902368
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",568.152,0.6112561482958124
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",925.437,0.6905329369731558
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1507.4,0.7765710102452905
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2455.33,0.8699305174632623
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3999.38,0.9712239342347896
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6514.4,1.081116274650795
+"(b) drained, $K_0$ consolidated",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10611.0,1.2003324558768662
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0011374723198610153
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62684,0.0017703443943217188
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64662,0.0027861925241154818
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.30564,0.004052159914635197
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.00459,0.006216249021603247
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3954,0.009862084773445893
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.5385,0.01477370880988025
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.1592,0.022274327270133957
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.0643,0.03170007871598744
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.82,0.046095055358894334
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",129.855,0.06134614674519772
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",211.253,0.07666610875497726
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",343.676,0.09128150687578143
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",559.107,0.10831884549944822
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",909.579,0.12667821106272906
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1479.74,0.1465955772979981
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2407.31,0.16783623560483993
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3916.32,0.19144078125794758
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6371.23,0.21839250538068683
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10365.0,0.2491828211694244
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.003807569225098052
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62684,0.0054302054796300184
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64662,0.007482967093827285
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.30564,0.009971511533633282
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.00459,0.0128860868276826
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3954,0.01621304919534603
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.5385,0.019942949990709655
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.1592,0.024074559693598296
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.0643,0.0286155022211407
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.82,0.03358155787821926
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",129.855,0.03899559493669251
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",211.253,0.044886444534147724
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",343.676,0.051288517594883204
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",559.107,0.05824090871266517
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",909.579,0.06578746626004467
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1479.74,0.07397663987913398
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2407.31,0.08286169551512221
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3916.32,0.09250064291676179
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6371.23,0.10295673087978847
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10365.0,0.11429888005670724
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.20511037746560593
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63023,0.30144388268520783
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65766,0.42091237361633044
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.3326,0.5688728451262197
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.06314,0.7362258312481299
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5146,0.9028927437078744
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7714,1.0807061173570731
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.6017,1.2411548252314588
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8879,1.4089202769466176
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.3289,1.5895048909671003
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.585,1.7730879386192329
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",216.144,1.9479931417387828
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",352.366,2.129343460004828
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",574.438,2.30443741146771
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",936.467,2.474078293405849
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1526.66,2.636675624723868
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2488.81,2.7980813223699084
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4057.33,2.971771946674464
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6614.4,3.1448135016377896
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10783.0,3.317178329994233
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.03350585853439624
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63023,0.047853933780929635
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65766,0.066020040717193
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.3326,0.08805349046544872
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.06314,0.11386685943347104
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5146,0.14333870694024006
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7714,0.1763858987246737
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.6017,0.21299977387367577
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8879,0.25325044329249957
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.3289,0.2972807494276959
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.585,0.3452965929385364
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",216.144,0.3975579018173285
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",352.366,0.4543731533816527
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",574.438,0.5160928518591502
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",936.467,0.5831107256701842
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1526.66,0.6558616405112441
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2488.81,0.7348223482356316
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4057.33,0.8205139157583233
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6614.4,0.9135053759974454
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10783.0,1.014413668434258
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.02175358244446954
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62995,0.033966850031219166
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65675,0.04824319828290132
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33037,0.06758578077135259
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05831,0.08749434243197289
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5047,0.11053641942590686
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7521,0.13762132256606655
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5651,0.16284855204555346
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8197,0.19187432462769305
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2038,0.2201233889113861
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.358,0.25160442622398355
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.738,0.28268563772590216
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.643,0.31405381071694277
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.161,0.34508084742322825
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.226,0.377372573711975
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1522.74,0.41093194627882124
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2482.0,0.44885608239055863
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4045.55,0.4939903328627326
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6594.05,0.5485930397407536
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10748.0,0.6049481848896923
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.025906916691585024
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62995,0.03699596179499779
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65675,0.05103443345518225
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33037,0.06806006250580085
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05831,0.08800515398854451
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5047,0.11077500600305075
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7521,0.13630550281310314
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5651,0.1645889664898316
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8197,0.1956785158460034
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2038,0.22968373997582192
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.358,0.2667624102024205
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.738,0.3071149168059507
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.643,0.3509768797727535
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.161,0.39861815502190273
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.226,0.45034082654551116
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1522.74,0.5064777902713256
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2482.0,0.5673958066093466
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4045.55,0.6334936342528933
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6594.05,0.7052058677018835
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10748.0,0.7830059578149158
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.071258291533477
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62517,0.09551797412701968
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64117,0.12528345755114678
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29234,0.16202136475416856
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97578,0.20155795408103677
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3368,0.2451558173929661
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4242,0.29145465887900984
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.9424,0.3450501016480505
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6615,0.399551311721974
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.083,0.4546994125523512
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.523,0.5113936831400051
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.872,0.5685884212745631
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.451,0.6211492054659653
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.665,0.6699559483106582
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",896.549,0.7192367854165507
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.04,0.7789748174256554
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2367.94,0.8441593089529962
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3848.3,0.9173452233136297
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6254.12,0.9966925195114088
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10164.0,1.0837809965049827
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.033626914247004376
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62517,0.04792318418480454
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64117,0.06600158823153399
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29234,0.08791258694947078
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97578,0.11357118197737608
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3368,0.1428569338101666
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4242,0.17568701804477702
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.9424,0.2120493618820963
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6615,0.2520099487842593
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.083,0.2957057974471152
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.523,0.3433366536243436
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.872,0.3951557849937345
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.451,0.4514619461595329
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.665,0.512598884012589
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",896.549,0.5789499337342445
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.04,0.6509387169111396
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2367.94,0.7290316128341846
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3848.3,0.8137359296256792
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6254.12,0.9056052645686115
+"(c) drained, anisotropic",,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10164.0,1.0052426099666771
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,-0.039919
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62905,0.219654
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.65382,0.500314
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.32322,0.629056
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.04276,0.730167
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.473,1.31759
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.6902,1.87197
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",30.4474,2.55074
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",49.6004,3.05485
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",80.8019,3.81413
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",131.631,4.48992
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",214.434,5.18993
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",349.324,6.01304
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",569.068,6.52288
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",927.043,6.30411
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1510.2,5.94328
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2460.2,4.89911
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4007.81,3.80505
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6528.94,4.17377
+"(d) undrained, isotropic",CSR 0.1,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10636.0,5.8785
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.6172193685883656
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62905,0.8807588386187035
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.65382,1.2140525028504925
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.32322,1.6178073784819418
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.04276,2.0901841584174434
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.473,2.6286744569170537
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.6902,3.2314638228184407
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",30.4474,3.8980083359997195
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",49.6004,4.629164780525485
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",80.8019,5.427061366031879
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",131.631,6.294872587465534
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",214.434,7.236646256284899
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",349.324,8.25716907961413
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",569.068,9.361863293785063
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",927.043,10.556695297456656
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1510.2,11.848136371817503
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2460.2,13.243151107495734
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4007.81,14.749127166143765
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6528.94,16.37385083241145
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10636.0,18.12550506995501
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,7.895
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.0,15.733
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.0,21.381
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.0,29.07
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.0,41.91
+"(d) undrained, isotropic",CSR 0.3,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.0,83.473
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,6.169579802056347
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.0,10.045013482001806
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.0,12.915706513914003
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.0,15.211693061552651
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.0,17.13242756475411
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.0,18.787589476245884
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,0.692756
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62816,1.33114
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.65089,1.99406
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.31606,2.55641
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.02722,3.25047
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.4414,4.40318
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.6284,5.70948
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",30.3299,7.20768
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",49.3818,9.2171
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",80.4013,11.7518
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",130.906,14.1649
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",213.135,16.6204
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",347.017,18.96
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",564.998,20.5925
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",919.904,21.9354
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1497.75,23.246
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2438.57,23.2692
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3970.36,22.0571
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6464.37,22.2968
+"(d) undrained, isotropic",CSR 0.15,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10525.0,22.9932
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,1.3326834576286473
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62816,1.9001235891714572
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.65089,2.6168293586829776
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.31606,3.483802018955714
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",7.02722,4.496425794141672
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.4414,5.648539863766388
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.6284,6.935327660468886
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",30.3299,8.354575337741124
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",49.3818,9.906888046020796
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",80.4013,11.595312317324371
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",130.906,13.424853046807257
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",213.135,15.40197722891294
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",347.017,17.53425509889074
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",564.998,19.829960452330624
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",919.904,22.297786396574878
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1497.75,24.946587357461567
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2438.57,27.78499196705613
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3970.36,30.821117370299447
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6464.37,34.06217437596217
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",10525.0,37.513818779128016
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,2.82457
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.27427,3.46904
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62378,4.18592
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.06914,5.02641
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.63665,5.8322
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.35982,6.94777
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.28133,8.28839
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.45559,9.87236
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.95193,10.7413
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",8.85867,12.5602
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.2884,14.5575
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",14.3845,16.7842
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.3298,19.1981
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",23.3572,21.7405
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",29.7635,24.7917
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",37.9269,28.1247
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",48.3293,31.9844
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",61.5848,37.1561
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",78.476,45.5756
+"(d) undrained, isotropic",CSR 0.2,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",100.0,86.5022
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,2.4084464788847413
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.27427,2.8843046145908318
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.62378,3.4249185544661316
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.06914,4.03172763844988
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.63665,4.705158862454368
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.35982,5.444743534131746
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.28133,6.24933791930826
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",5.45559,7.117411690799145
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.95193,8.047250069858762
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",8.85867,9.037130038475283
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",11.2884,10.085490596667924
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",14.3845,11.190960662983926
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",18.3298,12.352481155903007
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",23.3572,13.569247929402948
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",29.7635,14.840733376373308
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",37.9269,16.166655506898394
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",48.3293,17.54694352977593
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",61.5848,18.981710138932357
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",78.476,20.471214914089927
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",100.0,22.015809278981735
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,1.98989
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.44933,2.56091
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.10057,3.1619
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.04443,3.85463
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.4124,4.72828
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.39505,5.8791
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",9.26856,7.2166
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",13.4332,8.79419
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",19.4693,10.7506
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",28.2175,12.734
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",40.8966,14.6346
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",59.2729,16.8705
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",85.9062,19.4405
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",124.507,22.1258
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",180.452,25.0215
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",261.536,28.3557
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",379.053,32.4591
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",549.374,37.6409
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",796.227,44.6396
+"(d) undrained, isotropic",CSR 0.175,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1154.0,88.807
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.0,1.8357446172717147
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1.44933,2.4118207445775823
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",2.10057,3.105661419114284
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",3.04443,3.9193181358538
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",4.4124,4.851304256177258
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",6.39505,5.898051470759569
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",9.26856,7.055353527455168
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",13.4332,8.319438170026686
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",19.4693,9.687604159469245
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",28.2175,11.158301689239607
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",40.8966,12.731279283208906
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",59.2729,14.407328530677802
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",85.9062,16.188105835304043
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",124.507,18.075966546982684
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",180.452,20.073701315713848
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",261.536,22.18447118343255
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",379.053,24.411496193569064
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",549.374,26.75803174443493
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",796.227,29.227158262765442
+"(d) undrained, isotropic",,"Number of cycles, $N$","Accumulated excess pore pressure, $u^{acc}$: kPa",1154.0,31.82159107305489

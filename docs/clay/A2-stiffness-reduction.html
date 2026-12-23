@@ -2,26 +2,23 @@
 layout: default
 title: "A2 · Stiffness reduction"
 math: true
+walkthrough: clay
 ---
 {% raw %}<div class="notebook">
 <span class="markdown prose dark:prose-invert contents"><h1 id="a2-strain-dependent-stiffness-reduction">A2 · Strain-dependent stiffness reduction</h1>
 <span class="paragraph">Part A: non-linear elastic response. Use this notebook to fit \(a\), \(b\) and \(R_{G,min}\) to the tangent
 stiffness of the locally instrumented undrained triaxial tests.</span>
-<blockquote><p>This page shows the notebook at the example values. The sliders and other controls are available in the interactive notebook.</p></blockquote>
-
 <span class="paragraph">The tangent shear modulus falls from \(G_{max}\) with the deviatoric strain \(E_d\) reached since the last
 load reversal:</span>
 \[ \frac{G_{tan}}{G_{max}} = R_{G,min} + \frac{1 - R_{G,min}}{1 + (E_d / a)^b} \]<span class="paragraph">On load reversal, the strain is counted afresh and scaled (Masing rules).</span>
 <h3 id="calibrating-a-b-and-r_gmin">Calibrating \(a\), \(b\) and \(R_{G,min}\)</h3>
-<span class="paragraph">They are fitted to the normalised tangent stiffness reduction of the locally instrumented intact
-undrained triaxial tests. The upper and lower till are fitted together, so <strong>one set applies to both
-layers</strong>. Shearing direction (compression, extension) and sample size (38 and 100 mm) made no difference
-beyond the scatter. Each tangent modulus is normalised by \(G_{max}\)
+<span class="paragraph">They are fitted to the normalised tangent stiffness of the locally instrumented intact undrained
+triaxial tests. Both layers are fitted together, so <strong>one set applies to both layers</strong>. Shearing
+direction (compression, extension) and sample size (38 and 100 mm) made no difference beyond the scatter. Each tangent modulus is normalised by \(G_{max}\)
 (<a href="A1-very-small-strain-stiffness.html">A1</a>) at the current \(p'\). The data run from
 \(E_d\) = 0.002 % to 1 %.</span></span>
-<div style='display: flex;flex: 1;flex-direction: row;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'></div>
-<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/A2-stiffness-reduction_1.png" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/A2-stiffness-reduction_1.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><span class="paragraph">The figure shows the normalised tangent shear modulus against \(E_d\) for both layers. Adjust the sliders for \(a\), \(b\) and \(R_{G,min}\) to see the effect of each parameter. The example fit is shown.</span></span><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">stiffness_reduction</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">rgmin</span><span class="p">,</span> <span class="n">tan</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""G_tan/G_max against E_d: lab data (upper and lower till), example and slider curves."""</span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/A2-stiffness-reduction_1.png" width="768" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/A2-stiffness-reduction_1.csv">Plotted data (CSV)</a></figcaption></figure><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">stiffness_reduction</span><span class="p">(</span><span class="n">tan</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""G_tan/G_max against E_d: lab data (upper and lower till) and the curve with the values of Tantivangphaisal et al. (2026)."""</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">curve</span><span class="p">(</span><span class="n">Ed</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">rgmin</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">rgmin</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">rgmin</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="p">(</span><span class="n">Ed</span> <span class="o">/</span> <span class="n">a</span><span class="p">)</span> <span class="o">**</span> <span class="n">b</span><span class="p">)</span>
 
@@ -31,8 +28,7 @@ beyond the scatter. Each tangent modulus is normalised by \(G_{max}\)
         <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="n">d</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">tan</span><span class="p">[</span><span class="n">tan</span><span class="o">.</span><span class="n">layer</span> <span class="o">==</span> <span class="n">layer</span><span class="p">]</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"TestID"</span><span class="p">)):</span>
             <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">Ed</span><span class="p">,</span> <span class="n">d</span><span class="o">.</span><span class="n">G_ratio</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">color</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">layer</span><span class="si">}</span><span class="s2"> till"</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="kc">None</span><span class="p">)</span>
     <span class="n">Ed</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">logspace</span><span class="p">(</span><span class="o">-</span><span class="mi">6</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="mi">200</span><span class="p">)</span>
-    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">Ed</span><span class="p">,</span> <span class="n">curve</span><span class="p">(</span><span class="n">Ed</span><span class="p">,</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"a"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"b"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"rgmin"</span><span class="p">]),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"example"</span><span class="p">)</span>
-    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">Ed</span><span class="p">,</span> <span class="n">curve</span><span class="p">(</span><span class="n">Ed</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">rgmin</span><span class="p">),</span> <span class="o">**</span><span class="n">SLIDER</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"sliders"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="mi">100</span> <span class="o">*</span> <span class="n">Ed</span><span class="p">,</span> <span class="n">curve</span><span class="p">(</span><span class="n">Ed</span><span class="p">,</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"a"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"b"</span><span class="p">],</span> <span class="n">ex</span><span class="p">[</span><span class="s2">"rgmin"</span><span class="p">]),</span> <span class="o">**</span><span class="n">EXAMPLE</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"Tantivangphaisal et al. (2026)"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="mf">1e-4</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
@@ -70,8 +66,8 @@ beyond the scatter. Each tangent modulus is normalised by \(G_{max}\)
 <tbody>
 <tr>
 <td>\(a\) (m/m)</td>
-<td>2.67e-05</td>
-<td>2.67e-05</td>
+<td>0.0000267</td>
+<td>0.0000267</td>
 </tr>
 <tr>
 <td>\(b\)</td>
@@ -84,6 +80,7 @@ beyond the scatter. Each tangent modulus is normalised by \(G_{max}\)
 <td>0.05</td>
 </tr>
 </tbody>
-</table></span>
-<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="A1-very-small-strain-stiffness.html">A1 · Very small strain stiffness</a> · Next: <a href="B1-compressibility.html">B1 · Compressibility</a></div></div></span>
+</table>
+<span class="paragraph">Values from Tantivangphaisal et al. (2026).</span></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="A1-very-small-strain-stiffness.html">A1 · Stiffness at very small strains</a> · Next: <a href="B1-compressibility.html">B1 · Compressibility</a></div></div></span>
 </div>{% endraw %}

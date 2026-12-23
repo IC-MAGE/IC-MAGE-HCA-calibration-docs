@@ -1,0 +1,390 @@
+---
+layout: default
+title: "C4 · Summary and export"
+math: true
+walkthrough: sand
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="c4-summary-and-export">C4 · Summary and export</h1>
+<span class="paragraph">Part C: high-cycle accumulation response. Use this notebook to review the calibrated parameter set for
+Dunkirk sand and export it in the IC-MAGE-M02-HCA input order.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="input-table-for-ic-mage-m02-hca">Input table for IC-MAGE-M02-HCA</h3>
+<span class="paragraph">The table lists the calibrated parameters in the input order of IC-MAGE-M02-HCA. The
+low-cycle part is IC MAGE model 02 (version 2.6,
+see <a href="../index.html#references">references</a>).</span>
+<ul>
+<li>All values are those of Tantivangphaisal et al. (2025).</li>
+<li>The low-cycle values come from <a href="A1-very-small-strain-stiffness.html">Part A</a> and
+  <a href="B1-critical-state-line.html">Part B</a>. They are summarised at the end of <a href="B4-single-element.html">B4</a>.</li>
+<li>The fill and the Dunkirk sand share one set. Only the initial void ratio differs
+  (<a href="0b-site-profile.html">site profile</a>).</li>
+<li>The HCA values come from <a href="C3-hca-calibration.html">C3</a>.</li>
+<li>\(p_{ref}\) = 100 kPa throughout the calibration.</li>
+<li>\(e_{ref}\) of the void ratio function is \(e_{max}\).</li>
+<li>Blank cells correspond to default values or numerical integration settings.</li>
+</ul></span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Input</th>
+      <th>Parameter</th>
+      <th>Unit</th>
+      <th>Fill</th>
+      <th>Dunkirk sand</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>P01</td>
+      <td>MaterialID</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P02</td>
+      <td>REF e_0</td>
+      <td>-</td>
+      <td>0.54</td>
+      <td>0.628</td>
+    </tr>
+    <tr>
+      <td>P03</td>
+      <td>REF p_ref</td>
+      <td>kPa</td>
+      <td>100</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>P04</td>
+      <td>VSS G_ref</td>
+      <td>kPa</td>
+      <td>94,400</td>
+      <td>94,400</td>
+    </tr>
+    <tr>
+      <td>P05</td>
+      <td>VSS m_G</td>
+      <td>-</td>
+      <td>0.515</td>
+      <td>0.515</td>
+    </tr>
+    <tr>
+      <td>P06</td>
+      <td>VSS ν or K_ref</td>
+      <td>- or kPa</td>
+      <td>0.18</td>
+      <td>0.18</td>
+    </tr>
+    <tr>
+      <td>P07</td>
+      <td>NLE a</td>
+      <td>m/m</td>
+      <td>0.0000925</td>
+      <td>0.0000925</td>
+    </tr>
+    <tr>
+      <td>P08</td>
+      <td>NLE b</td>
+      <td>-</td>
+      <td>0.765</td>
+      <td>0.765</td>
+    </tr>
+    <tr>
+      <td>P09</td>
+      <td>NLE RG_min</td>
+      <td>-</td>
+      <td>0.104</td>
+      <td>0.104</td>
+    </tr>
+    <tr>
+      <td>P10</td>
+      <td>CSL e_CS,ref</td>
+      <td>-</td>
+      <td>0.91</td>
+      <td>0.91</td>
+    </tr>
+    <tr>
+      <td>P11</td>
+      <td>CSL λ</td>
+      <td>-</td>
+      <td>0.135</td>
+      <td>0.135</td>
+    </tr>
+    <tr>
+      <td>P12</td>
+      <td>CSL ξ</td>
+      <td>-</td>
+      <td>0.179</td>
+      <td>0.179</td>
+    </tr>
+    <tr>
+      <td>P13</td>
+      <td>STR φ_CS</td>
+      <td>deg</td>
+      <td>33.9</td>
+      <td>33.9</td>
+    </tr>
+    <tr>
+      <td>P14</td>
+      <td>STR c</td>
+      <td>kPa</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P15</td>
+      <td>STR k1</td>
+      <td>-</td>
+      <td>2.34</td>
+      <td>2.34</td>
+    </tr>
+    <tr>
+      <td>P16</td>
+      <td>DIL l1</td>
+      <td>-</td>
+      <td>3.91</td>
+      <td>3.91</td>
+    </tr>
+    <tr>
+      <td>P17</td>
+      <td>STR m1</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P18</td>
+      <td>DIL n1</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P19</td>
+      <td>HCA mag C_ampl</td>
+      <td>-</td>
+      <td>1.52</td>
+      <td>1.52</td>
+    </tr>
+    <tr>
+      <td>P20</td>
+      <td>HCA mag C_e</td>
+      <td>-</td>
+      <td>0.168</td>
+      <td>0.168</td>
+    </tr>
+    <tr>
+      <td>P21</td>
+      <td>HCA mag e_ref</td>
+      <td>-</td>
+      <td>0.91</td>
+      <td>0.91</td>
+    </tr>
+    <tr>
+      <td>P22</td>
+      <td>HCA mag C_p</td>
+      <td>-</td>
+      <td>0.222</td>
+      <td>0.222</td>
+    </tr>
+    <tr>
+      <td>P23</td>
+      <td>HCA mag C_Y</td>
+      <td>-</td>
+      <td>1.49</td>
+      <td>1.49</td>
+    </tr>
+    <tr>
+      <td>P24</td>
+      <td>HCA mag C_N1</td>
+      <td>-</td>
+      <td>0.000229</td>
+      <td>0.000229</td>
+    </tr>
+    <tr>
+      <td>P25</td>
+      <td>HCA mag C_N2</td>
+      <td>-</td>
+      <td>0.167</td>
+      <td>0.167</td>
+    </tr>
+    <tr>
+      <td>P26</td>
+      <td>HCA mag φ_mag</td>
+      <td>deg</td>
+      <td>33.9</td>
+      <td>33.9</td>
+    </tr>
+    <tr>
+      <td>P27</td>
+      <td>HCA dir φ_dir</td>
+      <td>deg</td>
+      <td>26.8</td>
+      <td>26.8</td>
+    </tr>
+    <tr>
+      <td>P28</td>
+      <td>HCA stiffness K_ref,HCA</td>
+      <td>kPa</td>
+      <td>91,200</td>
+      <td>91,200</td>
+    </tr>
+    <tr>
+      <td>P29</td>
+      <td>HCA stiffness ν_HCA</td>
+      <td>-</td>
+      <td>0.32</td>
+      <td>0.32</td>
+    </tr>
+    <tr>
+      <td>P30</td>
+      <td>Option a_Gmax</td>
+      <td>-</td>
+      <td>2.17</td>
+      <td>2.17</td>
+    </tr>
+    <tr>
+      <td>P31</td>
+      <td>Option G_min</td>
+      <td>kPa</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P32</td>
+      <td>Option φ_min</td>
+      <td>deg</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P33</td>
+      <td>Option φ_max</td>
+      <td>deg</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P34</td>
+      <td>Option ψ_min</td>
+      <td>deg</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P35</td>
+      <td>Option ψ_max</td>
+      <td>deg</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P36</td>
+      <td>Option E_tol</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P37</td>
+      <td>Option U_tol,M</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P38</td>
+      <td>Option HCA ε_ref</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P39</td>
+      <td>Option HCA ε_limit</td>
+      <td>-</td>
+      <td>0.001</td>
+      <td>0.001</td>
+    </tr>
+    <tr>
+      <td>P40</td>
+      <td>Option NLE RevMode</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P41</td>
+      <td>Option VSS a_Kmax</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P42</td>
+      <td>Option VSS m_K</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P43</td>
+      <td>Option K_min</td>
+      <td>kPa</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P44</td>
+      <td>Option NLE r</td>
+      <td>m/m</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P45</td>
+      <td>Option NLE s</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P46</td>
+      <td>Option NLE RK_min</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P47</td>
+      <td>K_0,input</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P48</td>
+      <td>SettingsFile</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P49</td>
+      <td>OutputControl</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>P50</td>
+      <td>EnergyCalc</td>
+      <td>-</td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table></div>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="C3b-staged-calibration.html">C3b · Stage-by-stage calibration</a> · Next: <a href="glossary.html">Glossary</a></div></div></span>
+</div>{% endraw %}

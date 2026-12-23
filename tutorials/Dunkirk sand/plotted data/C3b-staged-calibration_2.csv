@@ -1,0 +1,54 @@
+panel,series,x_label,y_label,x,y
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",100.0,0.05916978144906252
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",100.0,0.07476552938374886
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",100.0,0.1019844148465337
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",400.0,0.030491215101535962
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",400.0,0.02471214460343616
+(a) $N$ = 1000,isotropic,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",400.0,0.027349340489188103
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",100.0,0.07968397143172361
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",115.78947368421052,0.0751813800812366
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",131.57894736842104,0.07093321039805885
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",147.36842105263156,0.0669250861308813
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",163.1578947368421,0.06314344336723339
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",178.94736842105263,0.059575484631782076
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",194.73684210526315,0.05620913557833443
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",210.5263157894737,0.053033004128984984
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",226.31578947368422,0.05003634192213062
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",242.10526315789474,0.04720900793888863
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",257.89473684210526,0.04454143418482638
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",273.6842105263158,0.0420245933108656
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",289.4736842105263,0.0396499680637873
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",305.2631578947368,0.03740952246295447
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",321.0526315789474,0.03529567460571163
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",336.8421052631579,0.0333012710094319
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",352.63157894736844,0.031419562403382215
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",368.42105263157896,0.02964418088848406
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",384.2105263157895,0.027969118387675754
+(a) $N$ = 1000,stage 2,"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",400.0,0.02638870631395023
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",100.0,0.06397563392161001
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",115.78947368421052,0.06177196738148171
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",131.57894736842104,0.05964420702504252
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",147.36842105263156,0.0575897382331487
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",163.1578947368421,0.05560603644826854
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",178.94736842105263,0.0536906640722738
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",194.73684210526315,0.05184126747108791
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",210.5263157894737,0.05005557408251033
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",226.31578947368422,0.04833138962366307
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",242.10526315789474,0.04666659539462779
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",257.89473684210526,0.04505914567496022
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",273.6842105263158,0.043507065209882775
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",289.4736842105263,0.042008446783066165
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",305.2631578947368,0.040561448873017575
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",321.0526315789474,0.03916429339019553
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",336.8421052631579,0.03781526349207068
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",352.63157894736844,0.03651270147344779
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",368.42105263157896,0.035255006729456334
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",384.2105263157895,0.03404063378870681
+(a) $N$ = 1000,Tantivangphaisal et al. (2025),"Mean effective stress, $p'$: kPa","Normalised strain, $\|\varepsilon^{acc}\|/f_{ampl}$: %",400.0,0.03286809041419566
+(b),fitted at each $N$,"Number of cycles, $N$",$C_p$,100.0,0.39959063541389533
+(b),fitted at each $N$,"Number of cycles, $N$",$C_p$,1000.0,0.34290689733951296
+(b),fitted at each $N$,"Number of cycles, $N$",$C_p$,5000.0,0.3626347940611694
+(b),mean,"Number of cycles, $N$",$C_p$,0.0,0.36837744227152586
+(b),mean,"Number of cycles, $N$",$C_p$,1.0,0.36837744227152586
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_p$,0.0,0.222
+(b),Tantivangphaisal et al. (2025),"Number of cycles, $N$",$C_p$,1.0,0.222

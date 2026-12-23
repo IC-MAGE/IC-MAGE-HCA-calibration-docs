@@ -5,197 +5,132 @@ panel,series,x_label,y_label,x,y
 (a),$q_{av}$ = -25 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.35275030361389653
 (a),$q_{av}$ = -25 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.49582162981084715
 (a),$q_{av}$ = -25 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",150.0,0.766411172817189
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.010919993278015013
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.057670218041595715
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",50.0,0.17597451706542297
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.35275030361389653
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.49582162981084715
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",150.0,0.766411172817189
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.011247785398334783
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.05084667524353588
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",50.0,0.17936325234147113
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.3345456920495767
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.4901502468916133
 (a),$q_{av}$ = 50 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",150.0,0.7733333951087074
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.011247785398334783
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.05084667524353588
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",50.0,0.17936325234147113
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.3345456920495767
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.4901502468916133
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",150.0,0.7733333951087074
 (a),$q_{av}$ = 125 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.008661548941548348
 (a),$q_{av}$ = 125 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.0433521137191816
 (a),$q_{av}$ = 125 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",50.0,0.14897216497882892
 (a),$q_{av}$ = 125 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.2918470180675928
 (a),$q_{av}$ = 125 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.41466805147173014
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.008661548941548348
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.0433521137191816
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",50.0,0.14897216497882892
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",75.0,0.2918470180675928
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",100.0,0.41466805147173014
 (a),$q_{av}$ = 200 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.006002403097535047
 (a),$q_{av}$ = 200 kPa,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.03876977872611061
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",10.0,0.006002403097535047
-(a),,"Cyclic deviatoric stress amplitude, $q_{ampl}$: kPa","Strain amplitude, $\varepsilon^{ampl}$: %",25.0,0.03876977872611061
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.011177271105877575,0.010919993278015013
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.03838899566374976,0.057670218041595715
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.1266575387707268,0.17597451706542297
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.3383840009280701,0.35275030361389653
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.6351356486486411,0.49582162981084715
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.3937337188758017,0.766411172817189
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.009280164442361414,0.011247785398334783
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.031164788277952094,0.05084667524353588
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.09741962332840448,0.17936325234147113
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.32501226658933596,0.3345456920495767
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.4035624621632158,0.4901502468916133
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.400199501510165,0.7733333951087074
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.008576153562910954,0.008661548941548348
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.026554417811268296,0.0433521137191816
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.11483629865918711,0.14897216497882892
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.2417767352103727,0.2918470180675928
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.8335263182642638,0.41466805147173014
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.006214783023880659,0.006002403097535047
-(b),example,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.017277387160670406,0.03876977872611061
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.011177271105877575,0.010919993278015013
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.03838899566374976,0.057670218041595715
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.1266575387707268,0.17597451706542297
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.3383840009280701,0.35275030361389653
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.6351356486486411,0.49582162981084715
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.3937337188758017,0.766411172817189
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.009280164442361414,0.011247785398334783
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.031164788277952094,0.05084667524353588
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.09741962332840448,0.17936325234147113
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.32501226658933596,0.3345456920495767
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.4035624621632158,0.4901502468916133
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.400199501510165,0.7733333951087074
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.008576153562910954,0.008661548941548348
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.026554417811268296,0.0433521137191816
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.11483629865918711,0.14897216497882892
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.2417767352103727,0.2918470180675928
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.8335263182642638,0.41466805147173014
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.006214783023880659,0.006002403097535047
-(b),sliders,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.017277387160670406,0.03876977872611061
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.011177271105877575,0.010919993278015013
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.03838899566374976,0.057670218041595715
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.1266575387707268,0.17597451706542297
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.3383840009280701,0.35275030361389653
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.6351356486486411,0.49582162981084715
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.3937337188758017,0.766411172817189
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.009280164442361414,0.011247785398334783
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.031164788277952094,0.05084667524353588
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.09741962332840448,0.17936325234147113
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.32501226658933596,0.3345456920495767
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.4035624621632158,0.4901502468916133
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.400199501510165,0.7733333951087074
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.008576153562910954,0.008661548941548348
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.026554417811268296,0.0433521137191816
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.11483629865918711,0.14897216497882892
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.2417767352103727,0.2918470180675928
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.8335263182642638,0.41466805147173014
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.006214783023880659,0.006002403097535047
+(b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.017277387160670406,0.03876977872611061
 (b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",0.0005,0.0005
 (b),,"Measured strain amplitude, cycle 1: %","Modelled strain amplitude, $\varepsilon^{ampl}$: %",1.0,1.0
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0,50.0
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.3405904612212939e-06,50.00232032376361
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.483013680480547e-05,50.02552356139975
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00015558906913514328,50.257555937761154
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.000629780102119073,50.95178133023533
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0022035383622494467,52.74380513853429
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004220233656945884,54.46293180379714
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006693226664317782,56.12797080985681
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00985488058741163,57.86075503033905
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013952243455699382,59.71842320117855
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01944198293829468,61.79724718015727
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.027331685358034857,64.29724718015727
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03661445557465311,66.79724718015727
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.04723819525404208,69.29724718015727
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.05870420974719574,71.71293334324895
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07028888457802371,73.94767265110565
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.08237597762016237,76.1189009732305
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09516940812393361,78.28210580599279
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.10878744622701644,80.46660539591022
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.12332122449118964,82.69195280772217
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13885204507724902,84.97310732910086
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15545797273850806,87.32256219463753
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.1732169884944036,89.75140908680369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.19206700510102037,92.25140908680369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21144277848296517,94.75140908680369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2312966012472983,97.25140908680369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25158617656506965,99.75140908680369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536243640032943,99.99708616056083
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536074627226451,99.96794776616876
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2534335106578397,99.6765638222481
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25285058373807606,98.77738650644255
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25137965054108496,96.84175596567802
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24889002113933967,94.1990158395242
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24580872213850447,91.55627571337037
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24202518802160555,88.87087273945369
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23741821620531497,86.11878615057917
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23174691510021156,83.232095853236
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.22465099082805334,80.1294785337951
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21548127711507026,76.67064363347937
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.20271368417795954,72.52411627956096
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.18476086407920117,67.52411627956096
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.16865743486022558,63.574897422574665
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15093269460977918,59.62567856558837
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13326233116126876,55.991428793877695
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.11515122418682712,52.50413320558682
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09629524005202358,49.0733728225854
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07653083749823608,45.6523984418344
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.055744558606288935,42.211561724101614
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03384363710637003,38.72940096134357
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010744807716025168,35.18899349089816
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.013630937701905824,31.57614970109008
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.03936128999965042,27.878387876996577
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.06652622919605883,24.08405900207591
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.09520533147276802,20.18249389768173
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1254802926187338,16.163468092089552
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1574354673654241,12.0170137206377
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.19115830402134387,7.733279368585663
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.22673970680328207,3.3024228752953277
-(c),example,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.253689841070424,7.105427357601002e-15
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0,50.0
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.3405904612212939e-06,50.00232032376361
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.483013680480547e-05,50.02552356139975
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00015558906913514328,50.257555937761154
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.000629780102119073,50.95178133023533
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0022035383622494467,52.74380513853429
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004220233656945884,54.46293180379714
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006693226664317782,56.12797080985681
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00985488058741163,57.86075503033905
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013952243455699382,59.71842320117855
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01944198293829468,61.79724718015727
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.027331685358034857,64.29724718015727
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03661445557465311,66.79724718015727
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.04723819525404208,69.29724718015727
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.05870420974719574,71.71293334324895
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07028888457802371,73.94767265110565
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.08237597762016237,76.1189009732305
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09516940812393361,78.28210580599279
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.10878744622701644,80.46660539591022
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.12332122449118964,82.69195280772217
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13885204507724902,84.97310732910086
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15545797273850806,87.32256219463753
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.1732169884944036,89.75140908680369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.19206700510102037,92.25140908680369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21144277848296517,94.75140908680369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2312966012472983,97.25140908680369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25158617656506965,99.75140908680369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536243640032943,99.99708616056083
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536074627226451,99.96794776616876
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2534335106578397,99.6765638222481
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25285058373807606,98.77738650644255
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25137965054108496,96.84175596567802
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24889002113933967,94.1990158395242
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24580872213850447,91.55627571337037
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24202518802160555,88.87087273945369
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23741821620531497,86.11878615057917
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23174691510021156,83.232095853236
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.22465099082805334,80.1294785337951
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21548127711507026,76.67064363347937
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.20271368417795954,72.52411627956096
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.18476086407920117,67.52411627956096
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.16865743486022558,63.574897422574665
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15093269460977918,59.62567856558837
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13326233116126876,55.991428793877695
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.11515122418682712,52.50413320558682
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09629524005202358,49.0733728225854
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07653083749823608,45.6523984418344
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.055744558606288935,42.211561724101614
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03384363710637003,38.72940096134357
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010744807716025168,35.18899349089816
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.013630937701905824,31.57614970109008
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.03936128999965042,27.878387876996577
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.06652622919605883,24.08405900207591
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.09520533147276802,20.18249389768173
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1254802926187338,16.163468092089552
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1574354673654241,12.0170137206377
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.19115830402134387,7.733279368585663
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.22673970680328207,3.3024228752953277
-(c),sliders,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.253689841070424,7.105427357601002e-15
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0,50.0
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.3405904612212939e-06,50.00232032376361
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",1.483013680480547e-05,50.02552356139975
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00015558906913514328,50.257555937761154
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.000629780102119073,50.95178133023533
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0022035383622494467,52.74380513853429
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.004220233656945884,54.46293180379714
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.006693226664317782,56.12797080985681
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.00985488058741163,57.86075503033905
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.013952243455699382,59.71842320117855
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.01944198293829468,61.79724718015727
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.027331685358034857,64.29724718015727
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03661445557465311,66.79724718015727
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.04723819525404208,69.29724718015727
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.05870420974719574,71.71293334324895
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07028888457802371,73.94767265110565
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.08237597762016237,76.1189009732305
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09516940812393361,78.28210580599279
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.10878744622701644,80.46660539591022
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.12332122449118964,82.69195280772217
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13885204507724902,84.97310732910086
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15545797273850806,87.32256219463753
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.1732169884944036,89.75140908680369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.19206700510102037,92.25140908680369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21144277848296517,94.75140908680369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2312966012472983,97.25140908680369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25158617656506965,99.75140908680369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25362604703488856,100.00000000000003
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536243640032943,99.99708616056083
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2536074627226451,99.96794776616876
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2534335106578397,99.6765638222481
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25285058373807606,98.77738650644255
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.25137965054108496,96.84175596567802
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24889002113933967,94.1990158395242
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24580872213850447,91.55627571337037
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24202518802160555,88.87087273945369
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23741821620531497,86.11878615057917
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.23174691510021156,83.232095853236
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.22465099082805334,80.1294785337951
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.21548127711507026,76.67064363347937
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.20271368417795954,72.52411627956096
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.18476086407920117,67.52411627956096
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.16865743486022558,63.574897422574665
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.15093269460977918,59.62567856558837
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.13326233116126876,55.991428793877695
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.11515122418682712,52.50413320558682
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.09629524005202358,49.0733728225854
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.07653083749823608,45.6523984418344
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.055744558606288935,42.211561724101614
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.03384363710637003,38.72940096134357
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.010744807716025168,35.18899349089816
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.013630937701905824,31.57614970109008
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.03936128999965042,27.878387876996577
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.06652622919605883,24.08405900207591
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.09520533147276802,20.18249389768173
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1254802926187338,16.163468092089552
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1574354673654241,12.0170137206377
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.19115830402134387,7.733279368585663
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.22673970680328207,3.3024228752953277
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.253689841070424,7.105427357601002e-15
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.253689841070424,7.105427357601002e-15
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.25368947982538953,0.0006256890314821772
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.25368586319740366,0.006882579346232895
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.2536494093401134,0.06945148249374007
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.25335666903148285,0.5500759076295931
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.2525722956434119,1.708859394029968
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.25039169426232727,4.350064375369977
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.24730552202446907,7.280649663520963
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.24384001219694665,9.946937145628418
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.23962030962459696,12.660964334650725
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.2344511148970611,15.480280470359148
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.22803787186766172,18.475600042562995
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.21989057332869524,21.753947540349003
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.20900980510269712,25.53115687325611
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.19222722605532588,30.507244816797858
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.17578610244011067,34.74325687161684
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.1596838391287319,38.48363489996621
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.14217445636803763,42.222240087606245
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.12434372375756803,45.76553207853637
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.10588599232787035,49.21692292811356
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.08659174341440028,52.63832984165509
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.06632858110990673,56.066167761030705
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.044995452148944834,59.52533751537558
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",-0.02250524154550878,63.03472662261468
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.0012227266185515949,66.60972811290648
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.026266476606608365,70.26357293920128
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.05270475375846498,74.00827894410214
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.08061721005400045,77.85496046177734
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.1100844028271906,81.81403633987307
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.1411892979185608,85.89558252709709
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.17401774883955562,90.10949346608957
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.2086588909934548,94.46560413589968
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.24520547882143218,98.97378498017895
+(c),,"Shear strain, $E_d$: %","Deviatoric stress, $q$: kPa",0.253617903834743,100.00000000000001

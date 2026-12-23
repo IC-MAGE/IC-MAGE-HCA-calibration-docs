@@ -1,0 +1,362 @@
+---
+layout: default
+title: "Glossary"
+math: true
+walkthrough: clay
+---
+{% raw %}<div class="notebook">
+<span class="markdown prose dark:prose-invert contents"><h1 id="glossary">Glossary</h1>
+<span class="paragraph">The symbols used in this walkthrough, with the pages where each one appears.</span>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Definition</th>
+<th>Pages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(u_0\)</td>
+<td>in-situ pore water pressure</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(K_0\)</td>
+<td>coefficient of earth pressure at rest</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(p'\)</td>
+<td>mean effective stress</td>
+<td><a href="index.html">Overview</a>, <a href="A1-very-small-strain-stiffness.html">A1</a>, <a href="A2-stiffness-reduction.html">A2</a>, <a href="B1-compressibility.html">B1</a>, <a href="B2-strength.html">B2</a>, <a href="B3-single-element.html">B3</a>, <a href="C1-strain-amplitude.html">C1</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(p'_0\)</td>
+<td>initial (in-situ) mean effective stress</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="A1-very-small-strain-stiffness.html">A1</a>, <a href="B1-compressibility.html">B1</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(p'_{0,MCC}\)</td>
+<td>size of the Modified Cam Clay yield surface (isotropic preconsolidation pressure)</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B1-compressibility.html">B1</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(q\)</td>
+<td>deviatoric stress</td>
+<td><a href="index.html">Overview</a>, <a href="C1-strain-amplitude.html">C1</a></td>
+</tr>
+<tr>
+<td>\(OCR_p\)</td>
+<td>isotropic overconsolidation ratio, \(p'_{0,MCC}/p'_0\)</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B1-compressibility.html">B1</a>, <a href="B3-single-element.html">B3</a>, <a href="C2-cyclic-data.html">C2</a>, <a href="C4-summary.html">C4</a></td>
+</tr>
+<tr>
+<td>\(G_{ref}\)</td>
+<td>reference shear modulus at \(p_{ref}\) = 100 kPa</td>
+<td><a href="index.html">Overview</a>, <a href="A1-very-small-strain-stiffness.html">A1</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(m_G\)</td>
+<td>exponent of the mean effective stress dependency of \(G_{max}\)</td>
+<td><a href="index.html">Overview</a>, <a href="A1-very-small-strain-stiffness.html">A1</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(E_d\)</td>
+<td>deviatoric (shear) strain</td>
+<td><a href="index.html">Overview</a>, <a href="A2-stiffness-reduction.html">A2</a>, <a href="C1-strain-amplitude.html">C1</a></td>
+</tr>
+<tr>
+<td>\(a\)</td>
+<td>strain at which the stiffness has fallen halfway between 1 and \(R_{G,min}\)</td>
+<td><a href="index.html">Overview</a>, <a href="A2-stiffness-reduction.html">A2</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(b\)</td>
+<td>slope of the stiffness reduction curve in log strain</td>
+<td><a href="index.html">Overview</a>, <a href="A2-stiffness-reduction.html">A2</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(R_{G,min}\)</td>
+<td>minimum stiffness reduction factor at large strains</td>
+<td><a href="index.html">Overview</a>, <a href="A2-stiffness-reduction.html">A2</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(e\)</td>
+<td>void ratio</td>
+<td><a href="index.html">Overview</a>, <a href="B1-compressibility.html">B1</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(\nu_1\)</td>
+<td>specific volume on the normal compression line at \(p'\) = 1 kPa</td>
+<td><a href="index.html">Overview</a>, <a href="B1-compressibility.html">B1</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(\lambda\)</td>
+<td>slope of the normal compression line in \(e\)–\(\ln p'\)</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B1-compressibility.html">B1</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(\kappa\)</td>
+<td>slope of the unloading-reloading line in \(e\)–\(\ln p'\)</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B1-compressibility.html">B1</a>, <a href="B3-single-element.html">B3</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(\phi'_{cs,c}\)</td>
+<td>critical state friction angle in triaxial compression</td>
+<td><a href="index.html">Overview</a>, <a href="0b-site-profile.html">0b</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(\phi'_{cs,e}\)</td>
+<td>critical state friction angle in triaxial extension</td>
+<td><a href="index.html">Overview</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(n_{VE}\)</td>
+<td>van Eekelen shape factor of the deviatoric section</td>
+<td><a href="index.html">Overview</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(\alpha_{HV}\)</td>
+<td>Hvorslev surface parameter (stress ratio intercept)</td>
+<td><a href="index.html">Overview</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(n_{HV}\)</td>
+<td>Hvorslev surface parameter (curvature)</td>
+<td><a href="index.html">Overview</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(\beta_{HV}\)</td>
+<td>direction of the dry side plastic flow at zero mean effective stress</td>
+<td><a href="index.html">Overview</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(m_{HV}\)</td>
+<td>change of the dry side plastic flow direction with \(p'\)</td>
+<td><a href="index.html">Overview</a>, <a href="B3-single-element.html">B3</a></td>
+</tr>
+<tr>
+<td>\(N\)</td>
+<td>number of load cycles</td>
+<td><a href="index.html">Overview</a>, <a href="C1-strain-amplitude.html">C1</a>, <a href="C2-cyclic-data.html">C2</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\varepsilon^{ampl}\)</td>
+<td>strain amplitude of a load cycle</td>
+<td><a href="index.html">Overview</a>, <a href="C1-strain-amplitude.html">C1</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\omega\)</td>
+<td>accumulation direction, the ratio of volumetric to deviatoric accumulation</td>
+<td><a href="index.html">Overview</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(s_{u,TXC}\)</td>
+<td>undrained shear strength in triaxial compression</td>
+<td><a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(\gamma\)</td>
+<td>bulk unit weight</td>
+<td><a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(\sigma'_{v0}\)</td>
+<td>in-situ vertical effective stress</td>
+<td><a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(OCR_\sigma\)</td>
+<td>vertical overconsolidation ratio, \(\sigma'_{v,max}/\sigma'_{v0}\)</td>
+<td><a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(K_{0,NC}\)</td>
+<td>coefficient of earth pressure at rest of the normally consolidated soil</td>
+<td><a href="0b-site-profile.html">0b</a></td>
+</tr>
+<tr>
+<td>\(M_c\)</td>
+<td>critical state stress ratio in triaxial compression</td>
+<td><a href="0b-site-profile.html">0b</a>, <a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(G_{max}\)</td>
+<td>shear modulus at very small strains</td>
+<td><a href="A1-very-small-strain-stiffness.html">A1</a>, <a href="A2-stiffness-reduction.html">A2</a></td>
+</tr>
+<tr>
+<td>\(G_{vh}\)</td>
+<td>shear modulus in the vertical plane (vertically propagating, horizontally polarised wave)</td>
+<td><a href="A1-very-small-strain-stiffness.html">A1</a></td>
+</tr>
+<tr>
+<td>\(G_{hh}\)</td>
+<td>shear modulus in the horizontal plane (horizontally propagating and polarised wave)</td>
+<td><a href="A1-very-small-strain-stiffness.html">A1</a></td>
+</tr>
+<tr>
+<td>\(G_{tan}\)</td>
+<td>tangent shear modulus</td>
+<td><a href="A2-stiffness-reduction.html">A2</a></td>
+</tr>
+<tr>
+<td>\(K\)</td>
+<td>bulk modulus</td>
+<td><a href="B1-compressibility.html">B1</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(M_e\)</td>
+<td>critical state stress ratio in triaxial extension</td>
+<td><a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(J\)</td>
+<td>deviatoric stress invariant, \(q/\sqrt{3}\)</td>
+<td><a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(g(\theta)\)</td>
+<td>Lode angle dependency of the strength</td>
+<td><a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(\eta\)</td>
+<td>stress ratio, \(q/p'\)</td>
+<td><a href="B2-strength.html">B2</a>, <a href="C2-cyclic-data.html">C2</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(p'_{cs}\)</td>
+<td>mean effective stress at critical state</td>
+<td><a href="B2-strength.html">B2</a></td>
+</tr>
+<tr>
+<td>\(q_{av}\)</td>
+<td>average deviatoric stress of a cyclic test</td>
+<td><a href="C1-strain-amplitude.html">C1</a>, <a href="C2-cyclic-data.html">C2</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(q_{ampl}\)</td>
+<td>deviatoric stress amplitude of a cyclic test</td>
+<td><a href="C1-strain-amplitude.html">C1</a>, <a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(\varepsilon_{vol}\)</td>
+<td>volumetric strain</td>
+<td><a href="C1-strain-amplitude.html">C1</a></td>
+</tr>
+<tr>
+<td>\(\varepsilon_{axial}\)</td>
+<td>axial strain</td>
+<td><a href="C1-strain-amplitude.html">C1</a></td>
+</tr>
+<tr>
+<td>\(\varepsilon_{radial}\)</td>
+<td>radial strain</td>
+<td><a href="C1-strain-amplitude.html">C1</a></td>
+</tr>
+<tr>
+<td>\(E_d^{acc}\)</td>
+<td>accumulated deviatoric strain</td>
+<td><a href="C2-cyclic-data.html">C2</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\varepsilon_{vol}^{acc}\)</td>
+<td>accumulated volumetric strain</td>
+<td><a href="C2-cyclic-data.html">C2</a></td>
+</tr>
+<tr>
+<td>\(u^{acc}\)</td>
+<td>accumulated excess pore pressure</td>
+<td><a href="C2-cyclic-data.html">C2</a>, <a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\lVert\varepsilon^{acc}\rVert\)</td>
+<td>norm of the accumulated strain</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(m\)</td>
+<td>flow direction of the accumulated strain</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(f_{ampl}\)</td>
+<td>strain amplitude function</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_{ampl}\)</td>
+<td>strain amplitude exponent</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_{N1}\)</td>
+<td>cyclic rate parameter (magnitude)</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_{N2}\)</td>
+<td>cyclic rate parameter (exponent)</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(f_p\)</td>
+<td>mean effective stress function</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_p\)</td>
+<td>mean effective stress parameter</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(f_Y\)</td>
+<td>average stress ratio function</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_Y\)</td>
+<td>average stress ratio parameter</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(f_{OCR}\)</td>
+<td>overconsolidation function</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(C_{OCR}\)</td>
+<td>overconsolidation parameter</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\phi_c^{dir}\)</td>
+<td>friction angle in compression of the accumulation direction</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\phi_e^{dir}\)</td>
+<td>friction angle in extension of the accumulation direction</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(\alpha_{HV}^{dir}\)</td>
+<td>Hvorslev parameter of the accumulation direction</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(n_{HV}^{dir}\)</td>
+<td>Hvorslev exponent of the accumulation direction</td>
+<td><a href="C3-hca-calibration.html">C3</a></td>
+</tr>
+<tr>
+<td>\(OCR_{max}\)</td>
+<td>cap on \(OCR_p\) in \(f_{OCR}\)</td>
+<td><a href="C4-summary.html">C4</a></td>
+</tr>
+</tbody>
+</table></span>
+<span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div><a href="index.html">Overview</a> · Previous: <a href="C4-summary.html">C4 · Summary and export</a></div></div></span>
+</div>{% endraw %}

@@ -36,5 +36,20 @@ summary { cursor:pointer; color:#0000CD }
 .stat { font-weight:700 }
 .walkthrough-footer { border-top:1px solid #d8e3f4; margin-top:2.5rem; padding-top:.8rem; font-size:.95rem }
 .notebook div[style*="display: flex"] { display:block !important }
+/* walkthrough pages: right-hand page list */
+.with-aside { max-width:82rem; margin:auto; padding:0 5% }
+.with-aside main { max-width:none; padding:1.5rem 0 4rem; margin:0 }
+aside { border-top:1px solid #d8e3f4; padding:1rem 0 2rem; font-size:.95rem }
+aside ul { margin:0; padding-left:0; list-style:none }
+aside li { margin-block:.25em }
+aside a[aria-current] { color:#161A1D; font-weight:700; text-decoration:none }
+.aside-title { font-weight:700; color:#002147; margin:0 0 .5rem }
+.aside-links { padding-left:0 !important; margin-top:1rem !important; padding-top:.8rem; border-top:1px solid #d8e3f4 }
+@media (min-width:62rem) {
+  .with-aside { display:grid; grid-template-columns:minmax(0,1fr) 14rem; gap:2.5rem }
+  aside { border-top:0; padding:1.5rem 0 0 }
+  aside > * { position:relative }
+  aside { position:sticky; top:0; align-self:start; max-height:100vh; overflow-y:auto }
+}
 @media print { nav,.skip {display:none} main {padding:0} h2,h3 {break-after:avoid} img,table,blockquote {break-inside:avoid} pre {white-space:pre-wrap} }
 @media (max-width:44rem) { nav a:first-child { flex-basis:100% } }

@@ -2,14 +2,17 @@
 layout: default
 title: "Clay walkthrough"
 math: true
+walkthrough: clay
 ---
 {% raw %}<div class="notebook">
 <span class="markdown prose dark:prose-invert contents"><h1 id="ic-mage-m06-hca-hca-clay-model-calibration-walkthrough-using-cowden-till-in-situ-and-laboratory-test-data">IC-MAGE-M06-HCA (HCA-clay model) calibration walkthrough using Cowden till in-situ and laboratory test data</h1>
-<span class="paragraph">This walkthrough takes you through calibrating the High-Cycle Accumulation (HCA) model for clay on
-Cowden till. The in-situ profiles with depth are presented first. They are followed by three calibration
-parts. Each part is accompanied by illustrative notebooks.</span>
-<span class="paragraph">Parts A and B present the low-cycle model calibration (the soil's response to monotonic, stage-wise
-loading). Part C fits the high-cycle accumulation to undrained cyclic triaxial test data, using the
+<span class="paragraph">This walkthrough takes you through an example calibration of the IC-MAGE-M06-HCA model using Cowden till
+in-situ and laboratory test data. The constitutive model is an elasto-plastic base model coupled with a
+modified version of the High-Cycle Accumulation (HCA) framework for clays. The in-situ profiles with depth
+are presented first. They are followed by three calibration parts (A, B and C). Each part is accompanied
+by illustrative notebooks. The parameter values shown are those of Tantivangphaisal et al. (2026).</span>
+<span class="paragraph"><a href="A1-very-small-strain-stiffness.html">Part A</a> and <a href="B1-compressibility.html">Part B</a> present the low-cycle model calibration (the soil's response to monotonic, stage-wise
+loading). <a href="C1-strain-amplitude.html">Part C</a> fits the high-cycle accumulation to undrained cyclic triaxial test data, using the
 calibrated low-cycle model response as a required input.</span>
 <table>
 <thead>
@@ -48,25 +51,31 @@ calibrated low-cycle model response as a required input.</span>
 <tr>
 <td></td>
 <td><a href="B2-strength.html">clay_B2_strength</a></td>
-<td>\(\phi'_{cs,c}\), \(\phi'_{cs,e}\), \(\alpha_{HV}\), \(n_{HV}\), \(\beta_{HV}\), \(m_{HV}\)</td>
+<td>\(\phi'_{cs,c}\), \(\phi'_{cs,e}\), \(n_{VE}\), \(\alpha_{HV}\), \(n_{HV}\)</td>
 <td>undrained TXC/TXE tests, large strain</td>
+</tr>
+<tr>
+<td></td>
+<td><a href="B3-single-element.html">clay_B3_single_element</a></td>
+<td>\(\beta_{HV}\), \(m_{HV}\)</td>
+<td>undrained TXC tests, single element simulations</td>
 </tr>
 <tr>
 <td>C. High-cycle accumulation response</td>
 <td><a href="C1-strain-amplitude.html">clay_C1_strain_amplitude</a></td>
-<td>\(\varepsilon^{ampl}\) from Part A</td>
-<td>undrained cyclic triaxial tests, first regular cycle</td>
+<td>calculation of \(\varepsilon^{ampl}\) using the model parameters calibrated in <a href="A1-very-small-strain-stiffness.html">Part A</a> (no additional parameters are calibrated here)</td>
+<td></td>
 </tr>
 <tr>
 <td></td>
 <td><a href="C2-cyclic-data.html">clay_C2_cyclic_data</a></td>
-<td>(look at the data)</td>
-<td>undrained cyclic triaxial tests, \(N\) up to 3500</td>
+<td><em>inspect test data only</em></td>
+<td>undrained cyclic triaxial tests</td>
 </tr>
 <tr>
 <td></td>
 <td><a href="C3-hca-calibration.html">clay_C3_hca_calibration</a></td>
-<td>10 HCA parameters (magnitude, and direction \(\omega\))</td>
+<td>10 HCA parameters governing the magnitude of strain and pore pressure accumulation, including the accumulation direction \(\omega\)</td>
 <td>undrained cyclic triaxial tests</td>
 </tr>
 <tr>
@@ -77,124 +86,26 @@ calibrated low-cycle model response as a required input.</span>
 </tr>
 </tbody>
 </table>
-<span class="paragraph">Part C uses Part A for the strain amplitude of each cycle, and Part B for the state (\(e\), \(OCR\)) and the
+<span class="paragraph"><a href="C1-strain-amplitude.html">Part C</a> uses <a href="A1-very-small-strain-stiffness.html">Part A</a> for the strain amplitude of each cycle, and <a href="B1-compressibility.html">Part B</a> for the state (\(e\), \(OCR\)) and the
 strength that shapes the stress-ratio and direction functions.</span>
-<h3 id="sources">Sources</h3>
-<ul>
-<li>Ushev, E. (2018). Laboratory investigation of the mechanical properties of Cowden till under static
-  and cyclic conditions. PhD thesis, Imperial College London. (Monotonic, cyclic and oedometer tests;
-  local strain and bender element measurements.)</li>
-<li>Zdravkovic, L., Jardine, R. J., Taborda, D. M. G., et al. (2020). Ground characterisation for PISA pile
-  testing and analysis. Géotechnique 70(11), 945–960. doi:10.1680/jgeot.18.PISA.001. (In-situ profiles
-  and SCPT data.)</li>
-<li>Ushev, E. &amp; Jardine, R. (2022). The mechanical behaviour of Bolders Bank till. Canadian Geotechnical
-  Journal 59(12), 2163–2183. doi:10.1139/cgj-2021-0436. (Laboratory element tests on intact Cowden till.)</li>
-</ul></span>
-<span class="markdown prose dark:prose-invert contents"><h3 id="low-cycle-parameters">Low-cycle parameters</h3>
-<span class="paragraph">Parts A and B show how each value is calibrated against the processed lab data.</span>
-<h4 id="summary-of-calibrated-model-parameters-for-cowden-till">Summary of calibrated model parameters for Cowden till</h4>
-<table>
-<thead>
-<tr>
-<th>Parameter</th>
-<th>Upper till (above 3 m)</th>
-<th>Lower till (below 3 m)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>\(G_{ref}\) (kPa)</td>
-<td>113,000</td>
-<td>113,000</td>
-</tr>
-<tr>
-<td>\(m_G\)</td>
-<td>0.4</td>
-<td>0.4</td>
-</tr>
-<tr>
-<td>\(a\) (m/m)</td>
-<td>2.67e-05</td>
-<td>2.67e-05</td>
-</tr>
-<tr>
-<td>\(b\)</td>
-<td>0.84</td>
-<td>0.84</td>
-</tr>
-<tr>
-<td>\(R_{G,min}\)</td>
-<td>0.05</td>
-<td>0.05</td>
-</tr>
-<tr>
-<td>\(\nu_1\)</td>
-<td><strong>2.283</strong></td>
-<td><strong>1.808</strong></td>
-</tr>
-<tr>
-<td>\(\lambda\)</td>
-<td><strong>0.107</strong></td>
-<td><strong>0.067</strong></td>
-</tr>
-<tr>
-<td>\(\kappa\)</td>
-<td><strong>0.041</strong></td>
-<td><strong>0.023</strong></td>
-</tr>
-<tr>
-<td>\(\phi'_{cs,c}\) (°)</td>
-<td><strong>26.5</strong></td>
-<td><strong>25.1</strong></td>
-</tr>
-<tr>
-<td>\(\phi'_{cs,e}\) (°)</td>
-<td><strong>26.8</strong></td>
-<td><strong>25.4</strong></td>
-</tr>
-<tr>
-<td>\(n_{VE}\)</td>
-<td><strong>-0.5</strong></td>
-<td><strong>-0.1</strong></td>
-</tr>
-<tr>
-<td>\(\alpha_{HV}\)</td>
-<td><strong>0.31</strong></td>
-<td><strong>0</strong></td>
-</tr>
-<tr>
-<td>\(n_{HV}\)</td>
-<td><strong>0.26</strong></td>
-<td><strong>0.22</strong></td>
-</tr>
-<tr>
-<td>\(\beta_{HV}\)</td>
-<td><strong>0.4</strong></td>
-<td><strong>0.1</strong></td>
-</tr>
-<tr>
-<td>\(m_{HV}\)</td>
-<td>1</td>
-<td>1</td>
-</tr>
-</tbody>
-</table>
-<span class="paragraph">Values in bold differ between the upper and lower till.</span>
-<h3 id="consistent-initial-state">Consistent initial state</h3>
+<span class="paragraph">The <a href="../index.html#references">references</a>, the <a href="../index.html#number-of-cycles-and-start-of-accumulation">definition of the number of cycles \(N\)</a> and a short
+description of the <a href="../index.html#high-cycle-accumulation-framework">high-cycle accumulation framework</a> are on the home page.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="consistent-site-specific-initial-state">Consistent site-specific initial state</h3>
 <span class="paragraph">The model's initial state for each test (\(e_0\), \(OCR\)) is derived directly from the profiles of \(K_0\)
 and \(s_u\) with depth at the Cowden till site (<a href="0b-site-profile.html">site profile</a>). This is a
-deliberate choice to keep things consistent. The same definition is used from the site profile, through
-the element-level calibration of the static and cyclic accumulation response, to the global pile response
-in the boundary value problem.</span>
-<h3 id="conventions">Conventions</h3>
+deliberate modelling choice to keep the model calibration consistent. It results in a more explainable
+response, which maps well from element-level simulations to boundary value problems.</span>
+<span class="paragraph">The same definition of state (here described by the initial stress state and the stress history, i.e.
+\(OCR_p\)) is taken from the site-specific profile with depth, through to the element-level calibration of
+the static and cyclic accumulation response, to the global pile response in the boundary value problem.</span></span>
+<span class="markdown prose dark:prose-invert contents"><h3 id="conventions">Conventions</h3>
 <ul>
-<li>Strains are fractions (m/m) in all files and code. They are shown in % on plots only.</li>
-<li>Effective stresses are marked with a prime, in kPa, compression positive.</li>
+<li>Strains are fractions (m/m) in all files and code. They are shown in % on illustrative figures.</li>
+<li>Effective stresses are marked with a prime, in kPa, and a compression positive sign convention is used.</li>
 <li>In triaxial conditions \(p' = (\sigma'_{axial} + 2\sigma'_{radial})/3\) and
-  \(q = \sigma_{axial} - \sigma_{radial}\). The subscripts stay axial and radial because the axial stress
-  becomes the minor principal stress in extension.</li>
-<li>In every plot, red dashed lines use the example values. Where sliders are provided, black lines show
-  the model response with the slider values.</li>
+  \(q = \sigma_{axial} - \sigma_{radial}\). The subscripts used are axial and radial instead of \(\sigma_1\)
+  and \(\sigma_3\), because the axial stress becomes the minor principal stress in extension.</li>
+<li>In every plot, red dashed lines show the model with the parameter values from Tantivangphaisal et al. (2026).</li>
 </ul></span>
 <span class="markdown prose dark:prose-invert contents"><div class="walkthrough-footer"><div>Next: <a href="0b-site-profile.html">0b · Site profile</a></div></div></span>
 </div>{% endraw %}

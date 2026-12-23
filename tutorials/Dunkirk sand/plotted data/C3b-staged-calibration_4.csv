@@ -1,0 +1,1001 @@
+panel,series,x_label,y_label,x,y
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0007102549693607067
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.57383,0.0009166432865372622
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.47693,0.0011907203013304594
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3.89825,0.0015763721429793577
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.13517,0.0020761472511802563
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9.65568,0.002665808280387645
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",15.1964,0.0034841728744758535
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",23.9164,0.005077543228627732
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",37.6403,0.00888426937848765
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",59.2392,0.01088986176978998
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",93.2322,0.012043331431728425
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",146.731,0.013124811592298509
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",230.929,0.013986553860745446
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",363.442,0.013742462876920327
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",571.995,0.014170849794050228
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",900.22,0.0146961040054272
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1416.79,0.015671874276178114
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2229.78,0.01748170679596246
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3509.28,0.020178208929560622
+(a),isotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5523.0,0.023565940659658238
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.010803304396330937
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63005,0.016164616105054375
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65706,0.022688846857835974
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33114,0.030760145881668595
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05997,0.039695536073787736
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5081,0.048249180854865646
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7587,0.05863381296832912
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5777,0.07311970898997297
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8431,0.08654817826770436
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2467,0.10130959732525344
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.436,0.11640784701387524
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.877,0.13159870744743574
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.891,0.1467452568963697
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.599,0.1618665791156134
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.994,0.17714150404617032
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1524.09,0.19343254393315862
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2484.34,0.21614155347441485
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4049.59,0.2394120889438404
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6601.03,0.26485032516935547
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10760.0,0.2947107606102267
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.08510229320419829
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61725,0.11127907579776622
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61549,0.14253696749804357
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.22989,0.17642420930848748
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.84078,0.21089356615240779
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0632,0.24785116059671447
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.892,0.29201381259939285
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.9358,0.3345431700466075
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",46.7963,0.38201123004544424
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",75.6811,0.43973601459436246
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",122.395,0.49764733718216553
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",197.943,0.5516522625584285
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",320.123,0.6117434065777361
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",517.718,0.6713354052616571
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",837.278,0.7374655231655466
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1354.09,0.8140610360076408
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2189.89,0.8995272430259317
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3541.59,0.986791626496952
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5727.63,1.0722933870360916
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9263.0,1.1567594225585545
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0006474409257205119
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.0010109211606440106
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.001461874382304387
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.0020973947943715423
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.0029292882886369914
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.004065783423591325
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.005503450996232576
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.007232959747443182
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.009198449344285336
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.01135818631047155
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.013649045233350574
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.01604808113124432
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.018611745026550663
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.02169196907747965
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.027112110446409984
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.03146512881998632
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,0.03599752791519162
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,0.03946087744684601
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,0.042584951366454946
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,0.045746580469582646
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.015542356331780905
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.60411,0.025058486060813814
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.57316,0.036337223588215985
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.12763,0.04988528627887186
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.62116,0.06215926124382701
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.6211,0.0773457064443679
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.0373,0.09531023868878587
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",27.3297,0.11518384941674041
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",43.8398,0.1338704860465268
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",70.3237,0.15344704493230993
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",112.807,0.17029019931591285
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",180.954,0.19097543014937376
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",290.27,0.2088032594229434
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",465.625,0.2264810194825017
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",746.912,0.24985131870937427
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1198.13,0.2679396015616206
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1921.93,0.290887264037118
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3082.98,0.31700900049525416
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4945.43,0.3483246334793163
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7933.0,0.38737634159152434
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.1415809883388303
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61815,0.17758716376144235
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.61842,0.22055177256447822
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.237,0.25423532870157917
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.85611,0.2884564256605031
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.0942,0.31655864254484245
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.9521,0.36612423641231406
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.0493,0.4178035070135641
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",47.0062,0.48879798618584064
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",76.0632,0.5672285600443616
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",123.082,0.6492327635627559
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",199.165,0.7074541631920992
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",322.28,0.7795057475490479
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",521.497,0.8460497757542599
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",843.862,0.9191295114211779
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1365.5,0.9933869098107411
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2209.58,1.0611054743527306
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3575.44,1.1337343177648955
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5785.61,1.205661727103143
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",9362.0,1.2483613306973669
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0020449196662889555
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.003128927473902519
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.004455021873118058
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.006252574820523569
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.008970121645078176
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.012395941183211275
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.013363630077066447
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.017052890575843735
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.020325230003326738
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.02586182517082144
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.03226550096906963
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.03889657067351439
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.046428714604685464
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.05616949560124547
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.06650713664204266
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.07639527442167283
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.08673574947948222
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.09840393688720808
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.11044043967781064
+(a),$K_0$,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.12228355580903603
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.019738417029319586
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.028472555927740898
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.038860981360914364
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.050864899320798816
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.06277879172442181
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.07112863286503075
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.08679757977167336
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.0983984076433828
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.11431438807894365
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.12986431060469744
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.1444674090940006
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.16010551264214273
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.17759848747726803
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.19534387653497953
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.2145164561154536
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.2360741773126263
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.26097669496815223
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.2875686891524064
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,0.31903074272761445
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,0.3558125027658528
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.08476315335142112
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.61067,0.12923991331859727
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.59426,0.18056792489171528
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.17851,0.22920287830252772
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.7302,0.26162745206555316
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10.8401,0.28861454975607753
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",17.4599,0.3177565012680045
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",28.1222,0.348470559608704
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",45.2956,0.3849128342537827
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",72.9563,0.4205215712663026
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",117.509,0.46067023086641923
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",189.268,0.4957722978525558
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",304.848,0.5320920372563659
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",491.011,0.5688076996616108
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",790.857,0.6078373080788149
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1273.81,0.6496713186860978
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2051.69,0.6921941153472292
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3304.6,0.7357447984568652
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",5322.62,0.7839932819918377
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",8573.0,0.8405267580115063
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.10741281171853839
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62523,0.1613520942333902
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64136,0.2250032162212801
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29281,0.2883178436941014
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97679,0.3291545283466617
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3389,0.3610753925878639
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4282,0.39677888004770784
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.95,0.43929363746957456
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6756,0.4781007276010081
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.1088,0.5258300835078128
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.57,0.575917720484735
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.955,0.6224030028272143
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.599,0.6699259854217728
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.925,0.7241119842064025
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",897.004,0.778275279011439
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.83,0.8334609150556092
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2369.31,0.9021567355132919
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3850.67,0.9636528505848636
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6258.2,1.0358468421708555
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10171.0,1.1310190249860226
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.0011374723198610153
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62684,0.0017703443943217188
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64662,0.0027861925241154818
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.30564,0.004052159914635197
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.00459,0.006216249021603247
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3954,0.009862084773445893
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.5385,0.01477370880988025
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.1592,0.022274327270133957
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.0643,0.03170007871598744
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.82,0.046095055358894334
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",129.855,0.06134614674519772
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",211.253,0.07666610875497726
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",343.676,0.09128150687578143
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",559.107,0.10831884549944822
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",909.579,0.12667821106272906
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1479.74,0.1465955772979981
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2407.31,0.16783623560483993
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3916.32,0.19144078125794758
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6371.23,0.21839250538068683
+(a),anisotropic,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10365.0,0.2491828211694244
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.20511037746560593
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.63023,0.30144388268520783
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65766,0.42091237361633044
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.3326,0.5688728451262197
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.06314,0.7362258312481299
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5146,0.9028927437078744
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7714,1.0807061173570731
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.6017,1.2411548252314588
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8879,1.4089202769466176
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.3289,1.5895048909671003
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.585,1.7730879386192329
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",216.144,1.9479931417387828
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",352.366,2.129343460004828
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",574.438,2.30443741146771
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",936.467,2.474078293405849
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1526.66,2.636675624723868
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2488.81,2.7980813223699084
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4057.33,2.971771946674464
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6614.4,3.1448135016377896
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10783.0,3.317178329994233
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.02175358244446954
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62995,0.033966850031219166
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.65675,0.04824319828290132
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.33037,0.06758578077135259
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",7.05831,0.08749434243197289
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.5047,0.11053641942590686
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.7521,0.13762132256606655
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",30.5651,0.16284855204555346
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",49.8197,0.19187432462769305
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",81.2038,0.2201233889113861
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",132.358,0.25160442622398355
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",215.738,0.28268563772590216
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",351.643,0.31405381071694277
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",573.161,0.34508084742322825
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",934.226,0.377372573711975
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1522.74,0.41093194627882124
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2482.0,0.44885608239055863
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4045.55,0.4939903328627326
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6594.05,0.5485930397407536
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10748.0,0.6049481848896923
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.0,0.071258291533477
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1.62517,0.09551797412701968
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2.64117,0.12528345755114678
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",4.29234,0.16202136475416856
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6.97578,0.20155795408103677
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",11.3368,0.2451558173929661
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",18.4242,0.29145465887900984
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",29.9424,0.3450501016480505
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",48.6615,0.399551311721974
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",79.083,0.4546994125523512
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",128.523,0.5113936831400051
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",208.872,0.5685884212745631
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",339.451,0.6211492054659653
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",551.665,0.6699559483106582
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",896.549,0.7192367854165507
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",1457.04,0.7789748174256554
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",2367.94,0.8441593089529962
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",3848.3,0.9173452233136297
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",6254.12,0.9966925195114088
+(a),,"Number of cycles, $N$","Accumulated strain, $\|\varepsilon^{acc}\|$: %",10164.0,1.0837809965049827
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.002817350825770367
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.57383,0.0036360262605231843
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.47693,0.004723200778495673
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3.89825,0.0062529564034473
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.13517,0.008235401968110706
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",9.65568,0.010574395793183616
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",15.1964,0.013820582394328993
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",23.9164,0.02014096518175024
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",37.6403,0.03524101167835251
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",59.2392,0.043196545428268125
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",93.2322,0.047771985016516826
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",146.731,0.05206186562964212
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",230.929,0.055480117379144794
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",363.442,0.05451188770880292
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",571.995,0.056211159501031956
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",900.22,0.05829467239428809
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1416.79,0.06216523620116535
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2229.78,0.06934425410893161
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3509.28,0.08004040245073386
+(b),isotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5523.0,0.09347843414218383
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.004504862218476913
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.63005,0.006740471775707265
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.65706,0.009461006118219435
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.33114,0.012826651359025752
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7.05997,0.016552613361679073
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.5081,0.020119391616824495
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.7587,0.024449671977767738
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",30.5777,0.030490135459556818
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",49.8431,0.03608966331529095
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",81.2467,0.04224501695190998
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",132.436,0.04854082535387474
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",215.877,0.05487525144452011
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",351.891,0.06119120032919362
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",573.599,0.06749662972929657
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",934.994,0.07386610981476996
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1524.09,0.0806592989534115
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2484.34,0.09012871269465358
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4049.59,0.09983227673340685
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6601.03,0.11043974876908634
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10760.0,0.12289123051114806
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.01134694260055203
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.61725,0.014837171105248681
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.61549,0.019004879043344775
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.22989,0.02352316607459442
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.84078,0.02811906823962109
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.0632,0.03304673454595442
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",17.892,0.0389350726681735
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",28.9358,0.04460563875543492
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",46.7963,0.05093469678532816
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",75.6811,0.058631314493786044
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",122.395,0.06635280387538402
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",197.943,0.07355344166455843
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",320.123,0.08156557313970593
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",517.718,0.08951115207840915
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",837.278,0.09832847795495972
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1354.09,0.10854118615535653
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2189.89,0.11993665047024298
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3541.59,0.13157187101526796
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5727.63,0.14297207578714008
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",9263.0,0.15423418425312313
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.002086192880998339
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.61815,0.00325740379516342
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.61842,0.004710471346684343
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.237,0.006758253787851741
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.85611,0.00943879222238776
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.0942,0.013100822170822736
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",17.9521,0.017733294009004093
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.0493,0.023306140427979835
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",47.0062,0.029639367509732863
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",76.0632,0.036598501084232335
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",123.082,0.04398013759564561
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",199.165,0.05171034341461772
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",322.28,0.05997101578670889
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",521.497,0.06989615525758298
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",843.862,0.08736100786214057
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1365.5,0.10138736236190246
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2209.58,0.11599171984168029
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3575.44,0.1271513714026403
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5785.61,0.13721780451164983
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",9362.0,0.14740524843939043
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.004445845924179789
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.60411,0.0071679072169888785
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.57316,0.010394157355364708
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.12763,0.014269541371018851
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.62116,0.017780476290188727
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10.6211,0.022124514868145338
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",17.0373,0.0272632171828857
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",27.3297,0.03294800585762125
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",43.8398,0.03829326403622107
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",70.3237,0.043893081893559546
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",112.807,0.048711017325496195
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",180.954,0.05462796757605853
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",290.27,0.0597275664027051
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",465.625,0.06478423836619046
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",746.912,0.07146924463851467
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1198.13,0.07664334545549524
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1921.93,0.08320745771159697
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3082.98,0.09067950461914566
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4945.43,0.09963725055504456
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7933.0,0.11080787833095691
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.012377305311393883
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.61815,0.015525040268821417
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.61842,0.019281095986324326
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.237,0.022225782721273686
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.85611,0.025217462396073972
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.0942,0.02767421681194267
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",17.9521,0.032007344412168584
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.0493,0.03652525404118607
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",47.0062,0.042731739491306785
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",76.0632,0.04958830384916768
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",123.082,0.05675728236580141
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",199.165,0.06184711856008243
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",322.28,0.06814601835036604
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",521.497,0.07396343609415801
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",843.862,0.08035221901648577
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1365.5,0.08684395567040597
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2209.58,0.09276405383061677
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3575.44,0.09911341881155918
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5785.61,0.10540146296270261
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",9362.0,0.1091343513721011
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.0027096376338292547
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62523,0.004146011100863732
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.64136,0.005903163398511439
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.29281,0.008285025725616867
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.97679,0.011885933511334181
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.3389,0.016425343885375403
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.4282,0.017707588018411224
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.95,0.0225960730055149
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",48.6756,0.02693211329577357
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.1088,0.03426842428951848
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",128.57,0.042753667609254364
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",208.955,0.0515402210958839
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",339.599,0.06152075040262091
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",551.925,0.07442785243028474
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",897.004,0.08812582877181784
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1457.83,0.10122818711765849
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2369.31,0.11492991869675802
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3850.67,0.13039094645239752
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6258.2,0.14634001353741177
+(b),$K_0$,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10171.0,0.16203283203781546
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.0029403033830452314
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62523,0.004241371149161854
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.64136,0.005788867202178726
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.29281,0.00757701265147276
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.97679,0.009351747580194506
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.3389,0.010595569013147024
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.4282,0.012929669945857205
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.95,0.014657769690970785
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",48.6756,0.017028669598985063
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.1088,0.019345040245154415
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",128.57,0.02152036868346135
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",208.955,0.02384987508200961
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",339.599,0.026455689571127084
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",551.925,0.0290991045624275
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",897.004,0.03195511882732193
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1457.83,0.03516643209893021
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2369.31,0.03887599790656937
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3850.67,0.04283723402523785
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6258.2,0.0475239311614531
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10171.0,0.05300307030995442
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.007569337724393255
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.61067,0.01154110616111678
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.59426,0.01612469040682939
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.17851,0.020467784935773066
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.7302,0.02336329483220527
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10.8401,0.02577323887680525
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",17.4599,0.02837561106589948
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",28.1222,0.031118372174651625
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",45.2956,0.034372662197228634
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",72.9563,0.037552517425943364
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",117.509,0.04113778710597812
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",189.268,0.044272396772288836
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",304.848,0.047515744414979896
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",491.011,0.05079444792625563
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",790.857,0.054279786492363674
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1273.81,0.05801555778132865
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2051.69,0.061812837568447486
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3304.6,0.06570190747147674
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5322.62,0.07001049029462757
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",8573.0,0.07505892178646499
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.004812669318309057
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62523,0.007229438099030105
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.64136,0.01008134930930331
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.29281,0.012918183762879247
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.97679,0.014747885975719837
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.3389,0.016178111676822385
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.4282,0.017777819159621358
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.95,0.01968270802107043
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",48.6756,0.02142147352790587
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.1088,0.02356000433331153
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",128.57,0.02580419876271619
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",208.955,0.02788698840859949
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",339.599,0.03001627258418442
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",551.925,0.032444095575319395
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",897.004,0.03487090130655544
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1457.83,0.03734351340144309
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2369.31,0.04042145412493033
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3850.67,0.043176809482126294
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6258.2,0.04641148701000448
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10171.0,0.050675710586902074
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.0008322565279998045
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62684,0.0012953112381338114
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.64662,0.002038578764486061
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.30564,0.0029648515243573944
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7.00459,0.0045482547026145115
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.3954,0.007215810256719656
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.5385,0.010809507523922356
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",30.1592,0.016297499247839416
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",49.0643,0.02319405667182462
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.82,0.03372645651336786
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",129.855,0.0448852514517128
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",211.253,0.056094437089659506
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",343.676,0.06678811313167661
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",559.107,0.07925385497146259
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",909.579,0.09268688676764933
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1479.74,0.10725986386821819
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2407.31,0.12280105658668573
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3916.32,0.14007183923981317
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6371.23,0.1597916583073579
+(b),anisotropic,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10365.0,0.18232006701402723
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.01581232479093794
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.63023,0.02323884650867642
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.65766,0.03244888553365411
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.3326,0.04385542215380638
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7.06314,0.05675696230984608
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.5146,0.06960561182373144
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.7714,0.08331356190921656
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",30.6017,0.0956828389421231
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",49.8879,0.10861617680633395
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",81.3289,0.12253776675424802
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",132.585,0.1366905112982072
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",216.144,0.1501742653311549
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",352.366,0.16415488478490986
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",574.438,0.17765318976425726
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",936.467,0.1907311078889841
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1526.66,0.20326602613499725
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2488.81,0.21570907921608806
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4057.33,0.2290991992021183
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6614.4,0.24243928127508832
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10783.0,0.2557271932870653
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.0021061883752571285
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62995,0.003288680605251019
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.65675,0.004670920923854717
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.33037,0.006543675560412769
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7.05831,0.008471228470133553
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.5047,0.010702169274035098
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.7521,0.013324537717687582
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",30.5651,0.015767045640475607
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",49.8197,0.018577329645485623
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",81.2038,0.021312412520137925
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",132.358,0.024360415992581406
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",215.738,0.027369708210144034
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",351.643,0.030406784125131116
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",573.161,0.0334108311227358
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",934.226,0.03653732574494155
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1522.74,0.03978655425990665
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2482.0,0.04345838049009694
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4045.55,0.04782829215467446
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6594.05,0.05311494260765757
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10748.0,0.05857126465951339
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.005429108481962621
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.62517,0.0072774330166091895
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.64117,0.009545239822666658
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.29234,0.012344269652223797
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.97578,0.015356528686830764
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",11.3368,0.018678212723993545
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",18.4242,0.02220568198557181
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",29.9424,0.02628907307831561
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",48.6615,0.03044147380982283
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.083,0.034643160596569196
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",128.523,0.0389626487389633
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",208.872,0.043320267077091426
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",339.451,0.04732482841488449
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",551.665,0.0510433725429121
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",896.549,0.054798037508519984
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1457.04,0.05934942723871045
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2367.94,0.06431577807631435
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3848.3,0.0698917504981179
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6254.12,0.07593715334931847
+(b),,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10164.0,0.08257235016574638
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10.0,0.017302692363319223
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",13.869188565300279,0.019854621546260033
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",19.235439145985602,0.022740496297486458
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",26.677993265203288,0.02611684193132466
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",37.000211913891526,0.02993940922813205
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",51.31629159898315,0.03357155177723464
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",71.17153246582319,0.037445220696963794
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",98.70914042498926,0.041280499731365834
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",136.90156816728805,0.04518827152419561
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",189.8713663797429,0.0489050927096457
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",263.3361783471869,0.05257405343960593
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",365.2259113562678,0.05622211506243356
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",506.53870335337245,0.06013762829537697
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",702.5280792430627,0.06443408181653244
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",974.3494403440249,0.06880143305578265
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1351.343611662607,0.07325858295126005
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1874.2039366662618,0.07812212671671549
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2599.3687807452498,0.08331253619043036
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3605.113577091053,0.08878435706461332
+(b),mean of all tests,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5000.0,0.09458640646565888
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.0,0.0046929627076037796
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.1689518164985782,0.005267787301641479
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.3664483492953254,0.0058917133592689625
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.5973122800602544,0.00656536684150956
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1.86718109129192,0.0072889697447325544
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.182644728397487,0.008062367738417824
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.5514065200312888,0.00888507255907918
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2.9824712862168905,0.009756315006352214
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3.486365227678085,0.010675103963821425
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.075392965871777,0.011640287028846195
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4.763938010401341,0.012650608953588686
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5.56881399094527,0.01370476499437851
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6.50967523045817,0.01480144725698467
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7.609496685459877,0.015939383063012215
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",8.895134973108235,0.01711736514973055
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10.3979841848149,0.018334274105916017
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",12.154742500762865,0.019589093835314625
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",14.208308325339223,0.020880921050353444
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",16.608827826277157,0.02220896986896795
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",19.414919457438806,0.023572572557359346
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",22.695105366946684,0.024971177368074447
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",26.52948464431896,0.026404344295945997
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",31.011689265747787,0.027871739436175137
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",36.25117049988533,0.02937312849391613
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",42.37587160604063,0.030908369871908828
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",49.5353520895917,0.03247740765632482
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",57.90443980602486,0.03408026473233156
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",67.68750009458535,0.035717036189305676
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",79.12342618981323,0.03738788311945626
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",92.49147277217335,0.03909302687069072
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",108.11807510766077,0.0408327437826154
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",126.38482029342984,0.04260736041148446
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",147.73776525985113,0.044417249233804516
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",172.69832906594343,0.046262824807567215
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",201.87602546790387,0.04814454036339368
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",235.98334667821936,0.05006288479417556
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",275.85316176291843,0.052018380010251
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",322.45905452963945,0.054011578627118216
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",376.93909753883594,0.056043061953675206
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",440.6236427773573,0.058113438250617246
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",515.0678076168122,0.06022334123065724
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",602.0894493336132,0.06237342877446559
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",703.8135554931554,0.06456438183851904
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",822.7241341700466,0.06679690353331347
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",961.7248711152964,0.06907171835256783
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1124.2100350620863,0.07138957153609359
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1314.1473626117568,0.07375122855090038
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1536.1749466718281,0.07615747467684822
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",1795.714494371641,0.07860911468473755
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2099.1037201085546,0.08110697259615343
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2453.751106639817,0.08365189151566108
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",2868.3168133420118,0.08624473352709053
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3352.9241492495566,0.08888637964666635
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",3919.406774847221,0.09157772982663748
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",4581.597669054491,0.09431970300386099
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",5355.666917706896,0.09711323718849592
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",6260.516572014822,0.09995928958858341
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",7318.2422190761745,0.10285883676683424
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",8554.672535565684,0.10581287482642439
+(b),stage 4,"Number of cycles, $N$","Normalised strain,
+$\|\varepsilon^{acc}\|/(f_{ampl} f_p f_Y)$: %",10000.0,0.10882241962301858

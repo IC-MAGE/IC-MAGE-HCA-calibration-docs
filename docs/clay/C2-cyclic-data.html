@@ -2,6 +2,7 @@
 layout: default
 title: "C2 · Cyclic triaxial data"
 math: true
+walkthrough: clay
 ---
 {% raw %}<div class="notebook">
 <span class="markdown prose dark:prose-invert contents"><h1 id="c2-cyclic-triaxial-data">C2 · Cyclic triaxial data</h1>
@@ -9,279 +10,288 @@ math: true
 data that the HCA parameters are fitted to.</span>
 <span class="paragraph">The HCA parameters are fitted to how strain and pore pressure accumulate with the number of cycles \(N\).
 The HCA strain has a deviatoric part, \(E_d^{acc}\), measured directly, and a volumetric part,
-\(\varepsilon_{vol}^{acc}\). Undrained, the total volume stays constant. The excess pore pressure then balances
-the accumulated volumetric strain through the bulk modulus (<a href="B1-compressibility.html">B1</a>):</span>
-\[ \frac{\partial u^{acc}}{\partial N} = K\,\frac{\partial \varepsilon_{vol}^{acc}}{\partial N}, \qquad K = \frac{(1+e)\,p'}{\kappa} \]<span class="paragraph">As \(u^{acc}\) develops, \(p'\) falls and the stress ratio \(\eta\) rises with \(N\).</span>
+\(\varepsilon_{vol}^{acc}\). In undrained conditions the total volume stays constant. The volumetric
+"accumulation" is therefore related only to the generation of excess pore pressure and to the bulk
+modulus used (<a href="B1-compressibility.html">B1</a>):</span>
+\[ \frac{\partial u^{acc}}{\partial N} = K\,\frac{\partial \varepsilon_{vol}^{acc}}{\partial N}, \qquad K = \frac{(1+e)\,p'}{\kappa} \]<span class="paragraph">The state of the sample, which is an input to the HCA equations for strain and pore pressure
+accumulation, evolves much more in undrained cyclic triaxial tests than in drained ones. As \(u^{acc}\)
+increases, \(p'\) falls, the stress ratio \(\eta\) rises with \(N\), and \(OCR_p\) increases. The opposite is
+also possible. In the calibration, \(OCR_p\) has a lower limit of 1.</span>
 <span class="paragraph">The tests were carried out on intact lower till samples taken at a depth of 3.4 m. There are four groups,
 separated by average deviatoric stress \(q_{av}\) (−25, 50, 125 and 200 kPa). Each group has increasing
 cyclic amplitude \(q_{ampl}\). Tests that failed early are left out of the calibration.</span></span>
-<details><summary>The cyclic tests</summary><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>TestID</th>
-      <th>depth_m</th>
-      <th>p0_kPa</th>
-      <th>e0</th>
-      <th>q_av_kPa</th>
-      <th>q_ampl_kPa</th>
-      <th>OCR_p</th>
-      <th>N_failure</th>
-      <th>N_end</th>
-      <th>used_in_calibration</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>qm-25qc10</td>
-      <td>3.4</td>
-      <td>68.2</td>
-      <td>0.418</td>
-      <td>-25</td>
-      <td>10</td>
-      <td>17.096774</td>
-      <td></td>
-      <td>2012.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm-25qc25</td>
-      <td>3.4</td>
-      <td>67.0</td>
-      <td>0.430</td>
-      <td>-25</td>
-      <td>25</td>
-      <td>17.402985</td>
-      <td></td>
-      <td>1694.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm-25qc50</td>
-      <td>3.4</td>
-      <td>75.9</td>
-      <td>0.431</td>
-      <td>-25</td>
-      <td>50</td>
-      <td>15.362319</td>
-      <td></td>
-      <td>1442.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm-25qc75</td>
-      <td>3.4</td>
-      <td>67.6</td>
-      <td>0.425</td>
-      <td>-25</td>
-      <td>75</td>
-      <td>17.248521</td>
-      <td></td>
-      <td>2211.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm-25qc100</td>
-      <td>3.4</td>
-      <td>76.2</td>
-      <td>0.433</td>
-      <td>-25</td>
-      <td>100</td>
-      <td>15.301837</td>
-      <td>237.0</td>
-      <td>236.5</td>
-      <td>False</td>
-    </tr>
-    <tr>
-      <td>qm-25qc150</td>
-      <td>3.4</td>
-      <td>93.1</td>
-      <td>0.411</td>
-      <td>-25</td>
-      <td>150</td>
-      <td>12.524168</td>
-      <td>71.0</td>
-      <td>70.5</td>
-      <td>False</td>
-    </tr>
-    <tr>
-      <td>qm50qc10</td>
-      <td>3.4</td>
-      <td>65.3</td>
-      <td>0.444</td>
-      <td>50</td>
-      <td>10</td>
-      <td>17.856049</td>
-      <td></td>
-      <td>2586.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm50qc25</td>
-      <td>3.4</td>
-      <td>79.6</td>
-      <td>0.406</td>
-      <td>50</td>
-      <td>25</td>
-      <td>14.648241</td>
-      <td></td>
-      <td>2011.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm50qc50</td>
-      <td>3.4</td>
-      <td>73.7</td>
-      <td>0.407</td>
-      <td>50</td>
-      <td>50</td>
-      <td>15.820896</td>
-      <td></td>
-      <td>2025.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm50qc75</td>
-      <td>3.4</td>
-      <td>74.0</td>
-      <td>0.451</td>
-      <td>50</td>
-      <td>75</td>
-      <td>15.756757</td>
-      <td></td>
-      <td>1191.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm50qc100</td>
-      <td>3.4</td>
-      <td>77.8</td>
-      <td>0.433</td>
-      <td>50</td>
-      <td>100</td>
-      <td>14.987147</td>
-      <td>780.0</td>
-      <td>778.5</td>
-      <td>False</td>
-    </tr>
-    <tr>
-      <td>qm50qc150</td>
-      <td>3.4</td>
-      <td>91.5</td>
-      <td>0.420</td>
-      <td>50</td>
-      <td>150</td>
-      <td>12.743169</td>
-      <td>52.0</td>
-      <td>50.5</td>
-      <td>False</td>
-    </tr>
-    <tr>
-      <td>qm125qc10</td>
-      <td>3.4</td>
-      <td>96.4</td>
-      <td>0.438</td>
-      <td>125</td>
-      <td>10</td>
-      <td>12.095436</td>
-      <td></td>
-      <td>3499.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm125qc25</td>
-      <td>3.4</td>
-      <td>98.9</td>
-      <td>0.415</td>
-      <td>125</td>
-      <td>25</td>
-      <td>11.789687</td>
-      <td></td>
-      <td>2003.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm125qc50</td>
-      <td>3.4</td>
-      <td>97.8</td>
-      <td>0.430</td>
-      <td>125</td>
-      <td>50</td>
-      <td>11.922290</td>
-      <td></td>
-      <td>2098.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm125qc75</td>
-      <td>3.4</td>
-      <td>93.1</td>
-      <td>0.411</td>
-      <td>125</td>
-      <td>75</td>
-      <td>12.524168</td>
-      <td></td>
-      <td>1974.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm125qc100</td>
-      <td>3.4</td>
-      <td>104.8</td>
-      <td>0.468</td>
-      <td>125</td>
-      <td>100</td>
-      <td>11.125954</td>
-      <td>8.0</td>
-      <td>6.5</td>
-      <td>False</td>
-    </tr>
-    <tr>
-      <td>qm200qc10</td>
-      <td>3.4</td>
-      <td>170.6</td>
-      <td>0.427</td>
-      <td>200</td>
-      <td>10</td>
-      <td>6.834701</td>
-      <td></td>
-      <td>2023.5</td>
-      <td>True</td>
-    </tr>
-    <tr>
-      <td>qm200qc25</td>
-      <td>3.4</td>
-      <td>115.1</td>
-      <td>0.427</td>
-      <td>200</td>
-      <td>25</td>
-      <td>10.130321</td>
-      <td></td>
-      <td>2001.5</td>
-      <td>True</td>
-    </tr>
-  </tbody>
-</table></details>
-<span class="markdown prose dark:prose-invert contents"><span class="paragraph">The processed data used for calibration have 20 points per test, equally spaced in \(\log N\).</span>
+<details><summary>Summary of test conditions – undrained cyclic triaxial tests</summary><span class="markdown prose dark:prose-invert contents"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Depth (m)</th>
+<th>\(p'_0\) (kPa)</th>
+<th>\(e_0\)</th>
+<th>\(q_{av}\) (kPa)</th>
+<th>\(q_{ampl}\) (kPa)</th>
+<th>\(OCR_p\)</th>
+<th>\(N\) at failure</th>
+<th>Cycles</th>
+<th>Used in calibration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>qm-25qc10</td>
+<td>3.4</td>
+<td>68.2</td>
+<td>0.418</td>
+<td>-25</td>
+<td>10</td>
+<td>17.1</td>
+<td></td>
+<td>2,012</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm-25qc25</td>
+<td>3.4</td>
+<td>67.0</td>
+<td>0.430</td>
+<td>-25</td>
+<td>25</td>
+<td>17.4</td>
+<td></td>
+<td>1,694</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm-25qc50</td>
+<td>3.4</td>
+<td>75.9</td>
+<td>0.431</td>
+<td>-25</td>
+<td>50</td>
+<td>15.4</td>
+<td></td>
+<td>1,442</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm-25qc75</td>
+<td>3.4</td>
+<td>67.6</td>
+<td>0.425</td>
+<td>-25</td>
+<td>75</td>
+<td>17.2</td>
+<td></td>
+<td>2,211</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm-25qc100</td>
+<td>3.4</td>
+<td>76.2</td>
+<td>0.433</td>
+<td>-25</td>
+<td>100</td>
+<td>15.3</td>
+<td>237</td>
+<td>236</td>
+<td>no</td>
+</tr>
+<tr>
+<td>qm-25qc150</td>
+<td>3.4</td>
+<td>93.1</td>
+<td>0.411</td>
+<td>-25</td>
+<td>150</td>
+<td>12.5</td>
+<td>71</td>
+<td>70</td>
+<td>no</td>
+</tr>
+<tr>
+<td>qm50qc10</td>
+<td>3.4</td>
+<td>65.3</td>
+<td>0.444</td>
+<td>50</td>
+<td>10</td>
+<td>17.9</td>
+<td></td>
+<td>2,586</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm50qc25</td>
+<td>3.4</td>
+<td>79.6</td>
+<td>0.406</td>
+<td>50</td>
+<td>25</td>
+<td>14.6</td>
+<td></td>
+<td>2,011</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm50qc50</td>
+<td>3.4</td>
+<td>73.7</td>
+<td>0.407</td>
+<td>50</td>
+<td>50</td>
+<td>15.8</td>
+<td></td>
+<td>2,025</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm50qc75</td>
+<td>3.4</td>
+<td>74.0</td>
+<td>0.451</td>
+<td>50</td>
+<td>75</td>
+<td>15.8</td>
+<td></td>
+<td>1,191</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm50qc100</td>
+<td>3.4</td>
+<td>77.8</td>
+<td>0.433</td>
+<td>50</td>
+<td>100</td>
+<td>15.0</td>
+<td>780</td>
+<td>778</td>
+<td>no</td>
+</tr>
+<tr>
+<td>qm50qc150</td>
+<td>3.4</td>
+<td>91.5</td>
+<td>0.420</td>
+<td>50</td>
+<td>150</td>
+<td>12.7</td>
+<td>52</td>
+<td>50</td>
+<td>no</td>
+</tr>
+<tr>
+<td>qm125qc10</td>
+<td>3.4</td>
+<td>96.4</td>
+<td>0.438</td>
+<td>125</td>
+<td>10</td>
+<td>12.1</td>
+<td></td>
+<td>3,499</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm125qc25</td>
+<td>3.4</td>
+<td>98.9</td>
+<td>0.415</td>
+<td>125</td>
+<td>25</td>
+<td>11.8</td>
+<td></td>
+<td>2,003</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm125qc50</td>
+<td>3.4</td>
+<td>97.8</td>
+<td>0.430</td>
+<td>125</td>
+<td>50</td>
+<td>11.9</td>
+<td></td>
+<td>2,098</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm125qc75</td>
+<td>3.4</td>
+<td>93.1</td>
+<td>0.411</td>
+<td>125</td>
+<td>75</td>
+<td>12.5</td>
+<td></td>
+<td>1,974</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm125qc100</td>
+<td>3.4</td>
+<td>104.8</td>
+<td>0.468</td>
+<td>125</td>
+<td>100</td>
+<td>11.1</td>
+<td>8</td>
+<td>6</td>
+<td>no</td>
+</tr>
+<tr>
+<td>qm200qc10</td>
+<td>3.4</td>
+<td>170.6</td>
+<td>0.427</td>
+<td>200</td>
+<td>10</td>
+<td>6.8</td>
+<td></td>
+<td>2,023</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>qm200qc25</td>
+<td>3.4</td>
+<td>115.1</td>
+<td>0.427</td>
+<td>200</td>
+<td>25</td>
+<td>10.1</td>
+<td></td>
+<td>2,001</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></span></details>
+<span class="markdown prose dark:prose-invert contents"><span class="paragraph">The processed data used for calibration have 20 points per test, equally spaced in \(\log N\), so that
+earlier and later cycles influence the calibration to the same extent. There is one figure for each
+\(q_{av}\) group. Subplots (a), (b) and (d) use the same axes in all four figures.</span>
+<span class="paragraph"><strong>Figure subplots:</strong></span>
 <span class="paragraph">(a) Accumulated shear strain against \(N\), as measured.<br>
 (b) Accumulated excess pore pressure against \(N\), as measured.<br>
 (c) Average stress ratio against mean effective stress, with \(p' = p'_0 - u^{acc}\).<br>
 (d) Norm of the accumulated strain against \(N\), with \(\varepsilon_{vol}^{acc} = \kappa/(1+e)\ln(p'_0/p')\).</span>
-<span class="paragraph">Panels (c) and (d) follow from the measurements alone. The ratio of the volumetric to the deviatoric part
+<span class="paragraph">Subplots (c) and (d) follow from the measurements alone. The ratio of the volumetric to the deviatoric part
 gives the accumulation direction \(\omega\) (<a href="C3-hca-calibration.html">C3</a>).</span></span>
-<div style='display: flex;flex: 1;flex-direction: row;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'></div>
-<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><figure><img src="figures/C2-cyclic-data_1.png" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/C2-cyclic-data_1.csv">Plotted data (CSV)</a></figcaption></figure><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">cyclic_data</span><span class="p">(</span><span class="n">acc</span><span class="p">,</span> <span class="n">info</span><span class="p">,</span> <span class="n">ds</span><span class="p">,</span> <span class="n">test_ids</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""(a) E_d^acc and (b) u^acc against N; (c) stress ratio against p'; (d) |eps^acc| against N."""</span>
-    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mf">8.5</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
+<div style='display: flex;flex: 1;flex-direction: column;justify-content: flex-start;align-items: normal;flex-wrap: nowrap;gap: 0.5rem'><span class="markdown prose dark:prose-invert contents"><h4 id="q_av-25-kpa">\(q_{av}\) = -25 kPa</h4></span><figure><img src="figures/C2-cyclic-data_1.png" width="1056" alt="Figure 1"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/C2-cyclic-data_1.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><h4 id="q_av-50-kpa">\(q_{av}\) = 50 kPa</h4></span><figure><img src="figures/C2-cyclic-data_2.png" width="1056" alt="Figure 2"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/C2-cyclic-data_2.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><h4 id="q_av-125-kpa">\(q_{av}\) = 125 kPa</h4></span><figure><img src="figures/C2-cyclic-data_3.png" width="1056" alt="Figure 3"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/C2-cyclic-data_3.csv">Plotted data (CSV)</a></figcaption></figure><span class="markdown prose dark:prose-invert contents"><h4 id="q_av-200-kpa">\(q_{av}\) = 200 kPa</h4></span><figure><img src="figures/C2-cyclic-data_4.png" width="1056" alt="Figure 4"><figcaption><a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/tutorials/Cowden%20till/plotted%20data/C2-cyclic-data_4.csv">Plotted data (CSV)</a></figcaption></figure><details><summary>Show the plotting code</summary><span class="markdown prose dark:prose-invert contents"><div class="language-python codehilite"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">cyclic_data</span><span class="p">(</span><span class="n">acc</span><span class="p">,</span> <span class="n">info</span><span class="p">,</span> <span class="n">ds</span><span class="p">,</span> <span class="n">q_av</span><span class="p">,</span> <span class="n">lims</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""One q_av group of the calibration tests: (a) E_d^acc and (b) u^acc against N, (c) stress ratio</span>
+<span class="sd">    against p', (d) |eps^acc| against N. Each test has its own colour and marker, labelled by q_ampl.</span>
+<span class="sd">    lims (from cyclic_limits) gives common axis limits for (a), (b) and (d)."""</span>
+    <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mf">8.5</span><span class="p">),</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"constrained"</span><span class="p">)</span>
     <span class="n">ax</span> <span class="o">=</span> <span class="n">ax</span><span class="o">.</span><span class="n">ravel</span><span class="p">()</span>
-    <span class="k">for</span> <span class="n">tid</span><span class="p">,</span> <span class="n">marker</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">test_ids</span><span class="p">,</span> <span class="s2">"osD^v&lt;&gt;p*h"</span><span class="p">):</span>
-        <span class="n">r</span> <span class="o">=</span> <span class="n">info</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"TestID"</span><span class="p">)</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">tid</span><span class="p">]</span>
-        <span class="n">a</span> <span class="o">=</span> <span class="n">acc</span><span class="p">[(</span><span class="n">acc</span><span class="o">.</span><span class="n">TestID</span> <span class="o">==</span> <span class="n">tid</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">acc</span><span class="o">.</span><span class="n">N</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">)]</span>
-        <span class="n">line</span><span class="p">,</span> <span class="o">=</span> <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">a</span><span class="o">.</span><span class="n">Ed_acc</span><span class="p">,</span> <span class="n">marker</span> <span class="o">+</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">tid</span><span class="p">)</span>
-        <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">pwp_acc_kPa</span><span class="p">,</span> <span class="n">marker</span> <span class="o">+</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">line</span><span class="o">.</span><span class="n">get_color</span><span class="p">())</span>
-        <span class="n">d</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[(</span><span class="n">ds</span><span class="o">.</span><span class="n">TestID</span> <span class="o">==</span> <span class="n">tid</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">N</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">)]</span>
-        <span class="n">ax</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">sign</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">q_av_kPa</span><span class="p">)</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">eta_J</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">marker</span> <span class="o">+</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span>
-                   <span class="n">color</span><span class="o">=</span><span class="n">line</span><span class="o">.</span><span class="n">get_color</span><span class="p">())</span>
-        <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">norm_eps_acc</span><span class="p">,</span> <span class="n">marker</span> <span class="o">+</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="n">line</span><span class="o">.</span><span class="n">get_color</span><span class="p">())</span>
+    <span class="n">used</span> <span class="o">=</span> <span class="n">info</span><span class="p">[</span><span class="n">info</span><span class="o">.</span><span class="n">in_P1</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">info</span><span class="o">.</span><span class="n">q_av_kPa</span> <span class="o">==</span> <span class="n">q_av</span><span class="p">)]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"q_ampl_kPa"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">_</span><span class="p">,</span> <span class="n">r</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">used</span><span class="o">.</span><span class="n">iterrows</span><span class="p">()):</span>
+        <span class="n">style</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">marker</span><span class="o">=</span><span class="s2">"osD^v&lt;&gt;"</span><span class="p">[</span><span class="n">i</span> <span class="o">%</span> <span class="mi">7</span><span class="p">],</span> <span class="n">color</span><span class="o">=</span><span class="sa">f</span><span class="s2">"C</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">ms</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">mfc</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span>
+                     <span class="n">label</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">r</span><span class="o">.</span><span class="n">TestID</span><span class="si">}</span><span class="s2"> ($q_</span><span class="se">{{</span><span class="s2">ampl</span><span class="se">}}</span><span class="s2">$ = </span><span class="si">{</span><span class="n">r</span><span class="o">.</span><span class="n">q_ampl_kPa</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> kPa)"</span><span class="p">)</span>
+        <span class="n">a</span> <span class="o">=</span> <span class="n">acc</span><span class="p">[(</span><span class="n">acc</span><span class="o">.</span><span class="n">TestID</span> <span class="o">==</span> <span class="n">r</span><span class="o">.</span><span class="n">TestID</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">acc</span><span class="o">.</span><span class="n">N</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">)]</span>
+        <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">a</span><span class="o">.</span><span class="n">Ed_acc</span><span class="p">,</span> <span class="o">**</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">ax</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="n">a</span><span class="o">.</span><span class="n">pwp_acc_kPa</span><span class="p">,</span> <span class="o">**</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">d</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[(</span><span class="n">ds</span><span class="o">.</span><span class="n">TestID</span> <span class="o">==</span> <span class="n">r</span><span class="o">.</span><span class="n">TestID</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">N</span> <span class="o">&gt;=</span> <span class="mi">1</span><span class="p">)]</span>
+        <span class="n">ax</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">p_kPa</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">sign</span><span class="p">(</span><span class="n">r</span><span class="o">.</span><span class="n">q_av_kPa</span><span class="p">)</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">eta_J</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="o">**</span><span class="n">style</span><span class="p">)</span>
+        <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">N</span><span class="p">,</span> <span class="mi">100</span> <span class="o">*</span> <span class="n">d</span><span class="o">.</span><span class="n">norm_eps_acc</span><span class="p">,</span> <span class="o">**</span><span class="n">style</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">):</span>
         <span class="n">ax</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">set_xscale</span><span class="p">(</span><span class="s2">"log"</span><span class="p">)</span>
         <span class="n">ax</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Number of cycles, $N$"</span><span class="p">)</span>
@@ -292,7 +302,11 @@ gives the accumulation direction \(\omega\) (<a href="C3-hca-calibration.html">C
     <span class="n">ax</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"Mean effective stress, $p'$: kPa"</span><span class="p">)</span>
     <span class="n">ax</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Average stress ratio, $\eta_</span><span class="si">{av}</span><span class="s2"> = q_</span><span class="si">{av}</span><span class="s2">/p'$"</span><span class="p">)</span>
     <span class="n">ax</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">r</span><span class="s2">"Accumulated strain, $\|\varepsilon^</span><span class="si">{acc}</span><span class="s2">\|$: %"</span><span class="p">)</span>
-    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">lims</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"a"</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="s2">"b"</span><span class="p">),</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="s2">"d"</span><span class="p">)):</span>
+            <span class="n">ax</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlim</span><span class="p">(</span><span class="o">*</span><span class="n">lims</span><span class="p">[</span><span class="s2">"N"</span><span class="p">])</span>
+            <span class="n">ax</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="o">*</span><span class="n">lims</span><span class="p">[</span><span class="n">k</span><span class="p">])</span>
+    <span class="n">ax</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">loc</span><span class="o">=</span><span class="s2">"lower right"</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">lab</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ax</span><span class="p">,</span> <span class="s2">"abcd"</span><span class="p">):</span>
         <span class="n">a</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">lab</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
     <span class="n">tidy</span><span class="p">(</span><span class="n">ax</span><span class="p">)</span>

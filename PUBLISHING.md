@@ -12,15 +12,20 @@ processed data stay in the private `IC-MAGE-HCA-calibration` repository.
 
 ## Update the pages
 
-1. Edit the notebooks in the private repository (`dev_working area/08_calibration_walkthrough_ui`).
+1. Edit the notebooks in the private repository (`dev_working area/08_calibration_walkthrough_ui`). Edit the
+   home page (`docs/index.md`) here. It holds the references and the definition of N for both walkthroughs.
 2. Export the pages into a clone of this repository:
 
    ```sh
-   python publish/export_docs.py <path to IC-MAGE-HCA-calibration-docs>
+   python publish/export_docs.py <path to IC-MAGE-HCA-calibration-docs> clay
+   python publish/export_docs.py <path to IC-MAGE-HCA-calibration-docs> sand
    ```
 
-   This rewrites `docs/clay/` (pages and figures), `tutorials/Cowden till/plotted data/` and
-   `tutorials/Cowden till/parameters/`.
+   The clay export rewrites `docs/clay/` (pages and figures), `docs/_data/clay.yml`,
+   `tutorials/Cowden till/plotted data/` and `tutorials/Cowden till/parameters/`.
+   The sand export rewrites `docs/sand/` (pages and figures), `docs/_data/sand.yml`,
+   `tutorials/Dunkirk sand/plotted data/`, `tutorials/Dunkirk sand/parameters/` and the home page figure in
+   `docs/figures/`.
 3. Check the site locally with a Jekyll installation matching [GitHub Pages](https://pages.github.com/versions/):
 
    ```sh

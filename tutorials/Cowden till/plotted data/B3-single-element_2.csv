@@ -399,107 +399,107 @@ panel,series,x_label,y_label,x,y
 (a),CR100KUC5.10ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.935100000000002,218.122
 (a),CR100KUC5.10ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",21.0139,217.253
 (a),CR100KUC5.10ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",21.093700000000002,218.681
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,-34.94999999999999
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,32.66544499999999
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,73.260735
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,111.115646
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,129.366981
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,130.733647
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,132.104465
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4,133.479294
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,134.857936
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.8000000000000003,136.24014
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,137.625637
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.2,139.014122
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,140.40527
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,141.798755
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8,143.194219
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,144.591318
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,145.989686
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,147.388942
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.6000000000000005,148.788699
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,150.188583
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,151.588185
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,152.987119
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.399999999999999,154.384961
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,155.781299
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,157.175735
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,158.567841
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,159.957197
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,161.343368
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.600000000000001,162.725946
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,164.104491
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,165.478584
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,166.84779
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,168.211684
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.600000000000001,169.569857
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,170.921863
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,172.267292
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,173.605728
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.399999999999999,174.936758
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,176.25998
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,177.574974
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,178.88136
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,180.178728
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,181.466716
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,182.74494
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,184.013023
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,185.270613
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,186.51735
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,187.75292
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,188.97697
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,190.18919
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,191.38926
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,192.5769
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,193.75183
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,194.91375
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,196.06243
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,197.1976
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.2,198.31904
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,199.42655
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.6,200.51988
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.8,201.59888
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,202.66334
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,203.71312
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,204.74806
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,205.76803
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,206.7729
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,207.76258
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,208.73695
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,209.69595
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,210.63951
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,211.56759
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,212.48013
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,213.37712
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.400000000000002,214.25854
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,215.12441
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.800000000000002,215.97471
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,216.80949
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,217.62878
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,218.43264
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,219.22111
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,219.99427
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,220.7522
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,221.495
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.4,222.22275
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,222.93558
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,223.63359
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,224.31693
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,224.98571
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,225.64008
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.6,226.28019
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,226.90621
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,227.51827
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,228.11656
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,228.70125
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,229.2725
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,229.83052
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,230.37547
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,230.90756
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.4,231.42697
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,231.93388
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,232.42853
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,232.91108
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,-34.95
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,32.00272
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,72.57174
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,110.412
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,129.3114
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,130.6783
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,132.0494
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4000000000000001,133.4245
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,134.8035
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.7999999999999998,136.186
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,137.5719
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.1999999999999997,138.9608
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,140.3523
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,141.7462
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8000000000000003,143.1422
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,144.5397
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,145.9386
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,147.3384
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.5999999999999996,148.7387
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,150.1391
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,151.5393
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,152.9388
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.3999999999999995,154.3373
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,155.7343
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,157.1294
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,158.5222
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,159.9122
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,161.2991
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.6000000000000005,162.6824
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,164.0617
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,165.4366
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,166.8066
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,168.1713
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.6000000000000005,169.5303
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,170.8831
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,172.2294
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,173.5687
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.3999999999999995,174.9006
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,176.2247
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,177.5406
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,178.8479
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,180.1461
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,181.4351
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,182.7142
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,183.9832
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,185.2418
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,186.4895
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,187.726
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,188.951
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,190.1642
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,191.3652
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,192.5538
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,193.7297
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,194.8926
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,196.0422
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,197.1784
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.200000000000001,198.3008
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,199.4092
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.600000000000001,200.5035
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.799999999999999,201.5834
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,202.6488
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,203.6995
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,204.7354
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,205.7563
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,206.7621
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,207.7526
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,208.7279
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,209.6878
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,210.6322
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,211.5611
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,212.4745
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,213.3723
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.399999999999999,214.2546
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,215.1212
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.799999999999999,215.9723
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,216.8079
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,217.6279
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,218.4325
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,219.2217
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,219.9956
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,220.7542
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,221.4977
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.400000000000002,222.2261
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,222.9396
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,223.6383
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,224.3222
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,224.9916
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,225.6466
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.599999999999998,226.2873
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,226.9138
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,227.5264
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,228.1253
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,228.7105
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,229.2822
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,229.8407
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,230.3861
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,230.9187
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.400000000000002,231.4385
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,231.9459
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,232.4409
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,232.9239
 (a),CR100KUC7.25ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,0.0
 (a),CR100KUC7.25ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.00549923,4.837
 (a),CR100KUC7.25ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0104985,8.264
@@ -901,106 +901,106 @@ panel,series,x_label,y_label,x,y
 (a),CR100KUC7.25ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",27.8786,154.057
 (a),CR100KUC7.25ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",27.991100000000003,153.815
 (a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,0.0
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,66.140188
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,105.85033
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,116.294284
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,117.442253
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,118.590426
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,119.738684
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4,120.886837
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,122.034625
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.8000000000000003,123.181757
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,124.327949
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.2,125.472854
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,126.616149
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,127.757496
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8,128.896558
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,130.03297
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,131.166395
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,132.296475
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.6000000000000005,133.42285
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,134.545157
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,135.663061
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,136.776189
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.399999999999999,137.884187
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,138.986713
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,140.083408
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,141.173926
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,142.257924
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,143.33508
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.600000000000001,144.405029
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,145.46747
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,146.522069
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,147.568518
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,148.6065
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.600000000000001,149.63571
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,150.655873
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,151.666686
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,152.66789
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.399999999999999,153.659212
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,154.640379
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,155.611172
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,156.571342
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,157.520651
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,158.458913
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,159.385899
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,160.301431
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,161.205317
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,162.097397
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,162.977516
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,163.845516
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,164.701278
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,165.544678
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,166.375609
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,167.19397
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,167.999676
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,168.792658
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,169.57285
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.2,170.34021
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,171.0947
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.6,171.83628
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.8,172.56495
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,173.28072
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,173.98355
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,174.6735
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,175.35059
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,176.01484
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,176.66631
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,177.30506
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,177.93113
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,178.54462
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,179.14561
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,179.73418
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,180.31043
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.400000000000002,180.87446
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,181.42639
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.800000000000002,181.96633
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,182.49441
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,183.01074
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,183.51548
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,184.00877
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,184.49073
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,184.96152
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,185.4213
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.4,185.87021
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,186.30841
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,186.73609
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,187.15337
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,187.56045
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,187.95748
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.6,188.34464
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,188.72209
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,189.09002
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,189.44857
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,189.79796
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,190.13833
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,190.46985
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,190.79272
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,191.1071
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.4,191.41315
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,191.71107
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,192.001
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,192.28314
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,65.48989
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,105.1739
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,116.2543
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,117.4026
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,118.5512
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,119.6998
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4000000000000001,120.8484
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,121.9966
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.7999999999999998,123.1442
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,124.2908
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.1999999999999997,125.4362
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,126.58
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,127.7218
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8000000000000003,128.8614
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,129.9983
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,131.1323
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,132.2629
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.5999999999999996,133.3899
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,134.5128
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,135.6313
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,136.745
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.3999999999999995,137.8536
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,138.9568
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,140.0541
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,141.1453
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,142.2299
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,143.3077
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.6000000000000005,144.3784
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,145.4415
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,146.4968
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,147.5439
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,148.5826
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.6000000000000005,149.6125
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,150.6334
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,151.6449
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,152.6469
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.3999999999999995,153.6389
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,154.6208
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,155.5923
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,156.5532
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,157.5032
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,158.4422
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,159.3699
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,160.2862
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,161.1908
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,162.0836
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,162.9644
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,163.8331
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,164.6896
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,165.5337
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,166.3653
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,167.1843
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,167.9907
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,168.7844
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,169.5652
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.200000000000001,170.3332
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,171.0884
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.600000000000001,171.8306
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.799999999999999,172.5599
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,173.2763
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,173.9797
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,174.6703
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,175.3479
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,176.0127
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,176.6648
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,177.3041
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,177.9307
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,178.5447
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,179.1462
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,179.7353
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,180.312
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.399999999999999,180.8765
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,181.4289
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.799999999999999,181.9693
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,182.4979
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,183.0146
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,183.5198
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,184.0135
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,184.4959
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,184.967
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,185.4272
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.400000000000002,185.8765
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,186.315
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,186.743
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,187.1607
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,187.568
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,187.9654
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.599999999999998,188.3528
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,188.7306
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,189.0988
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,189.4576
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,189.8073
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,190.1479
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,190.4797
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,190.8028
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,191.1173
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.400000000000002,191.4236
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,191.7217
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,192.0119
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,192.2942
 (a),CR100KUC8.20ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,0.332
 (a),CR100KUC8.20ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0045000000000000005,7.456
 (a),CR100KUC8.20ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.008,11.374
@@ -1402,106 +1402,106 @@ panel,series,x_label,y_label,x,y
 (a),CR100KUC8.20ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",21.81,269.199
 (a),CR100KUC8.20ML,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",21.917,269.093
 (a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.0,0.0
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,75.057423
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,120.125285
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,156.701527
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,158.195094
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,159.688029
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,161.180275
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4,162.671583
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,164.161649
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.8000000000000003,165.650144
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,167.136667
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.2,168.620826
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,170.102216
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,171.5804
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8,173.054964
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,174.525458
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,175.991454
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,177.452501
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.6000000000000005,178.90818
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,180.35802
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,181.801594
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,183.238464
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.399999999999999,184.668176
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,186.09032
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,187.504439
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,188.910129
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,190.306956
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,191.69451
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.600000000000001,193.07238
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,194.44017
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,195.79748
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,197.14393
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,198.47914
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.600000000000001,199.80275
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,201.11441
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,202.41376
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,203.70048
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.399999999999999,204.97425
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,206.23476
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,207.4817
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,208.7148
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,209.9338
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,211.13842
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,212.32843
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,213.50361
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,214.66374
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,215.80861
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,216.93806
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,218.05189
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,219.14997
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,220.23215
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,221.2983
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,222.34833
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,223.38213
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,224.39962
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,225.40073
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.2,226.38541
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,227.35363
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.6,228.30536
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.8,229.24059
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,230.15932
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,231.06157
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,231.94738
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,232.81677
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,233.6698
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,234.50654
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,235.32706
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,236.13145
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,236.9198
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,237.69223
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,238.44885
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,239.18978
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.400000000000002,239.91516
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,240.62513
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.800000000000002,241.31986
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,241.99946
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,242.66415
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,243.31406
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,243.94939
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,244.57031
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,245.17702
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,245.76969
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.4,246.34854
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,246.91375
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,247.46554
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,248.00411
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,248.52967
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,249.04243
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.6,249.5426
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,250.0304
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,250.50605
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,250.96977
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,251.42176
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,251.86225
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,252.29147
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,252.70963
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,253.11694
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.4,253.51363
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,253.8999
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,254.27598
-(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,254.64208
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.2,74.3302
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.4,119.3644
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.6,156.6426
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",0.8,158.1367
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.0,159.6303
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.2,161.1231
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.4000000000000001,162.6151
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.6,164.1058
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",1.7999999999999998,165.595
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.0,167.0822
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.1999999999999997,168.5671
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.4,170.0492
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.6,171.5282
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",2.8000000000000003,173.0035
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.0,174.4748
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.2,175.9417
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.4000000000000004,177.4036
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.5999999999999996,178.8601
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",3.8,180.3108
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.0,181.7553
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.2,183.1931
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.3999999999999995,184.6237
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.6,186.0468
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",4.8,187.4619
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.0,188.8686
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.2,190.2664
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.4,191.6549
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.6000000000000005,193.0338
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",5.800000000000001,194.4026
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.0,195.7609
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.2,197.1084
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.4,198.4447
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.6000000000000005,199.7693
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",6.800000000000001,201.082
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.000000000000001,202.3824
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.199999999999999,203.6702
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.3999999999999995,204.9451
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.6,206.2066
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",7.8,207.4546
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.0,208.6888
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.200000000000001,209.9089
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.4,211.1145
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.6,212.3056
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",8.799999999999999,213.4818
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.0,214.643
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.2,215.7889
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.4,216.9194
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.6,218.0343
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",9.8,219.1334
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.0,220.2165
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.2,221.2837
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.4,222.3347
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.6,223.3695
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",10.8,224.3879
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.0,225.39
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.200000000000001,226.3756
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.4,227.3448
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.600000000000001,228.2974
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",11.799999999999999,229.2336
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.0,230.1532
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.2,231.0563
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.4,231.943
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.6,232.8132
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",12.8,233.6671
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.0,234.5046
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.200000000000001,235.3259
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.4,236.1311
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.600000000000001,236.9202
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",13.8,237.6934
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.000000000000002,238.4507
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.2,239.1923
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.399999999999999,239.9184
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.6,240.6291
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",14.799999999999999,241.3244
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.0,242.0047
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.2,242.67
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.4,243.3205
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.6,243.9564
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",15.8,244.5779
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.0,245.1852
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.2,245.7784
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.400000000000002,246.3577
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.6,246.9235
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",16.8,247.4757
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.0,248.0148
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.2,248.5408
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.4,249.054
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.599999999999998,249.5546
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",17.8,250.0428
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.0,250.5189
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.2,250.983
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.4,251.4353
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.6,251.8762
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",18.8,252.3057
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.0,252.7242
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.2,253.1318
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.400000000000002,253.5288
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.6,253.9154
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",19.8,254.2918
+(a),,"Axial strain, $\varepsilon_{axial}$: %","Deviatoric stress, $q$: kPa",20.0,254.6581
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.000501681,0.0
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.00501681,2.494
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.011037,5.645
@@ -1903,106 +1903,106 @@ panel,series,x_label,y_label,x,y
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",21.0139,-25.598
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",21.093700000000002,-26.005
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0,0.0
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,22.528666
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,36.051555
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,48.666079
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,53.963833
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,52.921887
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,51.868781
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4,50.8047
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,49.729711
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.8000000000000003,48.643984
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,47.547721
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.2,46.441145
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,45.324502
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,44.198056
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8,43.062089
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,41.916897
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,40.762794
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,39.600109
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.6000000000000005,38.429185
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,37.250377
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,36.064058
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,34.870611
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.399999999999999,33.670431
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,32.463928
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,31.251523
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,30.033647
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,28.810742
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,27.583262
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.600000000000001,26.351668
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,25.116432
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,23.878032
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,22.636957
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,21.3937
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.600000000000001,20.148761
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,18.902645
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,17.655863
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,16.408928
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.399999999999999,15.162356
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,13.916666
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,12.672378
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,11.430013
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,10.19009
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,8.9531263
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,7.7196389
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,6.49014
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,5.2651383
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,4.0451371
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,2.8306344
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,1.6221211
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,0.42008077
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-0.77501147
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-1.9626895
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-3.1424972
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-4.3139889
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-5.4767303
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-6.6302992
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.2,-7.7742859
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-8.9082938
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.6,-10.03194
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.8,-11.144857
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-12.246689
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-13.337099
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-14.415764
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-15.482375
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-16.536642
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-17.578291
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-18.607062
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-19.622715
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-20.625023
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-21.613781
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-22.588795
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-23.549893
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.400000000000002,-24.496915
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-25.429723
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.800000000000002,-26.34819
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-27.252209
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-28.141687
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-29.016549
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-29.876732
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-30.722192
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-31.552897
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-32.368831
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.4,-33.169991
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-33.956388
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-34.728046
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-35.485003
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-36.227307
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-36.95502
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.6,-37.668214
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-38.366971
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-39.051386
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-39.721561
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-40.377609
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-41.019651
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-41.647817
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-42.262243
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-42.863075
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.4,-43.450464
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-44.024567
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-44.585548
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-45.133575
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,22.31757
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,35.84058
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,48.45401
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,54.00109
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,52.9593
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,51.90638
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4000000000000001,50.84241
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,49.76751
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.7999999999999998,48.68185
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,47.58564
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.1999999999999997,46.47909
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,45.36246
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,44.23601
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8000000000000003,43.10001
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,41.95477
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,40.8006
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,39.63783
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.5999999999999996,38.46679
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,37.28785
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,36.10137
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,34.90775
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.3999999999999995,33.70737
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,32.50065
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,31.288
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,30.06985
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,28.84666
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,27.61887
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.6000000000000005,26.38694
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,25.15135
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,23.91258
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,22.6711
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,21.42743
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.6000000000000005,20.18205
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,18.93547
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,17.68821
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,16.44077
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.3999999999999995,15.19368
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,13.94745
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,12.70261
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,11.45967
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,10.21916
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,8.981587
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,7.747478
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,6.517342
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,5.291689
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,4.071024
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,2.855844
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,1.646642
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,0.4439027
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-0.7518988
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-1.940295
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-3.12083
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-4.293055
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-5.456537
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-6.610852
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.200000000000001,-7.75559
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-8.890352
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.600000000000001,-10.01476
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.799999999999999,-11.12843
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-12.23103
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-13.3222
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-14.40162
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-15.46899
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-16.52402
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-17.56642
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-18.59594
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-19.61234
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-20.61539
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-21.60488
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-22.58062
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-23.54244
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.399999999999999,-24.49017
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-25.42368
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.799999999999999,-26.34285
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-27.24755
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-28.1377
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-29.01323
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-29.87407
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-30.72017
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-31.5515
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-32.36806
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.400000000000002,-33.16982
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-33.95681
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-34.72905
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-35.48658
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-36.22944
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-36.95769
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.599999999999998,-37.67141
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-38.37068
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-39.0556
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-39.72626
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-40.38278
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-41.02528
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-41.65389
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-42.26875
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-42.87
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.400000000000002,-43.4578
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-44.03229
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-44.59365
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-45.14205
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0,0.0
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.00549923,1.68
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0104985,3.11
@@ -2404,106 +2404,106 @@ panel,series,x_label,y_label,x,y
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",27.8786,-22.266
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",27.991100000000003,-22.37
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0,0.0
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,22.037388
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,35.265577
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,37.760148
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,36.815186
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,35.86356
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,34.905368
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4,33.94077
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,32.970017
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.8000000000000003,31.993388
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,31.011189
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.2,30.023743
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,29.031387
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,28.034473
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8,27.033364
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,26.028435
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,25.020069
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,24.008657
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.6000000000000005,22.994601
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,21.978307
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,20.960189
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,19.940666
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.399999999999999,18.920163
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,17.899107
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,16.877931
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,15.857068
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,14.836955
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,13.818029
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.600000000000001,12.800727
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,11.785487
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,10.772744
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,9.7629323
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,8.7564824
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.600000000000001,7.7538216
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,6.7553731
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,5.7615544
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,4.7727777
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.399999999999999,3.7894484
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,2.8119645
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,1.8407162
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,0.8760852
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,-0.081556193
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,-1.0318454
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,-1.9744304
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,-2.9089698
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,-3.8351339
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,-4.7526048
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,-5.6610769
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,-6.5602572
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,-7.449866
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-8.3296367
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-9.1993164
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-10.058666
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-10.907461
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-11.745489
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-12.572556
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.2,-13.388477
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-14.193086
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.6,-14.986229
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.8,-15.767766
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-16.537573
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-17.295538
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-18.041565
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-18.775571
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-19.497484
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-20.20725
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-20.904824
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-21.590175
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-22.263286
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-22.92415
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-23.572772
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-24.209168
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.400000000000002,-24.833367
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-25.445407
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.800000000000002,-26.045336
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-26.633212
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-27.209102
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-27.773082
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-28.325237
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-28.86566
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-29.39445
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-29.911715
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.4,-30.417568
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-30.91213
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-31.395527
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-31.86789
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-32.329356
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-32.780065
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.6,-33.220162
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-33.649797
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-34.069123
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-34.478294
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-34.877468
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-35.266808
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-35.646474
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-36.016633
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-36.377449
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.4,-36.729089
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-37.071723
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-37.405518
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-37.730643
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,21.82996
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,35.05797
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,37.78942
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,36.84452
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,35.89289
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,34.93464
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4000000000000001,33.96996
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,32.99911
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.7999999999999998,32.02237
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,31.04004
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.1999999999999997,30.05245
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,29.05993
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,28.06283
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8000000000000003,27.06153
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,26.05638
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,25.04778
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,24.03612
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.5999999999999996,23.0218
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,22.00522
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,20.9868
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,19.96696
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.3999999999999995,18.94613
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,17.92472
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,16.90318
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,15.88194
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,14.86143
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,13.8421
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.6000000000000005,12.82438
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,11.8087
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,10.79551
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,9.785236
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,8.778314
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.6000000000000005,7.77517
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,6.776227
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,5.781904
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,4.792614
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.3999999999999995,3.808762
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,2.830748
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,1.858962
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,0.8937859
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,-0.0644061
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,-1.015251
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,-1.958397
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,-2.893501
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,-3.820233
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,-4.738274
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,-5.647319
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,-6.547073
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,-7.437256
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-8.317601
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-9.187854
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-10.04778
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-10.89714
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-11.73574
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-12.56337
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.200000000000001,-13.37985
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-14.18501
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.600000000000001,-14.97871
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.799999999999999,-15.76079
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-16.53114
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-17.28964
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-18.03619
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-18.77072
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-19.49314
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-20.20341
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-20.90148
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-21.58732
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-22.26091
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-22.92224
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-23.57133
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-24.20818
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.399999999999999,-24.83282
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-25.44529
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.799999999999999,-26.04564
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-26.63393
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-27.21022
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-27.77459
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-28.32713
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-28.86792
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-29.39707
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-29.91469
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.400000000000002,-30.42088
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-30.91577
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-31.39949
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-31.87216
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-32.33393
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-32.78493
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.599999999999998,-33.2253
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-33.65521
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-34.0748
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-34.48422
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-34.88363
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-35.27321
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-35.6531
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-36.02347
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-36.3845
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.400000000000002,-36.73633
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-37.07916
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-37.41314
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-37.73844
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0,0.0
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0045000000000000005,2.126
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.008,4.054
@@ -2905,103 +2905,103 @@ panel,series,x_label,y_label,x,y
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",21.81,-50.249
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",21.917,-50.183
 (b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.0,0.0
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,25.006085
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,40.017554
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,51.964176
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,50.719732
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,49.467213
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,48.207186
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4,46.939734
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,45.66517
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.8000000000000003,44.383853
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,43.096175
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.2,41.802552
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,40.503421
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,39.199233
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8,37.890456
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,36.577569
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,35.261063
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,33.941438
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.6000000000000005,32.619206
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,31.294884
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,29.968996
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,28.642075
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.399999999999999,27.314655
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,25.987277
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,24.660485
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,23.334823
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,22.010838
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,20.689078
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.600000000000001,19.370088
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,18.054413
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,16.742595
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,15.435174
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,14.132682
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.600000000000001,12.835649
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,11.544598
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,10.260043
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,8.9824916
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.399999999999999,7.7124426
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,6.4503844
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,5.1967951
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,3.9521417
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,2.7168789
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,1.491449
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,0.27628075
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,-0.92821102
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,-2.1216259
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,-3.3035787
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,-4.4736996
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,-5.6316348
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,-6.7770468
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-7.9096149
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-9.0290353
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-10.135021
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-11.227304
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-12.305632
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-13.36977
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.2,-14.419503
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-15.454632
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.6,-16.474976
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.8,-17.480371
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-18.470672
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-19.44575
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-20.405493
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-21.349806
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-22.278611
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-23.191846
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-24.089465
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-24.971437
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-25.837746
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-26.688391
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-27.523387
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-28.342759
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.400000000000002,-29.146548
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-29.934809
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.800000000000002,-30.707605
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-31.465016
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-32.207129
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-32.934044
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-33.645872
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-34.342731
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-35.02475
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-35.692067
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.4,-36.344827
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-36.983184
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-37.607297
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-38.217334
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-38.813467
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-39.395876
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.6,-39.964743
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-40.520258
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-41.062612
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-41.592003
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-42.10863
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-42.612695
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-43.104405
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-43.583965
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-44.051586
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.4,-44.507479
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-44.951854
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-45.384924
-(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-45.806902
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.2,24.77673
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.4,39.78813
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.6,52.0076
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",0.8,50.76294
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.0,49.51047
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.2,48.2503
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.4000000000000001,46.98269
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.6,45.70793
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",1.7999999999999998,44.4264
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.0,43.13849
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.1999999999999997,41.8446
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.4,40.54518
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.6,39.24068
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",2.8000000000000003,37.93157
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.0,36.61832
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.2,35.30143
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.4000000000000004,33.9814
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.5999999999999996,32.65873
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",3.8,31.33395
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.0,30.00759
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.2,28.68016
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.3999999999999995,27.35222
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.6,26.02429
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",4.8,24.69693
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.0,23.37068
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.2,22.04609
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.4,20.7237
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.6000000000000005,19.40406
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",5.800000000000001,18.08772
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.0,16.77522
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.2,15.4671
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.4,14.1639
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.6000000000000005,12.86613
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",6.800000000000001,11.57434
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.000000000000001,10.28903
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.199999999999999,9.010708
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.3999999999999995,7.739879
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.6,6.477031
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",7.8,5.222642
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.0,3.977181
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.200000000000001,2.741104
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.4,1.514852
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.6,0.2988575
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",8.799999999999999,-0.9064653
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.0,-2.100715
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.2,-3.283504
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.4,-4.454464
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.6,-5.613238
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",9.8,-6.759488
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.0,-7.892894
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.2,-9.013149
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.4,-10.11997
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.6,-11.21308
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",10.8,-12.29223
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.0,-13.35718
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.200000000000001,-14.40773
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.4,-15.44366
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.600000000000001,-16.4648
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",11.799999999999999,-17.47098
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.0,-18.46206
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.2,-19.43791
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.4,-20.39841
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.6,-21.34347
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",12.8,-22.27301
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.0,-23.18697
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.200000000000001,-24.0853
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.4,-24.96797
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.600000000000001,-25.83497
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",13.8,-26.68629
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.000000000000002,-27.52194
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.2,-28.34196
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.399999999999999,-29.14638
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.6,-29.93525
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",14.799999999999999,-30.70865
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.0,-31.46665
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.2,-32.20933
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.4,-32.93681
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.6,-33.64918
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",15.8,-34.34656
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.0,-35.02909
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.2,-35.69691
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.400000000000002,-36.35015
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.6,-36.98897
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",16.8,-37.61354
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.0,-38.22401
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.2,-38.82057
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.4,-39.40339
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.599999999999998,-39.97265
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",17.8,-40.52855
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.0,-41.07127
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.2,-41.60101
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.4,-42.11798
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.6,-42.62237
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",18.8,-43.1144
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.0,-43.59426
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.2,-44.06217
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.400000000000002,-44.51834
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.6,-44.96298
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",19.8,-45.39631
+(b),,"Axial strain, $\varepsilon_{axial}$: %","Excess pore pressure, $\Delta u$: kPa",20.0,-45.81853
