@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
   <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+  <script defer src="{{ '/links.js' | relative_url }}"></script>
   {% if page.math %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>{% endif %}
 </head>
 <body>
@@ -14,6 +15,8 @@
     <a href="{{ '/' | relative_url }}">Home</a>
     <a href="{{ '/clay/index.html' | relative_url }}">Clay · Cowden till</a>
     <a href="{{ '/sand/index.html' | relative_url }}">Sand · Dunkirk sand</a>
+    <a href="{{ '/own-data/clay.html' | relative_url }}">Clay · your data</a>
+    <a href="{{ '/own-data/sand.html' | relative_url }}">Sand · your data</a>
     <a href="{{ '/licences.html' | relative_url }}">Licence</a>
   </nav>
   {% if page.walkthrough %}{% assign w = site.data[page.walkthrough] %}
@@ -29,6 +32,7 @@
       <li><a href="#main">Back to top</a></li>
       <li><a href="index.html">Start of the walkthrough</a></li>
       <li><a href="{{ w.summary }}">Parameter summary</a></li>
+      <li><a href="../own-data/{{ page.walkthrough }}.html">Calibrate with your own data</a></li>
     </ul>
   </aside>
   </div>
@@ -40,5 +44,6 @@
     <a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/blob/main/LICENSE">BSD-3-Clause</a>
     <a href="https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs">Source of this site</a>
   </footer>
+  {% if site.comments and site.comments_url %}<script defer src="{{ '/comments.js' | relative_url }}" data-root="{{ '/' | relative_url }}" data-page="{{ page.url }}" data-url="{{ site.comments_url }}" data-version="{{ site.version }}"></script>{% endif %}
 </body>
 </html>

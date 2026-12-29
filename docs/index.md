@@ -13,6 +13,8 @@ These walkthroughs take you through calibrating the IC-MAGE high-cycle accumulat
 | [Clay](clay/index.html) | [IC-MAGE-M06-HCA](https://doi.org/10.5281/zenodo.24837337) (HCA-clay) | Cowden till | Site profile, non-linear elastic response, elasto-plastic response, high-cycle accumulation |
 | [Sand](sand/index.html) | [IC-MAGE-M02-HCA](https://doi.org/10.5281/zenodo.24834299) (HCA-sand) | Dunkirk sand | Site profile, non-linear elastic response, elasto-plastic response, high-cycle accumulation |
 
+To calibrate with your own data, use the [clay](own-data/clay.html) or [sand](own-data/sand.html) page. They follow the same steps and run in your browser, so your test data stay on your computer. Each page has an empty workbook to fill in.
+
 Data plotted in each figure is also provided directly in csv files. The calibrated parameter sets are in [tutorials](https://github.com/IC-MAGE/IC-MAGE-HCA-calibration-docs/tree/main/tutorials), in the input order of each model's manual.
 
 For Dunkirk sand and Cowden till (Bolders Bank till), the tutorial uses published values to illustrate the calibration process (see Tantivangphaisal et al., 2025, 2026).
