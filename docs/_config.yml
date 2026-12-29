@@ -14,3 +14,7 @@ relative_links:
   collections: false
 exclude:
   - sand/README.md
+# Reviewer comments. Set `comments: false` to take them off every page.
+comments: true
+comments_url: "https://script.google.com/macros/s/AKfycbxIEN-FSK5LLEbF-yqeDfAfJDPhrVw2vHIHS0y1MNS2xZftYeff-TfU6RcFdRTJ_Ts/exec"
+version: v1.2.0

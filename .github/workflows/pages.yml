@@ -25,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Add the pages for your own data
+        run: sudo python3 tools/add_own_data.py   # sudo: the Jekyll step leaves _site owned by root
       - name: Check links, figures and plotted data
         run: python tools/check_site.py
       - name: Upload the checked site
