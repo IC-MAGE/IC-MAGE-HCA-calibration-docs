@@ -2,6 +2,11 @@
 
 Changes to the published walkthroughs. When a version tag is pushed, its section here becomes the release notes.
 
+## v1.2.1 (2026-12-29)
+
+- C3a of both "your data" pages shows the progress of the genetic algorithm while it runs: the start, the generation, the step of the refinement and the error so far.
+- C3a says when the refinement of a start used all its steps. The fitted values are the same as in v1.2.0.
+
 ## v1.2.0 (2026-12-29)
 
 - New pages to calibrate with your own data, for clay (IC-MAGE-M06-HCA) and sand (IC-MAGE-M02-HCA). They run in the browser, and the test data stay on your computer.
